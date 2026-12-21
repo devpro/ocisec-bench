@@ -1,4 +1,4 @@
-# Wiz Grimoire session context
+# OCI-Sec Bench session context
 
 ## Writing style
 

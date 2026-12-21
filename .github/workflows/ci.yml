@@ -1,4 +1,4 @@
-﻿name: CI
+name: CI
 # title: Continuous Integration (CI) pipeline
 
 on:
@@ -20,4 +20,4 @@ permissions:
 jobs:
   markup-lint:
     name: Markup
-    uses: devpro/github-workflow-parts/.github/workflows/reusable-markup-lint.yml@58dbfe0e9927f2191796ac616a4bb43126e59d98
+    uses: devpro/github-workflow-parts/.github/workflows/reusable-markup-lint.yml@cab5721c896a7929bb84381a391df161e70facc9

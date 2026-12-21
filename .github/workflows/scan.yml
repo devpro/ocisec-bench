@@ -1,0 +1,79 @@
+name: Scan
+
+on:
+  # starts only by hand, because a scan fetches third-party images, which is always a deliberate choice
+  workflow_dispatch: {}
+
+concurrency:
+  group: scan-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+permissions:
+  contents: read
+
+jobs:
+  scan:
+    name: Scan ${{ matrix.name }}
+    # needs an isolated runner: a virtual machine deleted after the job on GitHub, a Docker daemon of its own with IstarCI
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          # up to date image, built from this repository
+          - name: alpine-wait
+            image: ocisec-bench/alpine-wait:scan
+            dockerfile: samples/alpine-wait/Dockerfile
+            expected: ""
+          # old public image with known vulnerabilities, fetched but never started, so that the repository holds no vulnerable sample
+          - name: alpine-3.14.0
+            image: alpine:3.14.0@sha256:adab3844f497ab9171f070d4cae4114b5aec565ac772e2f2579405b78be67c96
+            dockerfile: ""
+            expected: CVE-2021-3711 CVE-2021-36159 CVE-2022-28391 CVE-2022-37434
+    steps:
+      - name: Clone repository
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1  # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Install Trivy
+        uses: devpro/github-workflow-parts/actions/trivy/setup@cab5721c896a7929bb84381a391df161e70facc9
+        with:
+          trivy-version: "0.77.0"
+      - name: Install Grype
+        env:
+          GRYPE_VERSION: "0.124.0"
+        run: |
+          url="https://github.com/anchore/grype/releases/download/v${GRYPE_VERSION}"
+          archive="grype_${GRYPE_VERSION}_linux_amd64.tar.gz"
+          mkdir -p "${RUNNER_TEMP}/grype"
+          cd "${RUNNER_TEMP}/grype"
+          curl -fsSLO "${url}/${archive}"
+          curl -fsSL "${url}/grype_${GRYPE_VERSION}_checksums.txt" | grep " ${archive}\$" | sha256sum --check --strict
+          tar -xzf "$archive" grype
+          echo "${RUNNER_TEMP}/grype" >> "$GITHUB_PATH"
+      - name: Build the image
+        if: matrix.dockerfile != ''
+        env:
+          DOCKERFILE: ${{ matrix.dockerfile }}
+          IMAGE: ${{ matrix.image }}
+        run: docker build --pull --tag "$IMAGE" --file "$DOCKERFILE" .
+      - name: Fetch the image
+        if: matrix.dockerfile == ''
+        env:
+          IMAGE: ${{ matrix.image }}
+        run: docker pull "$IMAGE"
+      - name: Scan the image
+        env:
+          EXPECTED: ${{ matrix.expected }}
+          IMAGE: ${{ matrix.image }}
+          NAME: ${{ matrix.name }}
+        run: |
+          read -ra expected <<< "$EXPECTED"
+          scripts/scan_image.sh "$NAME" "$IMAGE" "${expected[@]}"
+          cat "report/${NAME}/summary.md" >> "$GITHUB_STEP_SUMMARY"
+      - name: Keep the report
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9  # v7.0.2
+        with:
+          name: report-${{ matrix.name }}
+          path: report/

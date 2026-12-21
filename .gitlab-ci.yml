@@ -6,12 +6,13 @@ workflow:
 
 stages:
   - build
+  - scan
 
 variables:
   IMAGE_NAME: alpine-wait
 
 podman-build:
-  image: quay.io/podman/stable:v5.8.2   # https://quay.io/repository/podman/stable?tab=tags&tag=latest
+  image: quay.io/podman/stable:v6.2.1   # https://quay.io/repository/podman/stable?tab=tags&tag=latest
   stage: build
   tags:
     - gke
@@ -22,19 +23,19 @@ podman-build:
     BUILDAH_FORMAT: docker
     IMAGE_TAG: $IMAGE_NAME:1.0.$CI_PIPELINE_ID
   artifacts:
-    expire_in: 1 hours
+    expire_in: 1 hour
     paths:
       - image.tar
 
 wiz-scan:
-  stage: build
+  stage: scan
   needs:
     - podman-build
   tags:
     - gke
-  image: docker:29.7.2
+  image: docker:29.10.2
   services:
-    - name: docker:29.7.2-dind
+    - name: docker:29.10.2-dind
       alias: docker
       command:
         - "--tls=false"
@@ -62,13 +63,8 @@ wiz-scan:
           echo "LOAD_OUTPUT: $LOAD_OUTPUT"
           echo "Loaded as [$LOADED_TAG]"
           printf '%s' "$IMAGE_TAG" | od -c | tail -5
-          echo "WIZ_CLIENT_ID length: ${#WIZ_CLIENT_ID}"
-          echo "WIZ_CLIENT_SECRET length: ${#WIZ_CLIENT_SECRET}"
           docker info
           docker ps -a
-
-          echo "Pausing 300s for interactive inspection..."
-          sleep 300
           exit 1
       fi
   variables:

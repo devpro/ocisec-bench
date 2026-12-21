@@ -9,3 +9,9 @@ kubeconfig
 
 # temp files
 image.tar
+
+# downloaded tools
+/sysdig-cli-scanner
+
+# output of a scan
+/report/
