@@ -1,4 +1,6 @@
 runner:
   image: ghcr.io/devpro/ubuntu-node:latest
-  # gives the scan its own rootless Docker daemon, deleted with the job, so that a vulnerable image never reaches the Docker of the machine
-  isolatedDocker: ["scan*"]
+
+workflow:
+  # never scans on a workstation, because the image check of IstarCI pulls every image a job names into the Docker daemon of the machine
+  skipJobs: ["scan*"]

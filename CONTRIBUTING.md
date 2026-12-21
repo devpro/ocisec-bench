@@ -14,20 +14,13 @@ istarci add .
 istarci install-hook .
 ```
 
-## Run the scans locally
+## Run the scans
 
-A run fetches the third-party images of the matrix, so it is always a deliberate choice.
+The [Scan](https://github.com/devpro/ocisec-bench/actions/workflows/scan.yml) workflow is started by hand on GitHub, on a virtual machine that is deleted after the job.
 
-```bash
-istarci run --workflow scan.yml
-istarci wait
-istarci logs --summary
-```
-
-IstarCI runs the last commit, and gives the scan a rootless Docker daemon of its own, which is deleted with the job.
-The images never reach the Docker daemon of the workstation.
+IstarCI skips it: its image check pulls every image that a job names into the Docker daemon of the workstation, even when the job has a daemon of its own.
 
 ## Add an image
 
 An image is an entry of the matrix in [scan.yml](.github/workflows/scan.yml), pinned by digest.
-A vulnerable image is never added as a sample, nor fetched with the Docker daemon of a workstation: the entry names a public image and its expected CVEs.
+A vulnerable image is never added as a sample, nor fetched on a workstation: the entry names a public image and its expected CVEs.
