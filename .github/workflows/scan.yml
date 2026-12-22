@@ -25,12 +25,10 @@ jobs:
           - name: alpine-wait
             image: ocisec-bench/alpine-wait:scan
             dockerfile: samples/alpine-wait/Dockerfile
-            expected: ""
           # old public image with known vulnerabilities, fetched but never started, so that the repository holds no vulnerable sample
           - name: alpine-3.14.0
             image: alpine:3.14.0@sha256:adab3844f497ab9171f070d4cae4114b5aec565ac772e2f2579405b78be67c96
             dockerfile: ""
-            expected: CVE-2021-3711 CVE-2021-36159 CVE-2022-28391 CVE-2022-37434
     steps:
       - name: Clone repository
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1  # v7.0.1
@@ -65,12 +63,9 @@ jobs:
         run: docker pull "$IMAGE"
       - name: Scan the image
         env:
-          EXPECTED: ${{ matrix.expected }}
           IMAGE: ${{ matrix.image }}
           NAME: ${{ matrix.name }}
-        run: |
-          read -ra expected <<< "$EXPECTED"
-          scripts/scan_image.sh "$NAME" "$IMAGE" "${expected[@]}"
+        run: scripts/scan_image.sh "$NAME" "$IMAGE"
       # a scanner that fails must not hide the results of the others
       - name: Show the summary
         if: always()

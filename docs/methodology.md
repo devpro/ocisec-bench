@@ -41,17 +41,16 @@ An undetermined finding is counted apart, never for or against a scanner.
 A package takes the label of its source package, because advisories are written at that level: `ssl_client` takes the label of `busybox`.
 
 The labels of an image are in [ground_truth](../ground_truth), in one JSON file per image, with a source and a reason for each finding.
-
-> [!NOTE]
-> The scan script checks a list of expected CVEs by identifier only.
-> Matching with the ground truth files, by package and version, is planned.
+The scan summary matches each report with this file, by vulnerability or alias, package and version.
+A vulnerability counts once, and is reported when at least one of its labelled packages is.
+A reported vulnerability without a label is counted as unlabelled.
 
 ## Comparison
 
 A total alone ranks nothing: a higher count can mean better detection or more noise.
 A study compares:
 
-- **Misses**: the expected vulnerabilities that are not reported
+- **Labels**: the true positives, the misses and the false positives of each scanner, according to the ground truth
 - **Overlap**: the findings that scanners share, and those that only one reports
 - **Data source**: the database behind each finding, such as a distribution advisory or the National Vulnerability Database (NVD)
 - **Severity**: the differences on a same vulnerability, since each scanner chooses its own source

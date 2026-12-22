@@ -23,14 +23,21 @@ Image           | Origin
 
 The figures count distinct CVEs.
 
-Image           | Scanner | Critical | High | Medium | Low | Total | Expected found
-----------------|---------|----------|------|--------|-----|-------|---------------
-`alpine-wait`   | Trivy   | 0        | 1    | 2      | 1   | 4     | None defined
-`alpine-wait`   | Grype   | 0        | 3    | 1      | 0   | 4     | None defined
-`alpine-3.14.0` | Trivy   | 3        | 17   | 5      | 0   | 25    | 4 of 4
-`alpine-3.14.0` | Grype   | 7        | 39   | 24     | 4   | 74    | 4 of 4
+Image           | Scanner | Critical | High | Medium | Low | Total
+----------------|---------|----------|------|--------|-----|------
+`alpine-wait`   | Trivy   | 0        | 1    | 2      | 1   | 4
+`alpine-wait`   | Grype   | 0        | 3    | 1      | 0   | 4
+`alpine-3.14.0` | Trivy   | 3        | 17   | 5      | 0   | 25
+`alpine-3.14.0` | Grype   | 7        | 39   | 24     | 4   | 74
 
-The expected CVEs of `alpine-3.14.0` are fixed in later Alpine packages:
+The reports of `alpine-3.14.0` are compared with its [ground truth](../ground_truth/alpine-3.14.0.json), written after the scan:
+
+Scanner | True positives | Misses | False positives | Undetermined | Unlabelled
+--------|----------------|--------|-----------------|--------------|-----------
+Trivy   | 4              | 44     | 0               | 0            | 21
+Grype   | 48             | 0      | 4               | 1            | 21
+
+Both scanners report 4 labelled CVEs, which later Alpine packages fix:
 
 CVE            | Package                      | Installed | Fixed
 ---------------|------------------------------|-----------|------------
@@ -41,7 +48,7 @@ CVE-2022-37434 | `zlib`                       | 1.2.11-r3 | 1.2.12-r2
 
 ## Reading
 
-**The expected list does not separate the scanners, the overlap does.**
+**The Alpine advisories do not separate the scanners, the overlap does.**
 On `alpine-3.14.0`, both scanners report the same 25 CVEs from the Alpine advisories, and Grype reports 49 more.
 
 **The gap comes from the data source.**
@@ -49,7 +56,7 @@ The 49 additional CVEs all come from the NVD, matched on the name and version of
 Trivy warns that this Alpine version is no longer supported and that its detection may be insufficient.
 
 **Most of the gap is real.**
-The [ground truth](../ground_truth/alpine-3.14.0.json) labels the 49 additional CVEs, from the advisories and the source code of each project:
+The ground truth labels the 49 additional CVEs, from the advisories and the source code of each project:
 
 Label          | CVEs | Reason
 ---------------|------|--------------------------------------------------------------------------------------------
@@ -67,8 +74,7 @@ A pipeline that blocks on high severities would therefore react to 1 CVE with Tr
 ## Limits
 
 - Two images of a single distribution, without any language package.
-- Four expected CVEs, checked by identifier only.
 - One build tool and one archive format, so nothing is concluded on OCI layers.
-- The labels cover the 4 expected CVEs and the 49 additional ones, not the 21 other CVEs that both scanners report.
+- The labels cover 4 of the 25 CVEs that both scanners report, and the 49 additional ones.
 - The labels start from the reports, so a vulnerability that both scanners miss is not visible.
 - The labels of 5 CVEs in BusyBox and zlib rely in part on a reading of the source code.

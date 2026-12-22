@@ -33,5 +33,6 @@ The main barrier is the user namespace of the kernel, which is enough for old pu
 ## Add an image
 
 An image is an entry of the matrix in [scan.yml](.github/workflows/scan.yml), pinned by digest.
-A vulnerable image is never added as a sample, nor fetched into the Docker daemon of a workstation: the entry names a public image and its expected CVEs.
+A vulnerable image is never added as a sample, nor fetched into the Docker daemon of a workstation: the entry names a public image.
+Its known vulnerabilities go in `ground_truth/<name>.json`, where `<name>` is the one of the matrix entry.
 The [methodology](docs/methodology.md#content-to-test) lists the planned content.

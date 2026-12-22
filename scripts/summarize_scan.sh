@@ -1,15 +1,15 @@
 #!/usr/bin/env bash
-# summarizes the reports that scan_image.sh saved, without scanning again
+# summarizes the reports that scan_image.sh saved, without scanning again, and compares them with the ground truth of the image
 set -euo pipefail
 
-if [[ $# -lt 1 ]]; then
-  echo "Usage: scripts/summarize_scan.sh <name> [<expected CVE>...]" >&2
+if [[ $# -ne 1 ]]; then
+  echo "Usage: scripts/summarize_scan.sh <name>" >&2
   exit 1
 fi
 
 name="$1"
-shift
 report="report/${name}"
+truth="$(dirname "$0")/../ground_truth/${name}.json"
 scanners=(trivy grype)
 
 if [[ ! -d "$report" ]]; then
@@ -74,6 +74,27 @@ for scanner in "${scanners[@]}"; do
   fi
 done
 
+# compares a report with the ground truth, by vulnerability or alias, package and installed version
+# a vulnerability counts once, and is reported when at least one of its labelled packages is
+# the reported ones that match no label are unlabelled, so that the labels and the unlabelled ones add up to the total
+if [[ -f "$truth" ]]; then
+  jq -r '.findings[] | . as $finding | ([.id] + .aliases)[] as $id | .packages[]
+    | [$id, .name, .version, $finding.label, $finding.id] | @tsv' "$truth" > "${work}/truth.tsv"
+  for scanner in "${completed[@]}"; do
+    awk -F '\t' -v missed="${work}/${scanner}.missed" '
+      FNR == NR { label[$1, $2, $3] = $4; id[$1, $2, $3] = $5; if ($4 == "true positive") expected[$5] = 1; next }
+      { reported[$1] = 1 }
+      ($1, $3, $4) in label { matched[$1] = 1; found[id[$1, $3, $4]] = label[$1, $3, $4] }
+      END {
+        for (key in found) count[found[key]]++
+        for (key in reported) if (!(key in matched)) unlabelled++
+        for (key in expected) if (!(key in found)) { misses++; print key > missed }
+        printf "%d | %d | %d | %d | %d\n", count["true positive"], misses, count["false positive"], count["undetermined"], unlabelled
+      }
+    ' "${work}/truth.tsv" "${report}/${scanner}.tsv" > "${work}/${scanner}.labels"
+  done
+fi
+
 # vulnerabilities that no other scanner reports
 for scanner in "${completed[@]}"; do
   : > "${work}/others"
@@ -90,24 +111,31 @@ done
     jq -r '"- Date: \(.date)", "- Commit: `\(.commit)`", "- Image: `\(.image)`", "- Image ID: `\(.id)`", (.digests[] | "- Digest: `\(.)`")' "${report}/study.json"
     echo
   fi
-  echo "Scanner | Version | Database | Critical | High | Medium | Low | Other | Total | Expected found | Missed"
-  echo "--------|---------|----------|----------|------|--------|-----|-------|-------|----------------|-------"
+  echo "Scanner | Version | Database | Critical | High | Medium | Low | Other | Total"
+  echo "--------|---------|----------|----------|------|--------|-----|-------|-------"
   for scanner in "${scanners[@]}"; do
     if ! scanned "$scanner"; then
-      echo "${scanner} | error | - | - | - | - | - | - | - | - | -"
+      echo "${scanner} | error | - | - | - | - | - | - | -"
       continue
     fi
-    found=0
-    missed=""
-    for expected in "$@"; do
-      if grep -qxF "$expected" "${work}/${scanner}.ids"; then
-        found=$((found + 1))
-      else
-        missed+="${expected} "
+    echo "${scanner} | $(version "$scanner") | $(database "$scanner") | $(severities "$scanner")"
+  done
+  echo
+  if [[ ! -f "$truth" ]]; then
+    echo "No ground truth for this image."
+  elif [[ ${#completed[@]} -gt 0 ]]; then
+    echo "Scanner | True positives | Misses | False positives | Undetermined | Unlabelled"
+    echo "--------|----------------|--------|-----------------|--------------|-----------"
+    for scanner in "${completed[@]}"; do
+      echo "${scanner} | $(cat "${work}/${scanner}.labels")"
+    done
+    for scanner in "${completed[@]}"; do
+      if [[ -s "${work}/${scanner}.missed" ]]; then
+        echo
+        echo "Missed by ${scanner}: $(sort -V "${work}/${scanner}.missed" | paste -s -d ' ')"
       fi
     done
-    echo "${scanner} | $(version "$scanner") | $(database "$scanner") | $(severities "$scanner") | ${found}/$# | ${missed:-none}"
-  done
+  fi
   echo
   if [[ ${#completed[@]} -lt 2 ]]; then
     echo "The overlap needs the reports of two scanners."

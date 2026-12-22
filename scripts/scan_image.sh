@@ -2,14 +2,13 @@
 # saves a local image once, and runs every scanner on that same archive, without starting a container from the image
 set -euo pipefail
 
-if [[ $# -lt 2 ]]; then
-  echo "Usage: scripts/scan_image.sh <name> <image> [<expected CVE>...]" >&2
+if [[ $# -ne 2 ]]; then
+  echo "Usage: scripts/scan_image.sh <name> <image>" >&2
   exit 1
 fi
 
 name="$1"
 image="$2"
-shift 2
 report="report/${name}"
 archive="${report}/image.tar"
 
@@ -40,5 +39,5 @@ if ! grype "docker-archive:${archive}" --quiet --output json --file "${report}/g
   failed=1
 fi
 
-"$(dirname "$0")/summarize_scan.sh" "$name" "$@"
+"$(dirname "$0")/summarize_scan.sh" "$name"
 exit "$failed"
