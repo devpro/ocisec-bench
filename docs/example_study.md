@@ -8,7 +8,7 @@ It illustrates the [methodology](methodology.md), and is neither a ranking nor a
 Item                  | Value
 ----------------------|----------------------------------------------------------
 Date                  | 2026-12-22
-Commit                | `20a733a`
+Commit                | `77ec912`
 Environment           | Local run with IstarCI, in an isolated Docker daemon
 Trivy                 | 0.77.0, database updated on 2026-12-22
 Grype                 | 0.124.0, database built on 2026-12-22
@@ -18,6 +18,7 @@ Image           | Origin
 ----------------|--------------------------------------------------------------------------------------------
 `alpine-wait`   | Built from [samples/alpine-wait](../samples/alpine-wait/Dockerfile), based on Alpine 3.25.1
 `alpine-3.14.0` | `alpine:3.14.0@sha256:adab3844f497ab9171f070d4cae4114b5aec565ac772e2f2579405b78be67c96`
+`ubi9-minimal`  | `registry.access.redhat.com/ubi9/ubi-minimal:9.9-1797914194@sha256:86638b0af48c43458a1f8ea850d0847137359b95d0db1615672affd49bf4e88b`
 
 ## Results
 
@@ -29,8 +30,10 @@ Image           | Scanner | Critical | High | Medium | Low | Total
 `alpine-wait`   | Grype   | 0        | 3    | 1      | 0   | 4
 `alpine-3.14.0` | Trivy   | 3        | 17   | 5      | 0   | 25
 `alpine-3.14.0` | Grype   | 7        | 39   | 24     | 4   | 74
+`ubi9-minimal`  | Trivy   | 0        | 4    | 57     | 74  | 135
+`ubi9-minimal`  | Grype   | 0        | 4    | 56     | 73  | 133
 
-The reports of `alpine-3.14.0` are compared with its [ground truth](../ground_truth/alpine-3.14.0.json), written after the scan:
+The reports of `alpine-3.14.0` are compared with its [ground truth](../ground_truth/alpine-3.14.0.json), written from the reports of an earlier scan:
 
 Scanner | True positives | Misses | False positives | Undetermined | Unlabelled
 --------|----------------|--------|-----------------|--------------|-----------
@@ -71,13 +74,19 @@ Undetermined   | 1    | `CVE-2026-40200` depends on the virtual memory of the ho
 On this unsupported distribution, Trivy misses 44 vulnerabilities that Grype reports, and Grype adds 4 wrong findings.
 An affected version is not always exploitable: many of these vulnerabilities need an uncommon use of the library.
 
+**On a supported distribution, the scanners almost agree.**
+On `ubi9-minimal`, both scanners rely on the data of Red Hat, and report the same 133 CVEs with the same severities.
+Neither lists a fixed version for any of them, since the image is recent.
+Trivy reports 2 more: `CVE-2026-18839`, which Red Hat still investigates, and `CVE-2026-155100`, which had no page in the Red Hat security data on the day of the study.
+
 **A same finding can have two severities.**
 On `alpine-wait`, both scanners report the same 4 CVEs, but only one has the same severity in both reports.
 A pipeline that blocks on high severities would therefore react to 1 CVE with Trivy, and to 3 with Grype.
 
 ## Limits
 
-- Two images of a single distribution, without any language package.
+- Three images of two distributions, without any language package.
+- The findings of `alpine-wait` and `ubi9-minimal` are not labelled, so nothing is concluded on their false positives, nor on backported fixes.
 - One build tool and one archive format, so nothing is concluded on OCI layers.
 - The labels cover every reported CVE of `alpine-3.14.0`, but start from the reports, so a vulnerability that both scanners miss is not visible.
 - The labels of 5 CVEs in BusyBox and zlib rely in part on a reading of the source code.

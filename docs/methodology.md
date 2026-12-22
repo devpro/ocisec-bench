@@ -62,7 +62,7 @@ Content                                                               | Purpose 
 Up to date Alpine image                                               | Reference with few findings                      | Available
 Old Alpine image, no longer supported                                 | Known vulnerabilities, end of life distribution  | Available
 Debian or Ubuntu image                                                | Another package database                         | Planned
-Image of the Red Hat family                                           | Backported fixes                                 | Planned
+Image of the Red Hat family                                           | Backported fixes                                 | Available
 Distroless image                                                      | Reduced package metadata                         | Planned
 npm, Python, Java and Go content                                      | Language packages                                | Planned
 Software installed without a package manager                          | Detection without package metadata               | Planned
