@@ -64,8 +64,9 @@ Old Alpine image, no longer supported                                 | Known vu
 Debian or Ubuntu image                                                | Another package database                         | Planned
 Image of the Red Hat family                                           | Backported fixes                                 | Available
 Distroless image                                                      | Reduced package metadata                         | Planned
-npm, Python, Java and Go content                                      | Language packages                                | Planned
-Software installed without a package manager                          | Detection without package metadata               | Planned
+npm content                                                           | Language packages                                | Available
+Python, Java and Go content                                           | Language packages                                | Planned
+Software installed without a package manager                          | Detection without package metadata               | Available
 Deleted package database, or package removed in a later layer         | Reading of the layers                            | Planned
 Same content from several builders (BuildKit, Buildah)                | Influence of the build tool                      | Planned
 Same image in several formats (Docker archive, OCI archive, registry) | Influence of the format                          | Planned
