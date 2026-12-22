@@ -1,0 +1,64 @@
+# Example study
+
+This page shows what a local study looks like, with the figures of one real run.
+It illustrates the [methodology](methodology.md), and is neither a ranking nor a reference result.
+
+## Conditions
+
+Item                  | Value
+----------------------|----------------------------------------------------------
+Date                  | 2026-12-22
+Commit                | `44a67b2`
+Environment           | Local run with IstarCI, in an isolated Docker daemon
+Trivy                 | 0.77.0, database date not recorded
+Grype                 | 0.124.0, database built on 2026-12-21
+Settings              | Default detection settings, vulnerabilities only
+
+Image           | Origin
+----------------|--------------------------------------------------------------------------------------------
+`alpine-wait`   | Built from [samples/alpine-wait](../samples/alpine-wait/Dockerfile), based on Alpine 3.25.1
+`alpine-3.14.0` | `alpine:3.14.0@sha256:adab3844f497ab9171f070d4cae4114b5aec565ac772e2f2579405b78be67c96`
+
+## Results
+
+The figures count distinct CVEs.
+
+Image           | Scanner | Critical | High | Medium | Low | Total | Expected found
+----------------|---------|----------|------|--------|-----|-------|---------------
+`alpine-wait`   | Trivy   | 0        | 1    | 2      | 1   | 4     | None defined
+`alpine-wait`   | Grype   | 0        | 3    | 1      | 0   | 4     | None defined
+`alpine-3.14.0` | Trivy   | 3        | 17   | 5      | 0   | 25    | 4 of 4
+`alpine-3.14.0` | Grype   | 7        | 39   | 24     | 4   | 74    | 4 of 4
+
+The expected CVEs of `alpine-3.14.0` are fixed in later Alpine packages:
+
+CVE            | Package                      | Installed | Fixed
+---------------|------------------------------|-----------|------------
+CVE-2021-3711  | `libcrypto1.1`, `libssl1.1`  | 1.1.1k-r0 | 1.1.1l-r0
+CVE-2021-36159 | `apk-tools`                  | 2.12.5-r1 | 2.12.6-r0
+CVE-2022-28391 | `busybox`, `ssl_client`      | 1.33.1-r2 | 1.33.1-r7
+CVE-2022-37434 | `zlib`                       | 1.2.11-r3 | 1.2.12-r2
+
+## Reading
+
+**The expected list does not separate the scanners, the overlap does.**
+On `alpine-3.14.0`, both scanners report the same 25 CVEs from the Alpine advisories, and Grype reports 49 more.
+
+**The gap comes from the data source.**
+The 49 additional CVEs all come from the NVD, matched on the name and version of the software rather than on an Alpine advisory.
+Trivy warns that this Alpine version is no longer supported and that its detection may be insufficient.
+
+**The gap is not a verdict.**
+The 49 CVEs are undetermined: they can be vulnerabilities that the distribution no longer tracks, or wrong matches.
+Each one needs a source before it counts for or against a scanner.
+
+**A same finding can have two severities.**
+On `alpine-wait`, both scanners report the same 4 CVEs, but only one has the same severity in both reports.
+A pipeline that blocks on high severities would therefore react to 1 CVE with Trivy, and to 3 with Grype.
+
+## Limits
+
+- Two images of a single distribution, without any language package.
+- Four expected CVEs, checked by identifier only.
+- One build tool and one archive format, so nothing is concluded on OCI layers.
+- No measure of false positives.

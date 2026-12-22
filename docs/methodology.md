@@ -1,0 +1,82 @@
+# Methodology
+
+This page defines what is tested, how a finding is judged, and what a study must record.
+Items marked as planned are not implemented yet.
+
+## Questions
+
+1. **Detection**: which known vulnerabilities does a scanner report, which ones does it miss, and which findings are wrong?
+2. **OCI layers**: do the findings change when the same content is built by another tool, or saved in another format?
+3. **Self-hosted setups**: what does a scanner need to run, such as a Docker daemon, privileges, credentials or network access?
+
+## Scope
+
+The benchmark covers known vulnerabilities in operating system packages and language packages.
+Secrets, misconfigurations, malware and runtime detection are out of scope.
+
+## Protocol
+
+1. An image is pinned by digest, so that its content never changes between two studies.
+2. It is saved once as an archive, and never started.
+3. Each scanner reads that same archive with its default detection settings.
+4. The raw JSON report of each scanner is kept, so that every figure can be traced back to a finding.
+
+A finding is a result and never fails a scan, whereas an error of a scanner does.
+
+## Ground truth
+
+A finding is identified by its vulnerability, its package and the installed version.
+The aliases of a vulnerability, such as a CVE and a GHSA identifier, count as one.
+
+Label          | Meaning
+---------------|--------------------------------------------------------------------------------------------
+True positive  | The installed version is affected, according to a cited source
+False positive | The installed version is not affected, for example because the distribution backported the fix
+Undetermined   | No source settles the question yet
+Miss           | A true positive that a scanner does not report
+
+The source is the advisory of the distribution or of the package maintainer.
+The agreement of several scanners is not a proof, because they often read the same data.
+An undetermined finding is counted apart, never for or against a scanner.
+
+> [!NOTE]
+> The scan script checks a list of expected CVEs by identifier only.
+> Matching by package and version, and labelling false positives, are planned.
+
+## Comparison
+
+A total alone ranks nothing: a higher count can mean better detection or more noise.
+A study compares:
+
+- **Misses**: the expected vulnerabilities that are not reported
+- **Overlap**: the findings that scanners share, and those that only one reports
+- **Data source**: the database behind each finding, such as a distribution advisory or the National Vulnerability Database (NVD)
+- **Severity**: the differences on a same vulnerability, since each scanner chooses its own source
+
+## Content to test
+
+Content                                                               | Purpose                                          | Status
+----------------------------------------------------------------------|--------------------------------------------------|----------
+Up to date Alpine image                                               | Reference with few findings                      | Available
+Old Alpine image, no longer supported                                 | Known vulnerabilities, end of life distribution  | Available
+Debian or Ubuntu image                                                | Another package database                         | Planned
+Image of the Red Hat family                                           | Backported fixes                                 | Planned
+Distroless image                                                      | Reduced package metadata                         | Planned
+npm, Python, Java and Go content                                      | Language packages                                | Planned
+Software installed without a package manager                          | Detection without package metadata               | Planned
+Deleted package database, or package removed in a later layer         | Reading of the layers                            | Planned
+Same content from several builders (BuildKit, Buildah)                | Influence of the build tool                      | Planned
+Same image in several formats (Docker archive, OCI archive, registry) | Influence of the format                          | Planned
+
+## Study record
+
+Vulnerability databases change every day, so a result is only valid with its conditions.
+A study states:
+
+- The date, and the commit of this repository
+- The digest of each image
+- The version of each scanner, and the date of its vulnerability database
+- The settings that differ from the default ones
+- The limits of its conclusions
+
+The [example study](example_study.md) applies this method.

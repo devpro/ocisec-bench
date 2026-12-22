@@ -16,13 +16,14 @@ istarci install-hook .
 
 ## Run the scans
 
-The [Scan](https://github.com/devpro/ocisec-bench/actions/workflows/scan.yml) workflow is started by hand on GitHub, on a virtual machine that is deleted after the job.
-
-IstarCI runs it locally, on a committed version:
+A study runs locally, with IstarCI, on a committed version:
 
 ```bash
 istarci run --workflow scan.yml
 ```
+
+The reports are kept for 14 days in `~/.istarci/artifacts/<run>/<job>/`: a summary, and the raw JSON of each scanner.
+The [methodology](docs/methodology.md) lists what to record with them, and the [example study](docs/example_study.md) shows the expected result.
 
 The scan images stay in a rootless Docker daemon that belongs to the job and is deleted with it, and `istarci:images` lists them as "not scanned, isolated".
 This needs `runner.isolatedDocker` in [.istarci.yml](.istarci.yml), and the repository listed under `checks.images.untrusted` in `~/.istarci/config.yml`.
@@ -33,3 +34,4 @@ The main barrier is the user namespace of the kernel, which is enough for old pu
 
 An image is an entry of the matrix in [scan.yml](.github/workflows/scan.yml), pinned by digest.
 A vulnerable image is never added as a sample, nor fetched into the Docker daemon of a workstation: the entry names a public image and its expected CVEs.
+The [methodology](docs/methodology.md#content-to-test) lists the planned content.
