@@ -29,6 +29,10 @@ jobs:
           - name: alpine-3.14.0
             image: alpine:3.14.0@sha256:adab3844f497ab9171f070d4cae4114b5aec565ac772e2f2579405b78be67c96
             dockerfile: ""
+          # recent image of the Red Hat family, where fixes are backported without a change of the upstream version
+          - name: ubi9-minimal
+            image: registry.access.redhat.com/ubi9/ubi-minimal:9.9-1797914194@sha256:86638b0af48c43458a1f8ea850d0847137359b95d0db1615672affd49bf4e88b
+            dockerfile: ""
     steps:
       - name: Clone repository
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1  # v7.0.1
