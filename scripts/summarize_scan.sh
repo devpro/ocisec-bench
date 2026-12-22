@@ -159,8 +159,8 @@ done
   # a finding is compared with its severity, package, version and data source
   if [[ -d "${report}/formats" ]]; then
     echo
-    echo "Scanner | Format | Findings | Missing from the Docker archive ones | Added to them"
-    echo "--------|--------|----------|-------------------------------------|--------------"
+    echo "Scanner | Variant | Findings | Missing from the Docker archive ones | Added to them"
+    echo "--------|---------|----------|-------------------------------------|--------------"
     for scanner in "${completed[@]}"; do
       echo "${scanner} | docker-archive | $(wc -l < "${report}/${scanner}.tsv") | reference | reference"
       for output in "${report}"/formats/*/; do

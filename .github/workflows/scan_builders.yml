@@ -1,0 +1,54 @@
+name: Scan builders
+
+on:
+  # starts only by hand, because a scan fetches third-party images, which is always a deliberate choice
+  workflow_dispatch: {}
+
+concurrency:
+  group: scan-builders-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+permissions:
+  contents: read
+
+jobs:
+  # the name starts with "scan", which gives the job a Docker daemon of its own in a local run, see .istarci.yml
+  scan-builders:
+    name: Scan builders ${{ matrix.name }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    strategy:
+      fail-fast: false
+      matrix:
+        name: [alpine-wait, alpine-removed-package, alpine-deleted-database]
+    env:
+      NAME: ${{ matrix.name }}
+      IMAGE: ocisec-bench/${{ matrix.name }}:scan
+    steps:
+      - name: Clone repository
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1  # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Install the scanners
+        uses: ./.github/actions/setup-scanners
+      - name: Build with BuildKit
+        run: docker build --pull --tag "$IMAGE" --file "samples/${NAME}/Dockerfile" .
+      - name: Build with Buildah
+        env:
+          BUILDAH_IMAGE: quay.io/buildah/stable:v1.46.1@sha256:49704a3207d1730be2980be68985e9802295457c0dc14585bc9352040817f855
+        run: scripts/build_with_buildah.sh "samples/${NAME}/Dockerfile" "$IMAGE" "${RUNNER_TEMP}/buildah.tar"
+      - name: Scan the images
+        run: scripts/scan_image.sh "$NAME" "$IMAGE" "${RUNNER_TEMP}/buildah.tar"
+      # a scanner that fails must not hide the results of the others
+      - name: Show the summary
+        if: always()
+        run: |
+          if [[ -f "report/${NAME}/summary.md" ]]; then
+            cat "report/${NAME}/summary.md" >> "$GITHUB_STEP_SUMMARY"
+          fi
+      - name: Keep the report
+        if: always()
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9  # v7.0.2
+        with:
+          name: report-builders-${{ matrix.name }}
+          path: report/

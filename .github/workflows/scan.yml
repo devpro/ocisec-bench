@@ -50,41 +50,8 @@ jobs:
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1  # v7.0.1
         with:
           persist-credentials: false
-      - name: Install Trivy
-        uses: devpro/github-workflow-parts/actions/trivy/setup@cab5721c896a7929bb84381a391df161e70facc9
-        with:
-          trivy-version: "0.77.0"
-      - name: Install Grype
-        env:
-          GRYPE_VERSION: "0.124.0"
-        run: |
-          url="https://github.com/anchore/grype/releases/download/v${GRYPE_VERSION}"
-          archive="grype_${GRYPE_VERSION}_linux_amd64.tar.gz"
-          mkdir -p "${RUNNER_TEMP}/grype"
-          cd "${RUNNER_TEMP}/grype"
-          curl -fsSLO "${url}/${archive}"
-          curl -fsSL "${url}/grype_${GRYPE_VERSION}_checksums.txt" | grep " ${archive}\$" | sha256sum --check --strict
-          tar -xzf "$archive" grype
-          echo "${RUNNER_TEMP}/grype" >> "$GITHUB_PATH"
-      # already present on a runner of GitHub, not in the image of a local run, where a job has no root access
-      # the signed packages of Ubuntu are then unpacked in a directory of the job, without being installed
-      - name: Install Skopeo
-        run: |
-          if command -v skopeo; then
-            exit 0
-          fi
-          root="${RUNNER_TEMP}/skopeo"
-          mkdir -p "${root}/bin" "${root}/lists/partial" "${root}/cache/archives/partial"
-          options=(-o "Dir::State::Lists=${root}/lists" -o "Dir::Cache=${root}/cache" -o "Debug::NoLocking=1" -o "APT::Sandbox::User=$(id -un)")
-          apt-get "${options[@]}" -qq update
-          apt-get "${options[@]}" -qq install --yes --no-install-recommends --download-only skopeo
-          for package in "${root}"/cache/archives/*.deb; do
-            dpkg -x "$package" "${root}/files"
-          done
-          printf '#!/usr/bin/env bash\nLD_LIBRARY_PATH="%s" exec "%s" "$@"\n' "${root}/files/usr/lib/x86_64-linux-gnu" "${root}/files/usr/bin/skopeo" > "${root}/bin/skopeo"
-          chmod +x "${root}/bin/skopeo"
-          "${root}/bin/skopeo" --version
-          echo "${root}/bin" >> "$GITHUB_PATH"
+      - name: Install the scanners
+        uses: ./.github/actions/setup-scanners
       - name: Build the image
         if: matrix.dockerfile != ''
         env:
