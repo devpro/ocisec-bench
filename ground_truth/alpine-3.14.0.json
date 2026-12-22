@@ -4,7 +4,37 @@
   "reviewed": "2026-12-22",
   "findings": [
     {
+      "id": "CVE-2018-25032",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "zlib",
+          "version": "1.2.11-r3"
+        }
+      ],
+      "source": "https://secdb.alpinelinux.org/v3.14/main.json",
+      "reason": "Alpine 3.14 fixes it in zlib 1.2.12-r0, and the image holds 1.2.11-r3."
+    },
+    {
       "id": "CVE-2021-3711",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "libcrypto1.1",
+          "version": "1.1.1k-r0"
+        },
+        {
+          "name": "libssl1.1",
+          "version": "1.1.1k-r0"
+        }
+      ],
+      "source": "https://secdb.alpinelinux.org/v3.14/main.json",
+      "reason": "Alpine 3.14 fixes it in openssl 1.1.1l-r0, and the image holds 1.1.1k-r0."
+    },
+    {
+      "id": "CVE-2021-3712",
       "aliases": [],
       "label": "true positive",
       "packages": [
@@ -49,6 +79,265 @@
       ],
       "source": "https://secdb.alpinelinux.org/v3.14/main.json",
       "reason": "Alpine 3.14 fixes it in apk-tools 2.12.6-r0, and the image holds 2.12.5-r1."
+    },
+    {
+      "id": "CVE-2021-42374",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "busybox",
+          "version": "1.33.1-r2"
+        },
+        {
+          "name": "ssl_client",
+          "version": "1.33.1-r2"
+        }
+      ],
+      "source": "https://secdb.alpinelinux.org/v3.14/main.json",
+      "reason": "Alpine 3.14 fixes it in busybox 1.33.1-r4, and the image holds 1.33.1-r2."
+    },
+    {
+      "id": "CVE-2021-42375",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "busybox",
+          "version": "1.33.1-r2"
+        },
+        {
+          "name": "ssl_client",
+          "version": "1.33.1-r2"
+        }
+      ],
+      "source": "https://secdb.alpinelinux.org/v3.14/main.json",
+      "reason": "Alpine 3.14 fixes it in busybox 1.33.1-r5, and the image holds 1.33.1-r2."
+    },
+    {
+      "id": "CVE-2021-42378",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "busybox",
+          "version": "1.33.1-r2"
+        },
+        {
+          "name": "ssl_client",
+          "version": "1.33.1-r2"
+        }
+      ],
+      "source": "https://secdb.alpinelinux.org/v3.14/main.json",
+      "reason": "Alpine 3.14 fixes it in busybox 1.33.1-r6, and the image holds 1.33.1-r2."
+    },
+    {
+      "id": "CVE-2021-42379",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "busybox",
+          "version": "1.33.1-r2"
+        },
+        {
+          "name": "ssl_client",
+          "version": "1.33.1-r2"
+        }
+      ],
+      "source": "https://secdb.alpinelinux.org/v3.14/main.json",
+      "reason": "Alpine 3.14 fixes it in busybox 1.33.1-r6, and the image holds 1.33.1-r2."
+    },
+    {
+      "id": "CVE-2021-42380",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "busybox",
+          "version": "1.33.1-r2"
+        },
+        {
+          "name": "ssl_client",
+          "version": "1.33.1-r2"
+        }
+      ],
+      "source": "https://secdb.alpinelinux.org/v3.14/main.json",
+      "reason": "Alpine 3.14 fixes it in busybox 1.33.1-r6, and the image holds 1.33.1-r2."
+    },
+    {
+      "id": "CVE-2021-42381",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "busybox",
+          "version": "1.33.1-r2"
+        },
+        {
+          "name": "ssl_client",
+          "version": "1.33.1-r2"
+        }
+      ],
+      "source": "https://secdb.alpinelinux.org/v3.14/main.json",
+      "reason": "Alpine 3.14 fixes it in busybox 1.33.1-r6, and the image holds 1.33.1-r2."
+    },
+    {
+      "id": "CVE-2021-42382",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "busybox",
+          "version": "1.33.1-r2"
+        },
+        {
+          "name": "ssl_client",
+          "version": "1.33.1-r2"
+        }
+      ],
+      "source": "https://secdb.alpinelinux.org/v3.14/main.json",
+      "reason": "Alpine 3.14 fixes it in busybox 1.33.1-r6, and the image holds 1.33.1-r2."
+    },
+    {
+      "id": "CVE-2021-42383",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "busybox",
+          "version": "1.33.1-r2"
+        },
+        {
+          "name": "ssl_client",
+          "version": "1.33.1-r2"
+        }
+      ],
+      "source": "https://secdb.alpinelinux.org/v3.14/main.json",
+      "reason": "Alpine 3.14 fixes it in busybox 1.33.1-r6, and the image holds 1.33.1-r2."
+    },
+    {
+      "id": "CVE-2021-42384",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "busybox",
+          "version": "1.33.1-r2"
+        },
+        {
+          "name": "ssl_client",
+          "version": "1.33.1-r2"
+        }
+      ],
+      "source": "https://secdb.alpinelinux.org/v3.14/main.json",
+      "reason": "Alpine 3.14 fixes it in busybox 1.33.1-r6, and the image holds 1.33.1-r2."
+    },
+    {
+      "id": "CVE-2021-42385",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "busybox",
+          "version": "1.33.1-r2"
+        },
+        {
+          "name": "ssl_client",
+          "version": "1.33.1-r2"
+        }
+      ],
+      "source": "https://secdb.alpinelinux.org/v3.14/main.json",
+      "reason": "Alpine 3.14 fixes it in busybox 1.33.1-r6, and the image holds 1.33.1-r2."
+    },
+    {
+      "id": "CVE-2021-42386",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "busybox",
+          "version": "1.33.1-r2"
+        },
+        {
+          "name": "ssl_client",
+          "version": "1.33.1-r2"
+        }
+      ],
+      "source": "https://secdb.alpinelinux.org/v3.14/main.json",
+      "reason": "Alpine 3.14 fixes it in busybox 1.33.1-r6, and the image holds 1.33.1-r2."
+    },
+    {
+      "id": "CVE-2022-0778",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "libcrypto1.1",
+          "version": "1.1.1k-r0"
+        },
+        {
+          "name": "libretls",
+          "version": "3.3.3-r0"
+        },
+        {
+          "name": "libssl1.1",
+          "version": "1.1.1k-r0"
+        }
+      ],
+      "source": "https://secdb.alpinelinux.org/v3.14/main.json",
+      "reason": "Alpine 3.14 fixes it in openssl 1.1.1n-r0 and in libretls 3.3.3p1-r3, and the image holds 1.1.1k-r0 and 3.3.3-r0."
+    },
+    {
+      "id": "CVE-2022-2097",
+      "aliases": [],
+      "label": "false positive",
+      "packages": [
+        {
+          "name": "libcrypto1.1",
+          "version": "1.1.1k-r0"
+        },
+        {
+          "name": "libssl1.1",
+          "version": "1.1.1k-r0"
+        }
+      ],
+      "source": "https://openssl-library.org/news/vulnerabilities-1.1.1/#CVE-2022-2097",
+      "reason": "OpenSSL limits it to 32-bit x86 platforms, and the image is built for amd64, although Alpine lists a fix for every architecture."
+    },
+    {
+      "id": "CVE-2022-4304",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "libcrypto1.1",
+          "version": "1.1.1k-r0"
+        },
+        {
+          "name": "libssl1.1",
+          "version": "1.1.1k-r0"
+        }
+      ],
+      "source": "https://secdb.alpinelinux.org/v3.14/main.json",
+      "reason": "Alpine 3.14 fixes it in openssl 1.1.1t-r0, and the image holds 1.1.1k-r0."
+    },
+    {
+      "id": "CVE-2022-4450",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "libcrypto1.1",
+          "version": "1.1.1k-r0"
+        },
+        {
+          "name": "libssl1.1",
+          "version": "1.1.1k-r0"
+        }
+      ],
+      "source": "https://secdb.alpinelinux.org/v3.14/main.json",
+      "reason": "Alpine 3.14 fixes it in openssl 1.1.1t-r0, and the image holds 1.1.1k-r0."
     },
     {
       "id": "CVE-2022-28391",
@@ -96,6 +385,74 @@
       ],
       "source": "https://github.com/mirror/busybox/commit/d417193cf37ca1005830d7e16f5fa7e1d8a44209",
       "reason": "BusyBox fixed it in June 2023, and the source of 1.33.1 has the same stack allocation without the added check."
+    },
+    {
+      "id": "CVE-2023-0215",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "libcrypto1.1",
+          "version": "1.1.1k-r0"
+        },
+        {
+          "name": "libssl1.1",
+          "version": "1.1.1k-r0"
+        }
+      ],
+      "source": "https://secdb.alpinelinux.org/v3.14/main.json",
+      "reason": "Alpine 3.14 fixes it in openssl 1.1.1t-r0, and the image holds 1.1.1k-r0."
+    },
+    {
+      "id": "CVE-2023-0286",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "libcrypto1.1",
+          "version": "1.1.1k-r0"
+        },
+        {
+          "name": "libssl1.1",
+          "version": "1.1.1k-r0"
+        }
+      ],
+      "source": "https://secdb.alpinelinux.org/v3.14/main.json",
+      "reason": "Alpine 3.14 fixes it in openssl 1.1.1t-r0, and the image holds 1.1.1k-r0."
+    },
+    {
+      "id": "CVE-2023-0464",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "libcrypto1.1",
+          "version": "1.1.1k-r0"
+        },
+        {
+          "name": "libssl1.1",
+          "version": "1.1.1k-r0"
+        }
+      ],
+      "source": "https://secdb.alpinelinux.org/v3.14/main.json",
+      "reason": "Alpine 3.14 fixes it in openssl 1.1.1t-r1, and the image holds 1.1.1k-r0."
+    },
+    {
+      "id": "CVE-2023-0465",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "libcrypto1.1",
+          "version": "1.1.1k-r0"
+        },
+        {
+          "name": "libssl1.1",
+          "version": "1.1.1k-r0"
+        }
+      ],
+      "source": "https://secdb.alpinelinux.org/v3.14/main.json",
+      "reason": "Alpine 3.14 fixes it in openssl 1.1.1t-r2, and the image holds 1.1.1k-r0."
     },
     {
       "id": "CVE-2023-0466",

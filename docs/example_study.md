@@ -34,10 +34,10 @@ The reports of `alpine-3.14.0` are compared with its [ground truth](../ground_tr
 
 Scanner | True positives | Misses | False positives | Undetermined | Unlabelled
 --------|----------------|--------|-----------------|--------------|-----------
-Trivy   | 4              | 44     | 0               | 0            | 21
-Grype   | 48             | 0      | 4               | 1            | 21
+Trivy   | 24             | 44     | 1               | 0            | 0
+Grype   | 68             | 0      | 5               | 1            | 0
 
-Both scanners report 4 labelled CVEs, which later Alpine packages fix:
+Later Alpine packages fix the CVEs that both scanners report, for example:
 
 CVE            | Package                      | Installed | Fixed
 ---------------|------------------------------|-----------|------------
@@ -50,6 +50,10 @@ CVE-2022-37434 | `zlib`                       | 1.2.11-r3 | 1.2.12-r2
 
 **The Alpine advisories do not separate the scanners, the overlap does.**
 On `alpine-3.14.0`, both scanners report the same 25 CVEs from the Alpine advisories, and Grype reports 49 more.
+
+**An agreement is not a proof.**
+Of these 25 CVEs, 24 are true positives and 1 is a false positive for both scanners.
+Alpine lists a fix for `CVE-2022-2097`, but OpenSSL limits it to 32-bit x86 platforms, and the image is built for amd64.
 
 **The gap comes from the data source.**
 The 49 additional CVEs all come from the NVD, matched on the name and version of the software rather than on an Alpine advisory.
@@ -75,6 +79,5 @@ A pipeline that blocks on high severities would therefore react to 1 CVE with Tr
 
 - Two images of a single distribution, without any language package.
 - One build tool and one archive format, so nothing is concluded on OCI layers.
-- The labels cover 4 of the 25 CVEs that both scanners report, and the 49 additional ones.
-- The labels start from the reports, so a vulnerability that both scanners miss is not visible.
+- The labels cover every reported CVE of `alpine-3.14.0`, but start from the reports, so a vulnerability that both scanners miss is not visible.
 - The labels of 5 CVEs in BusyBox and zlib rely in part on a reading of the source code.
