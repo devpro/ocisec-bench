@@ -1,0 +1,896 @@
+{
+  "name": "alpine-3.14.0",
+  "image": "alpine:3.14.0@sha256:adab3844f497ab9171f070d4cae4114b5aec565ac772e2f2579405b78be67c96",
+  "reviewed": "2026-12-22",
+  "findings": [
+    {
+      "id": "CVE-2021-3711",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "libcrypto1.1",
+          "version": "1.1.1k-r0"
+        },
+        {
+          "name": "libssl1.1",
+          "version": "1.1.1k-r0"
+        }
+      ],
+      "source": "https://secdb.alpinelinux.org/v3.14/main.json",
+      "reason": "Alpine 3.14 fixes it in openssl 1.1.1l-r0, and the image holds 1.1.1k-r0."
+    },
+    {
+      "id": "CVE-2021-4160",
+      "aliases": [],
+      "label": "false positive",
+      "packages": [
+        {
+          "name": "libcrypto1.1",
+          "version": "1.1.1k-r0"
+        },
+        {
+          "name": "libssl1.1",
+          "version": "1.1.1k-r0"
+        }
+      ],
+      "source": "https://openssl-library.org/news/vulnerabilities-1.1.1/#CVE-2021-4160",
+      "reason": "OpenSSL limits it to MIPS platforms, and the image is built for amd64."
+    },
+    {
+      "id": "CVE-2021-36159",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "apk-tools",
+          "version": "2.12.5-r1"
+        }
+      ],
+      "source": "https://secdb.alpinelinux.org/v3.14/main.json",
+      "reason": "Alpine 3.14 fixes it in apk-tools 2.12.6-r0, and the image holds 2.12.5-r1."
+    },
+    {
+      "id": "CVE-2022-28391",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "busybox",
+          "version": "1.33.1-r2"
+        },
+        {
+          "name": "ssl_client",
+          "version": "1.33.1-r2"
+        }
+      ],
+      "source": "https://secdb.alpinelinux.org/v3.14/main.json",
+      "reason": "Alpine 3.14 fixes it in busybox 1.33.1-r7, and the image holds 1.33.1-r2."
+    },
+    {
+      "id": "CVE-2022-37434",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "zlib",
+          "version": "1.2.11-r3"
+        }
+      ],
+      "source": "https://secdb.alpinelinux.org/v3.14/main.json",
+      "reason": "Alpine 3.14 fixes it in zlib 1.2.12-r2, and the image holds 1.2.11-r3."
+    },
+    {
+      "id": "CVE-2022-48174",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "busybox",
+          "version": "1.33.1-r2"
+        },
+        {
+          "name": "ssl_client",
+          "version": "1.33.1-r2"
+        }
+      ],
+      "source": "https://github.com/mirror/busybox/commit/d417193cf37ca1005830d7e16f5fa7e1d8a44209",
+      "reason": "BusyBox fixed it in June 2023, and the source of 1.33.1 has the same stack allocation without the added check."
+    },
+    {
+      "id": "CVE-2023-0466",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "libcrypto1.1",
+          "version": "1.1.1k-r0"
+        },
+        {
+          "name": "libssl1.1",
+          "version": "1.1.1k-r0"
+        }
+      ],
+      "source": "https://openssl-library.org/news/vulnerabilities-1.1.1/#CVE-2023-0466",
+      "reason": "OpenSSL lists 1.1.1 before 1.1.1u as affected, and the image holds 1.1.1k."
+    },
+    {
+      "id": "CVE-2023-2650",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "libcrypto1.1",
+          "version": "1.1.1k-r0"
+        },
+        {
+          "name": "libssl1.1",
+          "version": "1.1.1k-r0"
+        }
+      ],
+      "source": "https://openssl-library.org/news/vulnerabilities-1.1.1/#CVE-2023-2650",
+      "reason": "OpenSSL lists 1.1.1 before 1.1.1u as affected, and the image holds 1.1.1k."
+    },
+    {
+      "id": "CVE-2023-3446",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "libcrypto1.1",
+          "version": "1.1.1k-r0"
+        },
+        {
+          "name": "libssl1.1",
+          "version": "1.1.1k-r0"
+        }
+      ],
+      "source": "https://openssl-library.org/news/vulnerabilities-1.1.1/#CVE-2023-3446",
+      "reason": "OpenSSL lists 1.1.1 before 1.1.1v as affected, and the image holds 1.1.1k."
+    },
+    {
+      "id": "CVE-2023-3817",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "libcrypto1.1",
+          "version": "1.1.1k-r0"
+        },
+        {
+          "name": "libssl1.1",
+          "version": "1.1.1k-r0"
+        }
+      ],
+      "source": "https://openssl-library.org/news/vulnerabilities-1.1.1/#CVE-2023-3817",
+      "reason": "OpenSSL lists 1.1.1 before 1.1.1v as affected, and the image holds 1.1.1k."
+    },
+    {
+      "id": "CVE-2023-4807",
+      "aliases": [],
+      "label": "false positive",
+      "packages": [
+        {
+          "name": "libcrypto1.1",
+          "version": "1.1.1k-r0"
+        },
+        {
+          "name": "libssl1.1",
+          "version": "1.1.1k-r0"
+        }
+      ],
+      "source": "https://openssl-library.org/news/vulnerabilities-1.1.1/#CVE-2023-4807",
+      "reason": "OpenSSL limits it to 64-bit Windows, and the image runs on Linux."
+    },
+    {
+      "id": "CVE-2023-5678",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "libcrypto1.1",
+          "version": "1.1.1k-r0"
+        },
+        {
+          "name": "libssl1.1",
+          "version": "1.1.1k-r0"
+        }
+      ],
+      "source": "https://openssl-library.org/news/vulnerabilities-1.1.1/#CVE-2023-5678",
+      "reason": "OpenSSL lists 1.1.1 before 1.1.1x as affected, and the image holds 1.1.1k."
+    },
+    {
+      "id": "CVE-2024-0727",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "libcrypto1.1",
+          "version": "1.1.1k-r0"
+        },
+        {
+          "name": "libssl1.1",
+          "version": "1.1.1k-r0"
+        }
+      ],
+      "source": "https://openssl-library.org/news/vulnerabilities-1.1.1/#CVE-2024-0727",
+      "reason": "OpenSSL lists 1.1.1 before 1.1.1x as affected, and the image holds 1.1.1k."
+    },
+    {
+      "id": "CVE-2024-2511",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "libcrypto1.1",
+          "version": "1.1.1k-r0"
+        },
+        {
+          "name": "libssl1.1",
+          "version": "1.1.1k-r0"
+        }
+      ],
+      "source": "https://openssl-library.org/news/vulnerabilities-1.1.1/#CVE-2024-2511",
+      "reason": "OpenSSL lists 1.1.1 before 1.1.1y as affected, and the image holds 1.1.1k."
+    },
+    {
+      "id": "CVE-2024-4741",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "libcrypto1.1",
+          "version": "1.1.1k-r0"
+        },
+        {
+          "name": "libssl1.1",
+          "version": "1.1.1k-r0"
+        }
+      ],
+      "source": "https://openssl-library.org/news/vulnerabilities-1.1.1/#CVE-2024-4741",
+      "reason": "OpenSSL lists 1.1.1 before 1.1.1y as affected, and the image holds 1.1.1k."
+    },
+    {
+      "id": "CVE-2024-5535",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "libcrypto1.1",
+          "version": "1.1.1k-r0"
+        },
+        {
+          "name": "libssl1.1",
+          "version": "1.1.1k-r0"
+        }
+      ],
+      "source": "https://openssl-library.org/news/vulnerabilities-1.1.1/#CVE-2024-5535",
+      "reason": "OpenSSL lists 1.1.1 before 1.1.1za as affected, and the image holds 1.1.1k."
+    },
+    {
+      "id": "CVE-2024-9143",
+      "aliases": [],
+      "label": "false positive",
+      "packages": [
+        {
+          "name": "libcrypto1.1",
+          "version": "1.1.1k-r0"
+        },
+        {
+          "name": "libssl1.1",
+          "version": "1.1.1k-r0"
+        }
+      ],
+      "source": "https://github.com/alpinelinux/aports/blob/v3.14.0/main/openssl/APKBUILD",
+      "reason": "It concerns binary elliptic curves only, and Alpine builds openssl 1.1.1k-r0 with no-ec2m."
+    },
+    {
+      "id": "CVE-2024-13176",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "libcrypto1.1",
+          "version": "1.1.1k-r0"
+        },
+        {
+          "name": "libssl1.1",
+          "version": "1.1.1k-r0"
+        }
+      ],
+      "source": "https://openssl-library.org/news/vulnerabilities-1.1.1/#CVE-2024-13176",
+      "reason": "OpenSSL lists 1.1.1 before 1.1.1zb as affected, and the image holds 1.1.1k."
+    },
+    {
+      "id": "CVE-2024-58251",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "busybox",
+          "version": "1.33.1-r2"
+        },
+        {
+          "name": "ssl_client",
+          "version": "1.33.1-r2"
+        }
+      ],
+      "source": "https://secdb.alpinelinux.org/v3.22/main.json",
+      "reason": "Alpine 3.22 fixes it in busybox 1.37.0-r20, and the source of 1.33.1 has the code that this fix replaces."
+    },
+    {
+      "id": "CVE-2025-9230",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "libcrypto1.1",
+          "version": "1.1.1k-r0"
+        },
+        {
+          "name": "libssl1.1",
+          "version": "1.1.1k-r0"
+        }
+      ],
+      "source": "https://openssl-library.org/news/vulnerabilities-1.1.1/#CVE-2025-9230",
+      "reason": "OpenSSL lists 1.1.1 before 1.1.1zd as affected, and the image holds 1.1.1k."
+    },
+    {
+      "id": "CVE-2025-26519",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "musl",
+          "version": "1.2.2-r3"
+        },
+        {
+          "name": "musl-utils",
+          "version": "1.2.2-r3"
+        }
+      ],
+      "source": "https://www.openwall.com/lists/oss-security/2025/02/13/2",
+      "reason": "The musl maintainer lists 0.9.13 to 1.2.5 as affected, and the image holds 1.2.2."
+    },
+    {
+      "id": "CVE-2025-46394",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "busybox",
+          "version": "1.33.1-r2"
+        },
+        {
+          "name": "ssl_client",
+          "version": "1.33.1-r2"
+        }
+      ],
+      "source": "https://secdb.alpinelinux.org/v3.22/main.json",
+      "reason": "Alpine 3.22 fixes it in busybox 1.37.0-r20, and the source of 1.33.1 prints the file names without filtering them."
+    },
+    {
+      "id": "CVE-2025-60876",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "busybox",
+          "version": "1.33.1-r2"
+        },
+        {
+          "name": "ssl_client",
+          "version": "1.33.1-r2"
+        }
+      ],
+      "source": "https://secdb.alpinelinux.org/v3.22/main.json",
+      "reason": "Alpine 3.22 fixes it in busybox 1.37.0-r24, and the source of 1.33.1 has no check of the URL characters."
+    },
+    {
+      "id": "CVE-2025-68160",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "libcrypto1.1",
+          "version": "1.1.1k-r0"
+        },
+        {
+          "name": "libssl1.1",
+          "version": "1.1.1k-r0"
+        }
+      ],
+      "source": "https://openssl-library.org/news/vulnerabilities-1.1.1/#CVE-2025-68160",
+      "reason": "OpenSSL lists 1.1.1 before 1.1.1ze as affected, and the image holds 1.1.1k."
+    },
+    {
+      "id": "CVE-2025-69418",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "libcrypto1.1",
+          "version": "1.1.1k-r0"
+        },
+        {
+          "name": "libssl1.1",
+          "version": "1.1.1k-r0"
+        }
+      ],
+      "source": "https://openssl-library.org/news/vulnerabilities-1.1.1/#CVE-2025-69418",
+      "reason": "OpenSSL lists 1.1.1 before 1.1.1ze as affected, and the image holds 1.1.1k."
+    },
+    {
+      "id": "CVE-2025-69419",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "libcrypto1.1",
+          "version": "1.1.1k-r0"
+        },
+        {
+          "name": "libssl1.1",
+          "version": "1.1.1k-r0"
+        }
+      ],
+      "source": "https://openssl-library.org/news/vulnerabilities-1.1.1/#CVE-2025-69419",
+      "reason": "OpenSSL lists 1.1.1 before 1.1.1ze as affected, and the image holds 1.1.1k."
+    },
+    {
+      "id": "CVE-2025-69420",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "libcrypto1.1",
+          "version": "1.1.1k-r0"
+        },
+        {
+          "name": "libssl1.1",
+          "version": "1.1.1k-r0"
+        }
+      ],
+      "source": "https://openssl-library.org/news/vulnerabilities-1.1.1/#CVE-2025-69420",
+      "reason": "OpenSSL lists 1.1.1 before 1.1.1ze as affected, and the image holds 1.1.1k."
+    },
+    {
+      "id": "CVE-2025-69421",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "libcrypto1.1",
+          "version": "1.1.1k-r0"
+        },
+        {
+          "name": "libssl1.1",
+          "version": "1.1.1k-r0"
+        }
+      ],
+      "source": "https://openssl-library.org/news/vulnerabilities-1.1.1/#CVE-2025-69421",
+      "reason": "OpenSSL lists 1.1.1 before 1.1.1ze as affected, and the image holds 1.1.1k."
+    },
+    {
+      "id": "CVE-2026-6042",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "musl",
+          "version": "1.2.2-r3"
+        },
+        {
+          "name": "musl-utils",
+          "version": "1.2.2-r3"
+        }
+      ],
+      "source": "https://www.openwall.com/lists/oss-security/2026/04/02/10",
+      "reason": "The advisory lists 0.8.0 to 1.2.6 as affected, with a fix by the musl maintainer, and the image holds 1.2.2."
+    },
+    {
+      "id": "CVE-2026-7383",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "libcrypto1.1",
+          "version": "1.1.1k-r0"
+        },
+        {
+          "name": "libssl1.1",
+          "version": "1.1.1k-r0"
+        }
+      ],
+      "source": "https://openssl-library.org/news/vulnerabilities-1.1.1/#CVE-2026-7383",
+      "reason": "OpenSSL lists 1.1.1 before 1.1.1zh as affected, and the image holds 1.1.1k."
+    },
+    {
+      "id": "CVE-2026-9076",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "libcrypto1.1",
+          "version": "1.1.1k-r0"
+        },
+        {
+          "name": "libssl1.1",
+          "version": "1.1.1k-r0"
+        }
+      ],
+      "source": "https://openssl-library.org/news/vulnerabilities-1.1.1/#CVE-2026-9076",
+      "reason": "OpenSSL lists 1.1.1 before 1.1.1zh as affected, and the image holds 1.1.1k."
+    },
+    {
+      "id": "CVE-2026-22795",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "libcrypto1.1",
+          "version": "1.1.1k-r0"
+        },
+        {
+          "name": "libssl1.1",
+          "version": "1.1.1k-r0"
+        }
+      ],
+      "source": "https://openssl-library.org/news/vulnerabilities-1.1.1/#CVE-2026-22795",
+      "reason": "OpenSSL lists 1.1.1 before 1.1.1ze as affected, and the image holds 1.1.1k."
+    },
+    {
+      "id": "CVE-2026-22796",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "libcrypto1.1",
+          "version": "1.1.1k-r0"
+        },
+        {
+          "name": "libssl1.1",
+          "version": "1.1.1k-r0"
+        }
+      ],
+      "source": "https://openssl-library.org/news/vulnerabilities-1.1.1/#CVE-2026-22796",
+      "reason": "OpenSSL lists 1.1.1 before 1.1.1ze as affected, and the image holds 1.1.1k."
+    },
+    {
+      "id": "CVE-2026-28387",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "libcrypto1.1",
+          "version": "1.1.1k-r0"
+        },
+        {
+          "name": "libssl1.1",
+          "version": "1.1.1k-r0"
+        }
+      ],
+      "source": "https://openssl-library.org/news/vulnerabilities-1.1.1/#CVE-2026-28387",
+      "reason": "OpenSSL lists 1.1.1 before 1.1.1zg as affected, and the image holds 1.1.1k."
+    },
+    {
+      "id": "CVE-2026-28388",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "libcrypto1.1",
+          "version": "1.1.1k-r0"
+        },
+        {
+          "name": "libssl1.1",
+          "version": "1.1.1k-r0"
+        }
+      ],
+      "source": "https://openssl-library.org/news/vulnerabilities-1.1.1/#CVE-2026-28388",
+      "reason": "OpenSSL lists 1.1.1 before 1.1.1zg as affected, and the image holds 1.1.1k."
+    },
+    {
+      "id": "CVE-2026-28389",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "libcrypto1.1",
+          "version": "1.1.1k-r0"
+        },
+        {
+          "name": "libssl1.1",
+          "version": "1.1.1k-r0"
+        }
+      ],
+      "source": "https://openssl-library.org/news/vulnerabilities-1.1.1/#CVE-2026-28389",
+      "reason": "OpenSSL lists 1.1.1 before 1.1.1zg as affected, and the image holds 1.1.1k."
+    },
+    {
+      "id": "CVE-2026-28390",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "libcrypto1.1",
+          "version": "1.1.1k-r0"
+        },
+        {
+          "name": "libssl1.1",
+          "version": "1.1.1k-r0"
+        }
+      ],
+      "source": "https://openssl-library.org/news/vulnerabilities-1.1.1/#CVE-2026-28390",
+      "reason": "OpenSSL lists 1.1.1 before 1.1.1zg as affected, and the image holds 1.1.1k."
+    },
+    {
+      "id": "CVE-2026-34180",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "libcrypto1.1",
+          "version": "1.1.1k-r0"
+        },
+        {
+          "name": "libssl1.1",
+          "version": "1.1.1k-r0"
+        }
+      ],
+      "source": "https://openssl-library.org/news/vulnerabilities-1.1.1/#CVE-2026-34180",
+      "reason": "OpenSSL lists 1.1.1 before 1.1.1zh as affected, and the image holds 1.1.1k."
+    },
+    {
+      "id": "CVE-2026-35189",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "libcrypto1.1",
+          "version": "1.1.1k-r0"
+        },
+        {
+          "name": "libssl1.1",
+          "version": "1.1.1k-r0"
+        }
+      ],
+      "source": "https://openssl-library.org/news/vulnerabilities-1.1.1/#CVE-2026-35189",
+      "reason": "OpenSSL lists 1.1.1 before 1.1.1zj as affected, and the image holds 1.1.1k."
+    },
+    {
+      "id": "CVE-2026-40200",
+      "aliases": [],
+      "label": "undetermined",
+      "packages": [
+        {
+          "name": "musl",
+          "version": "1.2.2-r3"
+        },
+        {
+          "name": "musl-utils",
+          "version": "1.2.2-r3"
+        }
+      ],
+      "source": "https://www.openwall.com/lists/oss-security/2026/04/10/13",
+      "reason": "The code is present, but the musl maintainer excludes 64-bit systems without terabytes of virtual memory, which depends on the host."
+    },
+    {
+      "id": "CVE-2026-42766",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "libcrypto1.1",
+          "version": "1.1.1k-r0"
+        },
+        {
+          "name": "libssl1.1",
+          "version": "1.1.1k-r0"
+        }
+      ],
+      "source": "https://openssl-library.org/news/vulnerabilities-1.1.1/#CVE-2026-42766",
+      "reason": "OpenSSL lists 1.1.1 before 1.1.1zh as affected, and the image holds 1.1.1k."
+    },
+    {
+      "id": "CVE-2026-45447",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "libcrypto1.1",
+          "version": "1.1.1k-r0"
+        },
+        {
+          "name": "libssl1.1",
+          "version": "1.1.1k-r0"
+        }
+      ],
+      "source": "https://openssl-library.org/news/vulnerabilities-1.1.1/#CVE-2026-45447",
+      "reason": "OpenSSL lists 1.1.1 before 1.1.1zh as affected, and the image holds 1.1.1k."
+    },
+    {
+      "id": "CVE-2026-54872",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "libcrypto1.1",
+          "version": "1.1.1k-r0"
+        },
+        {
+          "name": "libssl1.1",
+          "version": "1.1.1k-r0"
+        }
+      ],
+      "source": "https://openssl-library.org/news/vulnerabilities-1.1.1/#CVE-2026-54872",
+      "reason": "OpenSSL lists 1.1.1 before 1.1.1zj as affected, and the image holds 1.1.1k."
+    },
+    {
+      "id": "CVE-2026-54874",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "libcrypto1.1",
+          "version": "1.1.1k-r0"
+        },
+        {
+          "name": "libssl1.1",
+          "version": "1.1.1k-r0"
+        }
+      ],
+      "source": "https://openssl-library.org/news/vulnerabilities-1.1.1/#CVE-2026-54874",
+      "reason": "OpenSSL lists 1.1.1 before 1.1.1zi as affected, and the image holds 1.1.1k."
+    },
+    {
+      "id": "CVE-2026-63072",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "libcrypto1.1",
+          "version": "1.1.1k-r0"
+        },
+        {
+          "name": "libssl1.1",
+          "version": "1.1.1k-r0"
+        }
+      ],
+      "source": "https://openssl-library.org/news/vulnerabilities-1.1.1/#CVE-2026-63072",
+      "reason": "OpenSSL lists 1.1.1 before 1.1.1zi as affected, and the image holds 1.1.1k."
+    },
+    {
+      "id": "CVE-2026-75806",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "libcrypto1.1",
+          "version": "1.1.1k-r0"
+        },
+        {
+          "name": "libssl1.1",
+          "version": "1.1.1k-r0"
+        }
+      ],
+      "source": "https://openssl-library.org/news/vulnerabilities-1.1.1/#CVE-2026-75806",
+      "reason": "OpenSSL lists 1.1.1 before 1.1.1zj as affected, and the image holds 1.1.1k."
+    },
+    {
+      "id": "CVE-2026-77696",
+      "aliases": [],
+      "label": "false positive",
+      "packages": [
+        {
+          "name": "libcrypto1.1",
+          "version": "1.1.1k-r0"
+        },
+        {
+          "name": "libssl1.1",
+          "version": "1.1.1k-r0"
+        }
+      ],
+      "source": "https://github.com/alpinelinux/aports/blob/v3.14.0/main/openssl/APKBUILD",
+      "reason": "It concerns SM2 signatures only, and Alpine builds openssl 1.1.1k-r0 with no-sm2."
+    },
+    {
+      "id": "CVE-2026-84782",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "libcrypto1.1",
+          "version": "1.1.1k-r0"
+        },
+        {
+          "name": "libssl1.1",
+          "version": "1.1.1k-r0"
+        }
+      ],
+      "source": "https://openssl-library.org/news/vulnerabilities-1.1.1/#CVE-2026-84782",
+      "reason": "OpenSSL lists 1.1.1 before 1.1.1zj as affected, and the image holds 1.1.1k."
+    },
+    {
+      "id": "CVE-2026-84786",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "libcrypto1.1",
+          "version": "1.1.1k-r0"
+        },
+        {
+          "name": "libssl1.1",
+          "version": "1.1.1k-r0"
+        }
+      ],
+      "source": "https://openssl-library.org/news/vulnerabilities-1.1.1/#CVE-2026-84786",
+      "reason": "OpenSSL lists 1.1.1 before 1.1.1zk as affected, and the image holds 1.1.1k."
+    },
+    {
+      "id": "CVE-2026-85091",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "zlib",
+          "version": "1.2.11-r3"
+        }
+      ],
+      "source": "https://github.com/madler/zlib/commit/df84af25dc1942490e1d1c899a07619152a46148",
+      "reason": "zlib fixed it in September 2026, and the source of 1.2.11 returns from a failed write without the added reset."
+    },
+    {
+      "id": "CVE-2026-95690",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "libcrypto1.1",
+          "version": "1.1.1k-r0"
+        },
+        {
+          "name": "libssl1.1",
+          "version": "1.1.1k-r0"
+        }
+      ],
+      "source": "https://openssl-library.org/news/vulnerabilities-1.1.1/#CVE-2026-95690",
+      "reason": "OpenSSL lists 1.1.1 before 1.1.1zl as affected, and the image holds 1.1.1k."
+    },
+    {
+      "id": "CVE-2026-107493",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "libcrypto1.1",
+          "version": "1.1.1k-r0"
+        },
+        {
+          "name": "libssl1.1",
+          "version": "1.1.1k-r0"
+        }
+      ],
+      "source": "https://openssl-library.org/news/vulnerabilities-1.1.1/#CVE-2026-107493",
+      "reason": "OpenSSL lists 1.1.1 before 1.1.1zk as affected, and the image holds 1.1.1k."
+    },
+    {
+      "id": "CVE-2026-107496",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "libcrypto1.1",
+          "version": "1.1.1k-r0"
+        },
+        {
+          "name": "libssl1.1",
+          "version": "1.1.1k-r0"
+        }
+      ],
+      "source": "https://openssl-library.org/news/vulnerabilities-1.1.1/#CVE-2026-107496",
+      "reason": "OpenSSL lists 1.1.1 before 1.1.1zk as affected, and the image holds 1.1.1k."
+    }
+  ]
+}
