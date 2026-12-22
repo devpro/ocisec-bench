@@ -21,19 +21,22 @@ work="$(mktemp -d)"
 trap 'rm -rf "$work"' EXIT
 
 # one line per finding: vulnerability, severity, package, installed version, data source
-if [[ -s "${report}/trivy.json" ]]; then
-  jq -r '.Results[]?.Vulnerabilities[]?
-    | [.VulnerabilityID, .Severity, .PkgName, .InstalledVersion, (.DataSource.ID // "unknown")] | @tsv' \
-    "${report}/trivy.json" | sort -u > "${report}/trivy.tsv"
-fi
 # Grype can name a vulnerability by its GHSA identifier, which is replaced by the related CVE when there is one
-if [[ -s "${report}/grype.json" ]]; then
-  jq -r '.matches[]
-    | (if .vulnerability.id | startswith("CVE-") then .vulnerability.id
-       else ([.relatedVulnerabilities[]?.id | select(startswith("CVE-"))][0] // .vulnerability.id) end) as $id
-    | [$id, (.vulnerability.severity | ascii_upcase), .artifact.name, .artifact.version, .vulnerability.namespace] | @tsv' \
-    "${report}/grype.json" | sort -u > "${report}/grype.tsv"
-fi
+extract() {
+  if [[ -s "$1/trivy.json" ]]; then
+    jq -r '.Results[]?.Vulnerabilities[]?
+      | [.VulnerabilityID, .Severity, .PkgName, .InstalledVersion, (.DataSource.ID // "unknown")] | @tsv' \
+      "$1/trivy.json" | sort -u > "$1/trivy.tsv"
+  fi
+  if [[ -s "$1/grype.json" ]]; then
+    jq -r '.matches[]
+      | (if .vulnerability.id | startswith("CVE-") then .vulnerability.id
+         else ([.relatedVulnerabilities[]?.id | select(startswith("CVE-"))][0] // .vulnerability.id) end) as $id
+      | [$id, (.vulnerability.severity | ascii_upcase), .artifact.name, .artifact.version, .vulnerability.namespace] | @tsv' \
+      "$1/grype.json" | sort -u > "$1/grype.tsv"
+  fi
+}
+extract "$report"
 
 scanned() { [[ -s "${report}/$1.json" ]]; }
 
@@ -151,6 +154,28 @@ done
         !(($5, $1) in seen) { seen[$5, $1] = 1; total[$5]++; if ($1 in only) alone[$5]++ }
         END { for (source in total) printf "%s | %s | %d | %d\n", scanner, source, total[source], alone[source] }
       ' "${work}/${scanner}.only" "${report}/${scanner}.tsv" | sort
+    done
+  fi
+  # a finding is compared with its severity, package, version and data source
+  if [[ -d "${report}/formats" ]]; then
+    echo
+    echo "Scanner | Format | Findings | Missing from the Docker archive ones | Added to them"
+    echo "--------|--------|----------|-------------------------------------|--------------"
+    for scanner in "${completed[@]}"; do
+      echo "${scanner} | docker-archive | $(wc -l < "${report}/${scanner}.tsv") | reference | reference"
+      for output in "${report}"/formats/*/; do
+        # no format was converted
+        [[ -d "$output" ]] || continue
+        output="${output%/}"
+        extract "$output"
+        if [[ -s "${output}/${scanner}.json" ]]; then
+          echo "${scanner} | ${output##*/} | $(wc -l < "${output}/${scanner}.tsv")" \
+            "| $(comm -23 "${report}/${scanner}.tsv" "${output}/${scanner}.tsv" | wc -l)" \
+            "| $(comm -13 "${report}/${scanner}.tsv" "${output}/${scanner}.tsv" | wc -l)"
+        else
+          echo "${scanner} | ${output##*/} | not read | - | -"
+        fi
+      done
     done
   fi
 } | tee "${report}/summary.md"
