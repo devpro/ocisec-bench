@@ -48,9 +48,17 @@ On `alpine-3.14.0`, both scanners report the same 25 CVEs from the Alpine adviso
 The 49 additional CVEs all come from the NVD, matched on the name and version of the software rather than on an Alpine advisory.
 Trivy warns that this Alpine version is no longer supported and that its detection may be insufficient.
 
-**The gap is not a verdict.**
-The 49 CVEs are undetermined: they can be vulnerabilities that the distribution no longer tracks, or wrong matches.
-Each one needs a source before it counts for or against a scanner.
+**Most of the gap is real.**
+The [ground truth](../ground_truth/alpine-3.14.0.json) labels the 49 additional CVEs, from the advisories and the source code of each project:
+
+Label          | CVEs | Reason
+---------------|------|--------------------------------------------------------------------------------------------
+True positive  | 44   | The installed version is affected
+False positive | 4    | Two concern another platform, two concern features that Alpine does not build
+Undetermined   | 1    | `CVE-2026-40200` depends on the virtual memory of the host
+
+On this unsupported distribution, Trivy misses 44 vulnerabilities that Grype reports, and Grype adds 4 wrong findings.
+An affected version is not always exploitable: many of these vulnerabilities need an uncommon use of the library.
 
 **A same finding can have two severities.**
 On `alpine-wait`, both scanners report the same 4 CVEs, but only one has the same severity in both reports.
@@ -61,4 +69,6 @@ A pipeline that blocks on high severities would therefore react to 1 CVE with Tr
 - Two images of a single distribution, without any language package.
 - Four expected CVEs, checked by identifier only.
 - One build tool and one archive format, so nothing is concluded on OCI layers.
-- No measure of false positives.
+- The labels cover the 4 expected CVEs and the 49 additional ones, not the 21 other CVEs that both scanners report.
+- The labels start from the reports, so a vulnerability that both scanners miss is not visible.
+- The labels of 5 CVEs in BusyBox and zlib rely in part on a reading of the source code.

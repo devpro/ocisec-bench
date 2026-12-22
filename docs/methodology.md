@@ -38,10 +38,13 @@ Miss           | A true positive that a scanner does not report
 The source is the advisory of the distribution or of the package maintainer.
 The agreement of several scanners is not a proof, because they often read the same data.
 An undetermined finding is counted apart, never for or against a scanner.
+A package takes the label of its source package, because advisories are written at that level: `ssl_client` takes the label of `busybox`.
+
+The labels of an image are in [ground_truth](../ground_truth), in one JSON file per image, with a source and a reason for each finding.
 
 > [!NOTE]
 > The scan script checks a list of expected CVEs by identifier only.
-> Matching by package and version, and labelling false positives, are planned.
+> Matching with the ground truth files, by package and version, is planned.
 
 ## Comparison
 
