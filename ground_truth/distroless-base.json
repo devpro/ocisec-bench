@@ -1,0 +1,761 @@
+{
+  "name": "distroless-base",
+  "image": "gcr.io/distroless/base-debian12:latest@sha256:fabbf1c0c357a3d42550111351daed089b20a2c954df13ee2fcff60602515e84",
+  "reviewed": "2026-12-22",
+  "findings": [
+    {
+      "id": "CVE-2010-4756",
+      "aliases": [],
+      "label": "undetermined",
+      "packages": [
+        {
+          "name": "libc6",
+          "version": "2.36-9+deb12u14"
+        }
+      ],
+      "source": "https://security-tracker.debian.org/tracker/CVE-2010-4756",
+      "reason": "Debian marks it as unimportant in glibc, which covers both a binary package that is not affected and an issue without impact in practice."
+    },
+    {
+      "id": "CVE-2018-20796",
+      "aliases": [],
+      "label": "undetermined",
+      "packages": [
+        {
+          "name": "libc6",
+          "version": "2.36-9+deb12u14"
+        }
+      ],
+      "source": "https://security-tracker.debian.org/tracker/CVE-2018-20796",
+      "reason": "Debian marks it as unimportant in glibc, which covers both a binary package that is not affected and an issue without impact in practice."
+    },
+    {
+      "id": "CVE-2019-9192",
+      "aliases": [],
+      "label": "undetermined",
+      "packages": [
+        {
+          "name": "libc6",
+          "version": "2.36-9+deb12u14"
+        }
+      ],
+      "source": "https://security-tracker.debian.org/tracker/CVE-2019-9192",
+      "reason": "Debian marks it as unimportant in glibc, which covers both a binary package that is not affected and an issue without impact in practice."
+    },
+    {
+      "id": "CVE-2019-1010022",
+      "aliases": [],
+      "label": "undetermined",
+      "packages": [
+        {
+          "name": "libc6",
+          "version": "2.36-9+deb12u14"
+        }
+      ],
+      "source": "https://security-tracker.debian.org/tracker/CVE-2019-1010022",
+      "reason": "Debian marks it as unimportant in glibc, which covers both a binary package that is not affected and an issue without impact in practice."
+    },
+    {
+      "id": "CVE-2019-1010023",
+      "aliases": [],
+      "label": "undetermined",
+      "packages": [
+        {
+          "name": "libc6",
+          "version": "2.36-9+deb12u14"
+        }
+      ],
+      "source": "https://security-tracker.debian.org/tracker/CVE-2019-1010023",
+      "reason": "Debian marks it as unimportant in glibc, which covers both a binary package that is not affected and an issue without impact in practice."
+    },
+    {
+      "id": "CVE-2019-1010024",
+      "aliases": [],
+      "label": "undetermined",
+      "packages": [
+        {
+          "name": "libc6",
+          "version": "2.36-9+deb12u14"
+        }
+      ],
+      "source": "https://security-tracker.debian.org/tracker/CVE-2019-1010024",
+      "reason": "Debian marks it as unimportant in glibc, which covers both a binary package that is not affected and an issue without impact in practice."
+    },
+    {
+      "id": "CVE-2019-1010025",
+      "aliases": [],
+      "label": "undetermined",
+      "packages": [
+        {
+          "name": "libc6",
+          "version": "2.36-9+deb12u14"
+        }
+      ],
+      "source": "https://security-tracker.debian.org/tracker/CVE-2019-1010025",
+      "reason": "Debian marks it as unimportant in glibc, which covers both a binary package that is not affected and an issue without impact in practice."
+    },
+    {
+      "id": "CVE-2025-27587",
+      "aliases": [],
+      "label": "undetermined",
+      "packages": [
+        {
+          "name": "libssl3",
+          "version": "3.0.20-1~deb12u2"
+        }
+      ],
+      "source": "https://security-tracker.debian.org/tracker/CVE-2025-27587",
+      "reason": "Debian marks it as unimportant in openssl, which covers both a binary package that is not affected and an issue without impact in practice."
+    },
+    {
+      "id": "CVE-2026-5435",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "libc6",
+          "version": "2.36-9+deb12u14"
+        }
+      ],
+      "source": "https://security-tracker.debian.org/tracker/CVE-2026-5435",
+      "reason": "Debian lists glibc in Debian 12 as vulnerable, without a fixed version."
+    },
+    {
+      "id": "CVE-2026-5450",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "libc6",
+          "version": "2.36-9+deb12u14"
+        }
+      ],
+      "source": "https://security-tracker.debian.org/tracker/CVE-2026-5450",
+      "reason": "Debian lists glibc in Debian 12 as vulnerable, without a fixed version."
+    },
+    {
+      "id": "CVE-2026-5928",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "libc6",
+          "version": "2.36-9+deb12u14"
+        }
+      ],
+      "source": "https://security-tracker.debian.org/tracker/CVE-2026-5928",
+      "reason": "Debian lists glibc in Debian 12 as vulnerable, without a fixed version."
+    },
+    {
+      "id": "CVE-2026-6238",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "libc6",
+          "version": "2.36-9+deb12u14"
+        }
+      ],
+      "source": "https://security-tracker.debian.org/tracker/CVE-2026-6238",
+      "reason": "Debian lists glibc in Debian 12 as vulnerable, without a fixed version."
+    },
+    {
+      "id": "CVE-2026-6368",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "libc6",
+          "version": "2.36-9+deb12u14"
+        }
+      ],
+      "source": "https://security-tracker.debian.org/tracker/CVE-2026-6368",
+      "reason": "Debian lists glibc in Debian 12 as vulnerable, without a fixed version."
+    },
+    {
+      "id": "CVE-2026-6791",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "libc6",
+          "version": "2.36-9+deb12u14"
+        }
+      ],
+      "source": "https://security-tracker.debian.org/tracker/CVE-2026-6791",
+      "reason": "Debian lists glibc in Debian 12 as vulnerable, without a fixed version."
+    },
+    {
+      "id": "CVE-2026-8674",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "libc6",
+          "version": "2.36-9+deb12u14"
+        }
+      ],
+      "source": "https://security-tracker.debian.org/tracker/CVE-2026-8674",
+      "reason": "Debian lists glibc in Debian 12 as vulnerable, without a fixed version."
+    },
+    {
+      "id": "CVE-2026-18374",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "libc6",
+          "version": "2.36-9+deb12u14"
+        }
+      ],
+      "source": "https://security-tracker.debian.org/tracker/CVE-2026-18374",
+      "reason": "Debian lists glibc in Debian 12 as vulnerable, without a fixed version."
+    },
+    {
+      "id": "CVE-2026-19499",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "libc6",
+          "version": "2.36-9+deb12u14"
+        }
+      ],
+      "source": "https://security-tracker.debian.org/tracker/CVE-2026-19499",
+      "reason": "Debian lists glibc in Debian 12 as vulnerable, without a fixed version."
+    },
+    {
+      "id": "CVE-2026-19542",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "libc6",
+          "version": "2.36-9+deb12u14"
+        }
+      ],
+      "source": "https://security-tracker.debian.org/tracker/CVE-2026-19542",
+      "reason": "Debian lists glibc in Debian 12 as vulnerable, without a fixed version."
+    },
+    {
+      "id": "CVE-2026-35189",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "libssl3",
+          "version": "3.0.20-1~deb12u2"
+        }
+      ],
+      "source": "https://security-tracker.debian.org/tracker/CVE-2026-35189",
+      "reason": "Debian 12 fixes it in openssl 3.0.22-1~deb12u2, and the image holds 3.0.20-1~deb12u2."
+    },
+    {
+      "id": "CVE-2026-42767",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "libssl3",
+          "version": "3.0.20-1~deb12u2"
+        }
+      ],
+      "source": "https://security-tracker.debian.org/tracker/CVE-2026-42767",
+      "reason": "Debian 12 fixes it in openssl 3.0.22-1~deb12u1, and the image holds 3.0.20-1~deb12u2."
+    },
+    {
+      "id": "CVE-2026-54872",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "libssl3",
+          "version": "3.0.20-1~deb12u2"
+        }
+      ],
+      "source": "https://security-tracker.debian.org/tracker/CVE-2026-54872",
+      "reason": "Debian 12 fixes it in openssl 3.0.22-1~deb12u2, and the image holds 3.0.20-1~deb12u2."
+    },
+    {
+      "id": "CVE-2026-54874",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "libssl3",
+          "version": "3.0.20-1~deb12u2"
+        }
+      ],
+      "source": "https://security-tracker.debian.org/tracker/CVE-2026-54874",
+      "reason": "Debian 12 fixes it in openssl 3.0.22-1~deb12u1, and the image holds 3.0.20-1~deb12u2."
+    },
+    {
+      "id": "CVE-2026-63072",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "libssl3",
+          "version": "3.0.20-1~deb12u2"
+        }
+      ],
+      "source": "https://security-tracker.debian.org/tracker/CVE-2026-63072",
+      "reason": "Debian 12 fixes it in openssl 3.0.22-1~deb12u1, and the image holds 3.0.20-1~deb12u2."
+    },
+    {
+      "id": "CVE-2026-63074",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "libssl3",
+          "version": "3.0.20-1~deb12u2"
+        }
+      ],
+      "source": "https://security-tracker.debian.org/tracker/CVE-2026-63074",
+      "reason": "Debian 12 fixes it in openssl 3.0.22-1~deb12u1, and the image holds 3.0.20-1~deb12u2."
+    },
+    {
+      "id": "CVE-2026-63076",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "libssl3",
+          "version": "3.0.20-1~deb12u2"
+        }
+      ],
+      "source": "https://security-tracker.debian.org/tracker/CVE-2026-63076",
+      "reason": "Debian 12 fixes it in openssl 3.0.22-1~deb12u1, and the image holds 3.0.20-1~deb12u2."
+    },
+    {
+      "id": "CVE-2026-75803",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "libssl3",
+          "version": "3.0.20-1~deb12u2"
+        }
+      ],
+      "source": "https://security-tracker.debian.org/tracker/CVE-2026-75803",
+      "reason": "Debian 12 fixes it in openssl 3.0.22-1~deb12u1, and the image holds 3.0.20-1~deb12u2."
+    },
+    {
+      "id": "CVE-2026-75805",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "libssl3",
+          "version": "3.0.20-1~deb12u2"
+        }
+      ],
+      "source": "https://security-tracker.debian.org/tracker/CVE-2026-75805",
+      "reason": "Debian 12 fixes it in openssl 3.0.22-1~deb12u2, and the image holds 3.0.20-1~deb12u2."
+    },
+    {
+      "id": "CVE-2026-75806",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "libssl3",
+          "version": "3.0.20-1~deb12u2"
+        }
+      ],
+      "source": "https://security-tracker.debian.org/tracker/CVE-2026-75806",
+      "reason": "Debian 12 fixes it in openssl 3.0.22-1~deb12u2, and the image holds 3.0.20-1~deb12u2."
+    },
+    {
+      "id": "CVE-2026-77117",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "libc6",
+          "version": "2.36-9+deb12u14"
+        }
+      ],
+      "source": "https://security-tracker.debian.org/tracker/CVE-2026-77117",
+      "reason": "Debian lists glibc in Debian 12 as vulnerable, without a fixed version."
+    },
+    {
+      "id": "CVE-2026-77696",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "libssl3",
+          "version": "3.0.20-1~deb12u2"
+        }
+      ],
+      "source": "https://security-tracker.debian.org/tracker/CVE-2026-77696",
+      "reason": "Debian 12 fixes it in openssl 3.0.22-1~deb12u2, and the image holds 3.0.20-1~deb12u2."
+    },
+    {
+      "id": "CVE-2026-80489",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "libc6",
+          "version": "2.36-9+deb12u14"
+        }
+      ],
+      "source": "https://security-tracker.debian.org/tracker/CVE-2026-80489",
+      "reason": "Debian lists glibc in Debian 12 as vulnerable, without a fixed version."
+    },
+    {
+      "id": "CVE-2026-84243",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "libc6",
+          "version": "2.36-9+deb12u14"
+        }
+      ],
+      "source": "https://security-tracker.debian.org/tracker/CVE-2026-84243",
+      "reason": "Debian lists glibc in Debian 12 as vulnerable, without a fixed version."
+    },
+    {
+      "id": "CVE-2026-84782",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "libssl3",
+          "version": "3.0.20-1~deb12u2"
+        }
+      ],
+      "source": "https://security-tracker.debian.org/tracker/CVE-2026-84782",
+      "reason": "Debian 12 fixes it in openssl 3.0.22-1~deb12u2, and the image holds 3.0.20-1~deb12u2."
+    },
+    {
+      "id": "CVE-2026-84786",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "libssl3",
+          "version": "3.0.20-1~deb12u2"
+        }
+      ],
+      "source": "https://security-tracker.debian.org/tracker/CVE-2026-84786",
+      "reason": "Debian lists openssl in Debian 12 as vulnerable, without a fixed version."
+    },
+    {
+      "id": "CVE-2026-86805",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "libc6",
+          "version": "2.36-9+deb12u14"
+        }
+      ],
+      "source": "https://security-tracker.debian.org/tracker/CVE-2026-86805",
+      "reason": "Debian lists glibc in Debian 12 as vulnerable, without a fixed version."
+    },
+    {
+      "id": "CVE-2026-89092",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "libc6",
+          "version": "2.36-9+deb12u14"
+        }
+      ],
+      "source": "https://security-tracker.debian.org/tracker/CVE-2026-89092",
+      "reason": "Debian lists glibc in Debian 12 as vulnerable, without a fixed version."
+    },
+    {
+      "id": "CVE-2026-95690",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "libssl3",
+          "version": "3.0.20-1~deb12u2"
+        }
+      ],
+      "source": "https://security-tracker.debian.org/tracker/CVE-2026-95690",
+      "reason": "Debian lists openssl in Debian 12 as vulnerable, without a fixed version."
+    },
+    {
+      "id": "CVE-2026-95818",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "libc6",
+          "version": "2.36-9+deb12u14"
+        }
+      ],
+      "source": "https://security-tracker.debian.org/tracker/CVE-2026-95818",
+      "reason": "Debian lists glibc in Debian 12 as vulnerable, without a fixed version."
+    },
+    {
+      "id": "CVE-2026-97399",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "libc6",
+          "version": "2.36-9+deb12u14"
+        }
+      ],
+      "source": "https://security-tracker.debian.org/tracker/CVE-2026-97399",
+      "reason": "Debian lists glibc in Debian 12 as vulnerable, without a fixed version."
+    },
+    {
+      "id": "CVE-2026-100290",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "libc6",
+          "version": "2.36-9+deb12u14"
+        }
+      ],
+      "source": "https://security-tracker.debian.org/tracker/CVE-2026-100290",
+      "reason": "Debian lists glibc in Debian 12 as vulnerable, without a fixed version."
+    },
+    {
+      "id": "CVE-2026-107493",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "libssl3",
+          "version": "3.0.20-1~deb12u2"
+        }
+      ],
+      "source": "https://security-tracker.debian.org/tracker/CVE-2026-107493",
+      "reason": "Debian lists openssl in Debian 12 as vulnerable, without a fixed version."
+    },
+    {
+      "id": "CVE-2026-107496",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "libssl3",
+          "version": "3.0.20-1~deb12u2"
+        }
+      ],
+      "source": "https://security-tracker.debian.org/tracker/CVE-2026-107496",
+      "reason": "Debian lists openssl in Debian 12 as vulnerable, without a fixed version."
+    },
+    {
+      "id": "CVE-2026-115819",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "libc6",
+          "version": "2.36-9+deb12u14"
+        }
+      ],
+      "source": "https://security-tracker.debian.org/tracker/CVE-2026-115819",
+      "reason": "Debian 12 fixes it in glibc 2.36-9+deb12u15, and the image holds 2.36-9+deb12u14."
+    },
+    {
+      "id": "CVE-2026-120666",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "libssl3",
+          "version": "3.0.20-1~deb12u2"
+        }
+      ],
+      "source": "https://security-tracker.debian.org/tracker/CVE-2026-120666",
+      "reason": "Debian lists openssl in Debian 12 as vulnerable, without a fixed version."
+    },
+    {
+      "id": "CVE-2026-121481",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "libssl3",
+          "version": "3.0.20-1~deb12u2"
+        }
+      ],
+      "source": "https://security-tracker.debian.org/tracker/CVE-2026-121481",
+      "reason": "Debian lists openssl in Debian 12 as vulnerable, without a fixed version."
+    },
+    {
+      "id": "CVE-2026-121757",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "libc6",
+          "version": "2.36-9+deb12u14"
+        }
+      ],
+      "source": "https://security-tracker.debian.org/tracker/CVE-2026-121757",
+      "reason": "Debian lists glibc in Debian 12 as vulnerable, without a fixed version."
+    },
+    {
+      "id": "CVE-2026-121758",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "libc6",
+          "version": "2.36-9+deb12u14"
+        }
+      ],
+      "source": "https://security-tracker.debian.org/tracker/CVE-2026-121758",
+      "reason": "Debian 12 fixes it in glibc 2.36-9+deb12u15, and the image holds 2.36-9+deb12u14."
+    },
+    {
+      "id": "CVE-2026-124024",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "libc6",
+          "version": "2.36-9+deb12u14"
+        }
+      ],
+      "source": "https://security-tracker.debian.org/tracker/CVE-2026-124024",
+      "reason": "Debian lists glibc in Debian 12 as vulnerable, without a fixed version."
+    },
+    {
+      "id": "CVE-2026-126765",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "libc6",
+          "version": "2.36-9+deb12u14"
+        }
+      ],
+      "source": "https://security-tracker.debian.org/tracker/CVE-2026-126765",
+      "reason": "Debian 12 fixes it in glibc 2.36-9+deb12u15, and the image holds 2.36-9+deb12u14."
+    },
+    {
+      "id": "CVE-2026-136270",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "libc6",
+          "version": "2.36-9+deb12u14"
+        }
+      ],
+      "source": "https://security-tracker.debian.org/tracker/CVE-2026-136270",
+      "reason": "Debian 12 fixes it in glibc 2.36-9+deb12u15, and the image holds 2.36-9+deb12u14."
+    },
+    {
+      "id": "CVE-2026-145112",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "libc6",
+          "version": "2.36-9+deb12u14"
+        }
+      ],
+      "source": "https://security-tracker.debian.org/tracker/CVE-2026-145112",
+      "reason": "Debian lists glibc in Debian 12 as vulnerable, without a fixed version."
+    },
+    {
+      "id": "CVE-2026-146837",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "libc6",
+          "version": "2.36-9+deb12u14"
+        }
+      ],
+      "source": "https://security-tracker.debian.org/tracker/CVE-2026-146837",
+      "reason": "Debian lists glibc in Debian 12 as vulnerable, without a fixed version."
+    },
+    {
+      "id": "CVE-2026-146838",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "libc6",
+          "version": "2.36-9+deb12u14"
+        }
+      ],
+      "source": "https://security-tracker.debian.org/tracker/CVE-2026-146838",
+      "reason": "Debian lists glibc in Debian 12 as vulnerable, without a fixed version."
+    },
+    {
+      "id": "CVE-2026-148716",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "libc6",
+          "version": "2.36-9+deb12u14"
+        }
+      ],
+      "source": "https://security-tracker.debian.org/tracker/CVE-2026-148716",
+      "reason": "Debian lists glibc in Debian 12 as vulnerable, without a fixed version."
+    },
+    {
+      "id": "DLA-4845-1",
+      "aliases": [],
+      "label": "undetermined",
+      "packages": [
+        {
+          "name": "ca-certificates",
+          "version": "20250419~deb12u1"
+        }
+      ],
+      "source": "https://security-tracker.debian.org/tracker/DLA-4845-1",
+      "reason": "It is a Debian advisory, which does not name the vulnerabilities that it covers."
+    },
+    {
+      "id": "DLA-4792-1",
+      "aliases": [],
+      "label": "false positive",
+      "packages": [
+        {
+          "name": "tzdata",
+          "version": "2026b-0+deb12u1"
+        }
+      ],
+      "source": "https://security-tracker.debian.org/tracker/DLA-4792-1",
+      "reason": "It is a Debian update of the time zone data, not a vulnerability."
+    },
+    {
+      "id": "DLA-4854-1",
+      "aliases": [],
+      "label": "false positive",
+      "packages": [
+        {
+          "name": "tzdata",
+          "version": "2026b-0+deb12u1"
+        }
+      ],
+      "source": "https://security-tracker.debian.org/tracker/DLA-4854-1",
+      "reason": "It is a Debian update of the time zone data, not a vulnerability."
+    },
+    {
+      "id": "DLA-4867-1",
+      "aliases": [],
+      "label": "false positive",
+      "packages": [
+        {
+          "name": "tzdata",
+          "version": "2026b-0+deb12u1"
+        }
+      ],
+      "source": "https://security-tracker.debian.org/tracker/DLA-4867-1",
+      "reason": "It is a Debian update of the time zone data, not a vulnerability."
+    }
+  ]
+}

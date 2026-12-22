@@ -1,0 +1,3428 @@
+{
+  "name": "debian-12.5",
+  "image": "debian:12.5-slim@sha256:67f3931ad8cb1967beec602d8c0506af1e37e8d73c2a0b38b181ec5d8560d395",
+  "reviewed": "2026-12-22",
+  "findings": [
+    {
+      "id": "CVE-2005-2541",
+      "aliases": [],
+      "label": "undetermined",
+      "packages": [
+        {
+          "name": "tar",
+          "version": "1.34+dfsg-1.2+deb12u1"
+        }
+      ],
+      "source": "https://security-tracker.debian.org/tracker/CVE-2005-2541",
+      "reason": "Debian marks it as unimportant in tar, which covers both a binary package that is not affected and an issue without impact in practice."
+    },
+    {
+      "id": "CVE-2007-5686",
+      "aliases": [],
+      "label": "undetermined",
+      "packages": [
+        {
+          "name": "login",
+          "version": "1:4.13+dfsg1-1+b1"
+        },
+        {
+          "name": "passwd",
+          "version": "1:4.13+dfsg1-1+b1"
+        }
+      ],
+      "source": "https://security-tracker.debian.org/tracker/CVE-2007-5686",
+      "reason": "Debian marks it as unimportant in shadow, which covers both a binary package that is not affected and an issue without impact in practice."
+    },
+    {
+      "id": "CVE-2010-4756",
+      "aliases": [],
+      "label": "undetermined",
+      "packages": [
+        {
+          "name": "libc-bin",
+          "version": "2.36-9+deb12u7"
+        },
+        {
+          "name": "libc6",
+          "version": "2.36-9+deb12u7"
+        }
+      ],
+      "source": "https://security-tracker.debian.org/tracker/CVE-2010-4756",
+      "reason": "Debian marks it as unimportant in glibc, which covers both a binary package that is not affected and an issue without impact in practice."
+    },
+    {
+      "id": "CVE-2011-3374",
+      "aliases": [],
+      "label": "undetermined",
+      "packages": [
+        {
+          "name": "apt",
+          "version": "2.6.1"
+        },
+        {
+          "name": "libapt-pkg6.0",
+          "version": "2.6.1"
+        }
+      ],
+      "source": "https://security-tracker.debian.org/tracker/CVE-2011-3374",
+      "reason": "Debian marks it as unimportant in apt, which covers both a binary package that is not affected and an issue without impact in practice."
+    },
+    {
+      "id": "CVE-2011-3389",
+      "aliases": [],
+      "label": "undetermined",
+      "packages": [
+        {
+          "name": "libgnutls30",
+          "version": "3.7.9-2+deb12u2"
+        }
+      ],
+      "source": "https://security-tracker.debian.org/tracker/CVE-2011-3389",
+      "reason": "Debian marks it as unimportant in gnutls28, which covers both a binary package that is not affected and an issue without impact in practice."
+    },
+    {
+      "id": "CVE-2011-4116",
+      "aliases": [],
+      "label": "undetermined",
+      "packages": [
+        {
+          "name": "perl-base",
+          "version": "5.36.0-7+deb12u1"
+        }
+      ],
+      "source": "https://security-tracker.debian.org/tracker/CVE-2011-4116",
+      "reason": "Debian marks it as unimportant in perl, which covers both a binary package that is not affected and an issue without impact in practice."
+    },
+    {
+      "id": "CVE-2013-4392",
+      "aliases": [],
+      "label": "undetermined",
+      "packages": [
+        {
+          "name": "libsystemd0",
+          "version": "252.22-1~deb12u1"
+        },
+        {
+          "name": "libudev1",
+          "version": "252.22-1~deb12u1"
+        }
+      ],
+      "source": "https://security-tracker.debian.org/tracker/CVE-2013-4392",
+      "reason": "Debian marks it as unimportant in systemd, which covers both a binary package that is not affected and an issue without impact in practice."
+    },
+    {
+      "id": "CVE-2016-2781",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "coreutils",
+          "version": "9.1-1"
+        }
+      ],
+      "source": "https://security-tracker.debian.org/tracker/CVE-2016-2781",
+      "reason": "Debian lists coreutils in Debian 12 as vulnerable, without a fixed version."
+    },
+    {
+      "id": "CVE-2017-18018",
+      "aliases": [],
+      "label": "undetermined",
+      "packages": [
+        {
+          "name": "coreutils",
+          "version": "9.1-1"
+        }
+      ],
+      "source": "https://security-tracker.debian.org/tracker/CVE-2017-18018",
+      "reason": "Debian marks it as unimportant in coreutils, which covers both a binary package that is not affected and an issue without impact in practice."
+    },
+    {
+      "id": "CVE-2018-6829",
+      "aliases": [],
+      "label": "undetermined",
+      "packages": [
+        {
+          "name": "libgcrypt20",
+          "version": "1.10.1-3"
+        }
+      ],
+      "source": "https://security-tracker.debian.org/tracker/CVE-2018-6829",
+      "reason": "Debian marks it as unimportant in libgcrypt20, which covers both a binary package that is not affected and an issue without impact in practice."
+    },
+    {
+      "id": "CVE-2018-20796",
+      "aliases": [],
+      "label": "undetermined",
+      "packages": [
+        {
+          "name": "libc-bin",
+          "version": "2.36-9+deb12u7"
+        },
+        {
+          "name": "libc6",
+          "version": "2.36-9+deb12u7"
+        }
+      ],
+      "source": "https://security-tracker.debian.org/tracker/CVE-2018-20796",
+      "reason": "Debian marks it as unimportant in glibc, which covers both a binary package that is not affected and an issue without impact in practice."
+    },
+    {
+      "id": "CVE-2019-9192",
+      "aliases": [],
+      "label": "undetermined",
+      "packages": [
+        {
+          "name": "libc-bin",
+          "version": "2.36-9+deb12u7"
+        },
+        {
+          "name": "libc6",
+          "version": "2.36-9+deb12u7"
+        }
+      ],
+      "source": "https://security-tracker.debian.org/tracker/CVE-2019-9192",
+      "reason": "Debian marks it as unimportant in glibc, which covers both a binary package that is not affected and an issue without impact in practice."
+    },
+    {
+      "id": "CVE-2019-1010022",
+      "aliases": [],
+      "label": "undetermined",
+      "packages": [
+        {
+          "name": "libc-bin",
+          "version": "2.36-9+deb12u7"
+        },
+        {
+          "name": "libc6",
+          "version": "2.36-9+deb12u7"
+        }
+      ],
+      "source": "https://security-tracker.debian.org/tracker/CVE-2019-1010022",
+      "reason": "Debian marks it as unimportant in glibc, which covers both a binary package that is not affected and an issue without impact in practice."
+    },
+    {
+      "id": "CVE-2019-1010023",
+      "aliases": [],
+      "label": "undetermined",
+      "packages": [
+        {
+          "name": "libc-bin",
+          "version": "2.36-9+deb12u7"
+        },
+        {
+          "name": "libc6",
+          "version": "2.36-9+deb12u7"
+        }
+      ],
+      "source": "https://security-tracker.debian.org/tracker/CVE-2019-1010023",
+      "reason": "Debian marks it as unimportant in glibc, which covers both a binary package that is not affected and an issue without impact in practice."
+    },
+    {
+      "id": "CVE-2019-1010024",
+      "aliases": [],
+      "label": "undetermined",
+      "packages": [
+        {
+          "name": "libc-bin",
+          "version": "2.36-9+deb12u7"
+        },
+        {
+          "name": "libc6",
+          "version": "2.36-9+deb12u7"
+        }
+      ],
+      "source": "https://security-tracker.debian.org/tracker/CVE-2019-1010024",
+      "reason": "Debian marks it as unimportant in glibc, which covers both a binary package that is not affected and an issue without impact in practice."
+    },
+    {
+      "id": "CVE-2019-1010025",
+      "aliases": [],
+      "label": "undetermined",
+      "packages": [
+        {
+          "name": "libc-bin",
+          "version": "2.36-9+deb12u7"
+        },
+        {
+          "name": "libc6",
+          "version": "2.36-9+deb12u7"
+        }
+      ],
+      "source": "https://security-tracker.debian.org/tracker/CVE-2019-1010025",
+      "reason": "Debian marks it as unimportant in glibc, which covers both a binary package that is not affected and an issue without impact in practice."
+    },
+    {
+      "id": "CVE-2022-0563",
+      "aliases": [],
+      "label": "undetermined",
+      "packages": [
+        {
+          "name": "bsdutils",
+          "version": "1:2.38.1-5+deb12u1"
+        },
+        {
+          "name": "libblkid1",
+          "version": "2.38.1-5+deb12u1"
+        },
+        {
+          "name": "libmount1",
+          "version": "2.38.1-5+deb12u1"
+        },
+        {
+          "name": "libsmartcols1",
+          "version": "2.38.1-5+deb12u1"
+        },
+        {
+          "name": "libuuid1",
+          "version": "2.38.1-5+deb12u1"
+        },
+        {
+          "name": "mount",
+          "version": "2.38.1-5+deb12u1"
+        },
+        {
+          "name": "util-linux",
+          "version": "2.38.1-5+deb12u1"
+        },
+        {
+          "name": "util-linux-extra",
+          "version": "2.38.1-5+deb12u1"
+        }
+      ],
+      "source": "https://security-tracker.debian.org/tracker/CVE-2022-0563",
+      "reason": "Debian marks it as unimportant in util-linux, which covers both a binary package that is not affected and an issue without impact in practice."
+    },
+    {
+      "id": "CVE-2022-3219",
+      "aliases": [],
+      "label": "undetermined",
+      "packages": [
+        {
+          "name": "gpgv",
+          "version": "2.2.40-1.1"
+        }
+      ],
+      "source": "https://security-tracker.debian.org/tracker/CVE-2022-3219",
+      "reason": "Debian marks it as unimportant in gnupg2, which covers both a binary package that is not affected and an issue without impact in practice."
+    },
+    {
+      "id": "CVE-2022-27943",
+      "aliases": [],
+      "label": "undetermined",
+      "packages": [
+        {
+          "name": "gcc-12-base",
+          "version": "12.2.0-14"
+        },
+        {
+          "name": "libgcc-s1",
+          "version": "12.2.0-14"
+        },
+        {
+          "name": "libstdc++6",
+          "version": "12.2.0-14"
+        }
+      ],
+      "source": "https://security-tracker.debian.org/tracker/CVE-2022-27943",
+      "reason": "Debian marks it as unimportant in gcc-12, which covers both a binary package that is not affected and an issue without impact in practice."
+    },
+    {
+      "id": "CVE-2023-4039",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "gcc-12-base",
+          "version": "12.2.0-14"
+        },
+        {
+          "name": "libgcc-s1",
+          "version": "12.2.0-14"
+        },
+        {
+          "name": "libstdc++6",
+          "version": "12.2.0-14"
+        }
+      ],
+      "source": "https://security-tracker.debian.org/tracker/CVE-2023-4039",
+      "reason": "Debian 12 fixes it in gcc-12 12.2.0-14+deb12u1, and the image holds 12.2.0-14."
+    },
+    {
+      "id": "CVE-2023-4641",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "login",
+          "version": "1:4.13+dfsg1-1+b1"
+        },
+        {
+          "name": "passwd",
+          "version": "1:4.13+dfsg1-1+b1"
+        }
+      ],
+      "source": "https://security-tracker.debian.org/tracker/CVE-2023-4641",
+      "reason": "Debian 12 fixes it in shadow 1:4.13+dfsg1-1+deb12u1, and the image holds 1:4.13+dfsg1-1."
+    },
+    {
+      "id": "CVE-2023-29383",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "login",
+          "version": "1:4.13+dfsg1-1+b1"
+        },
+        {
+          "name": "passwd",
+          "version": "1:4.13+dfsg1-1+b1"
+        }
+      ],
+      "source": "https://security-tracker.debian.org/tracker/CVE-2023-29383",
+      "reason": "Debian 12 fixes it in shadow 1:4.13+dfsg1-1+deb12u1, and the image holds 1:4.13+dfsg1-1."
+    },
+    {
+      "id": "CVE-2023-31437",
+      "aliases": [],
+      "label": "undetermined",
+      "packages": [
+        {
+          "name": "libsystemd0",
+          "version": "252.22-1~deb12u1"
+        },
+        {
+          "name": "libudev1",
+          "version": "252.22-1~deb12u1"
+        }
+      ],
+      "source": "https://security-tracker.debian.org/tracker/CVE-2023-31437",
+      "reason": "Debian marks it as unimportant in systemd, which covers both a binary package that is not affected and an issue without impact in practice."
+    },
+    {
+      "id": "CVE-2023-31438",
+      "aliases": [],
+      "label": "undetermined",
+      "packages": [
+        {
+          "name": "libsystemd0",
+          "version": "252.22-1~deb12u1"
+        },
+        {
+          "name": "libudev1",
+          "version": "252.22-1~deb12u1"
+        }
+      ],
+      "source": "https://security-tracker.debian.org/tracker/CVE-2023-31438",
+      "reason": "Debian marks it as unimportant in systemd, which covers both a binary package that is not affected and an issue without impact in practice."
+    },
+    {
+      "id": "CVE-2023-31439",
+      "aliases": [],
+      "label": "undetermined",
+      "packages": [
+        {
+          "name": "libsystemd0",
+          "version": "252.22-1~deb12u1"
+        },
+        {
+          "name": "libudev1",
+          "version": "252.22-1~deb12u1"
+        }
+      ],
+      "source": "https://security-tracker.debian.org/tracker/CVE-2023-31439",
+      "reason": "Debian marks it as unimportant in systemd, which covers both a binary package that is not affected and an issue without impact in practice."
+    },
+    {
+      "id": "CVE-2023-31484",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "perl-base",
+          "version": "5.36.0-7+deb12u1"
+        }
+      ],
+      "source": "https://security-tracker.debian.org/tracker/CVE-2023-31484",
+      "reason": "Debian 12 fixes it in perl 5.36.0-7+deb12u3, and the image holds 5.36.0-7+deb12u1."
+    },
+    {
+      "id": "CVE-2023-31486",
+      "aliases": [],
+      "label": "undetermined",
+      "packages": [
+        {
+          "name": "perl-base",
+          "version": "5.36.0-7+deb12u1"
+        }
+      ],
+      "source": "https://security-tracker.debian.org/tracker/CVE-2023-31486",
+      "reason": "Debian marks it as unimportant in perl, which covers both a binary package that is not affected and an issue without impact in practice."
+    },
+    {
+      "id": "CVE-2023-45853",
+      "aliases": [],
+      "label": "false positive",
+      "packages": [
+        {
+          "name": "zlib1g",
+          "version": "1:1.2.13.dfsg-1"
+        }
+      ],
+      "source": "https://security-tracker.debian.org/tracker/CVE-2023-45853",
+      "reason": "Debian does not build the vulnerable part of zlib: \"contrib/minizip not built and src:zlib not producing binary packages\"."
+    },
+    {
+      "id": "CVE-2023-50387",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "libsystemd0",
+          "version": "252.22-1~deb12u1"
+        },
+        {
+          "name": "libudev1",
+          "version": "252.22-1~deb12u1"
+        }
+      ],
+      "source": "https://security-tracker.debian.org/tracker/CVE-2023-50387",
+      "reason": "Debian 12 fixes it in systemd 252.23-1~deb12u1, and the image holds 252.22-1~deb12u1."
+    },
+    {
+      "id": "CVE-2023-50495",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "libtinfo6",
+          "version": "6.4-4"
+        },
+        {
+          "name": "ncurses-base",
+          "version": "6.4-4"
+        },
+        {
+          "name": "ncurses-bin",
+          "version": "6.4-4"
+        }
+      ],
+      "source": "https://security-tracker.debian.org/tracker/CVE-2023-50495",
+      "reason": "Debian lists ncurses in Debian 12 as vulnerable, without a fixed version."
+    },
+    {
+      "id": "CVE-2023-50868",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "libsystemd0",
+          "version": "252.22-1~deb12u1"
+        },
+        {
+          "name": "libudev1",
+          "version": "252.22-1~deb12u1"
+        }
+      ],
+      "source": "https://security-tracker.debian.org/tracker/CVE-2023-50868",
+      "reason": "Debian 12 fixes it in systemd 252.23-1~deb12u1, and the image holds 252.22-1~deb12u1."
+    },
+    {
+      "id": "CVE-2024-2236",
+      "aliases": [],
+      "label": "undetermined",
+      "packages": [
+        {
+          "name": "libgcrypt20",
+          "version": "1.10.1-3"
+        }
+      ],
+      "source": "https://security-tracker.debian.org/tracker/CVE-2024-2236",
+      "reason": "Debian marks it as unimportant in libgcrypt20, which covers both a binary package that is not affected and an issue without impact in practice."
+    },
+    {
+      "id": "CVE-2024-10041",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "libpam-modules",
+          "version": "1.5.2-6+deb12u1"
+        },
+        {
+          "name": "libpam-modules-bin",
+          "version": "1.5.2-6+deb12u1"
+        },
+        {
+          "name": "libpam-runtime",
+          "version": "1.5.2-6+deb12u1"
+        },
+        {
+          "name": "libpam0g",
+          "version": "1.5.2-6+deb12u1"
+        }
+      ],
+      "source": "https://security-tracker.debian.org/tracker/CVE-2024-10041",
+      "reason": "Debian lists pam in Debian 12 as vulnerable, without a fixed version."
+    },
+    {
+      "id": "CVE-2024-12133",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "libtasn1-6",
+          "version": "4.19.0-2"
+        }
+      ],
+      "source": "https://security-tracker.debian.org/tracker/CVE-2024-12133",
+      "reason": "Debian 12 fixes it in libtasn1-6 4.19.0-2+deb12u1, and the image holds 4.19.0-2."
+    },
+    {
+      "id": "CVE-2024-12243",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "libgnutls30",
+          "version": "3.7.9-2+deb12u2"
+        }
+      ],
+      "source": "https://security-tracker.debian.org/tracker/CVE-2024-12243",
+      "reason": "Debian 12 fixes it in gnutls28 3.7.9-2+deb12u4, and the image holds 3.7.9-2+deb12u2."
+    },
+    {
+      "id": "CVE-2024-22365",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "libpam-modules",
+          "version": "1.5.2-6+deb12u1"
+        },
+        {
+          "name": "libpam-modules-bin",
+          "version": "1.5.2-6+deb12u1"
+        },
+        {
+          "name": "libpam-runtime",
+          "version": "1.5.2-6+deb12u1"
+        },
+        {
+          "name": "libpam0g",
+          "version": "1.5.2-6+deb12u1"
+        }
+      ],
+      "source": "https://security-tracker.debian.org/tracker/CVE-2024-22365",
+      "reason": "Debian 12 fixes it in pam 1.5.2-6+deb12u3, and the image holds 1.5.2-6+deb12u1."
+    },
+    {
+      "id": "CVE-2024-28834",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "libgnutls30",
+          "version": "3.7.9-2+deb12u2"
+        }
+      ],
+      "source": "https://security-tracker.debian.org/tracker/CVE-2024-28834",
+      "reason": "Debian 12 fixes it in gnutls28 3.7.9-2+deb12u3, and the image holds 3.7.9-2+deb12u2."
+    },
+    {
+      "id": "CVE-2024-28835",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "libgnutls30",
+          "version": "3.7.9-2+deb12u2"
+        }
+      ],
+      "source": "https://security-tracker.debian.org/tracker/CVE-2024-28835",
+      "reason": "Debian 12 fixes it in gnutls28 3.7.9-2+deb12u3, and the image holds 3.7.9-2+deb12u2."
+    },
+    {
+      "id": "CVE-2024-56406",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "perl-base",
+          "version": "5.36.0-7+deb12u1"
+        }
+      ],
+      "source": "https://security-tracker.debian.org/tracker/CVE-2024-56406",
+      "reason": "Debian 12 fixes it in perl 5.36.0-7+deb12u2, and the image holds 5.36.0-7+deb12u1."
+    },
+    {
+      "id": "CVE-2024-56433",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "login",
+          "version": "1:4.13+dfsg1-1+b1"
+        },
+        {
+          "name": "passwd",
+          "version": "1:4.13+dfsg1-1+b1"
+        }
+      ],
+      "source": "https://security-tracker.debian.org/tracker/CVE-2024-56433",
+      "reason": "Debian lists shadow in Debian 12 as vulnerable, without a fixed version."
+    },
+    {
+      "id": "CVE-2025-0395",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "libc-bin",
+          "version": "2.36-9+deb12u7"
+        },
+        {
+          "name": "libc6",
+          "version": "2.36-9+deb12u7"
+        }
+      ],
+      "source": "https://security-tracker.debian.org/tracker/CVE-2025-0395",
+      "reason": "Debian 12 fixes it in glibc 2.36-9+deb12u10, and the image holds 2.36-9+deb12u7."
+    },
+    {
+      "id": "CVE-2025-1390",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "libcap2",
+          "version": "1:2.66-4"
+        }
+      ],
+      "source": "https://security-tracker.debian.org/tracker/CVE-2025-1390",
+      "reason": "Debian 12 fixes it in libcap2 1:2.66-4+deb12u1, and the image holds 1:2.66-4."
+    },
+    {
+      "id": "CVE-2025-4598",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "libsystemd0",
+          "version": "252.22-1~deb12u1"
+        },
+        {
+          "name": "libudev1",
+          "version": "252.22-1~deb12u1"
+        }
+      ],
+      "source": "https://security-tracker.debian.org/tracker/CVE-2025-4598",
+      "reason": "Debian 12 fixes it in systemd 252.38-1~deb12u1, and the image holds 252.22-1~deb12u1."
+    },
+    {
+      "id": "CVE-2025-4802",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "libc-bin",
+          "version": "2.36-9+deb12u7"
+        },
+        {
+          "name": "libc6",
+          "version": "2.36-9+deb12u7"
+        }
+      ],
+      "source": "https://security-tracker.debian.org/tracker/CVE-2025-4802",
+      "reason": "Debian 12 fixes it in glibc 2.36-9+deb12u11, and the image holds 2.36-9+deb12u7."
+    },
+    {
+      "id": "CVE-2025-5278",
+      "aliases": [],
+      "label": "undetermined",
+      "packages": [
+        {
+          "name": "coreutils",
+          "version": "9.1-1"
+        }
+      ],
+      "source": "https://security-tracker.debian.org/tracker/CVE-2025-5278",
+      "reason": "Debian marks it as unimportant in coreutils, which covers both a binary package that is not affected and an issue without impact in practice."
+    },
+    {
+      "id": "CVE-2025-6020",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "libpam-modules",
+          "version": "1.5.2-6+deb12u1"
+        },
+        {
+          "name": "libpam-modules-bin",
+          "version": "1.5.2-6+deb12u1"
+        },
+        {
+          "name": "libpam-runtime",
+          "version": "1.5.2-6+deb12u1"
+        },
+        {
+          "name": "libpam0g",
+          "version": "1.5.2-6+deb12u1"
+        }
+      ],
+      "source": "https://security-tracker.debian.org/tracker/CVE-2025-6020",
+      "reason": "Debian 12 fixes it in pam 1.5.2-6+deb12u3, and the image holds 1.5.2-6+deb12u1."
+    },
+    {
+      "id": "CVE-2025-6141",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "libtinfo6",
+          "version": "6.4-4"
+        },
+        {
+          "name": "ncurses-base",
+          "version": "6.4-4"
+        },
+        {
+          "name": "ncurses-bin",
+          "version": "6.4-4"
+        }
+      ],
+      "source": "https://security-tracker.debian.org/tracker/CVE-2025-6141",
+      "reason": "Debian lists ncurses in Debian 12 as vulnerable, without a fixed version."
+    },
+    {
+      "id": "CVE-2025-6297",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "dpkg",
+          "version": "1.21.22"
+        }
+      ],
+      "source": "https://security-tracker.debian.org/tracker/CVE-2025-6297",
+      "reason": "Debian 12 fixes it in dpkg 1.21.23, and the image holds 1.21.22."
+    },
+    {
+      "id": "CVE-2025-6395",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "libgnutls30",
+          "version": "3.7.9-2+deb12u2"
+        }
+      ],
+      "source": "https://security-tracker.debian.org/tracker/CVE-2025-6395",
+      "reason": "Debian 12 fixes it in gnutls28 3.7.9-2+deb12u5, and the image holds 3.7.9-2+deb12u2."
+    },
+    {
+      "id": "CVE-2025-8058",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "libc-bin",
+          "version": "2.36-9+deb12u7"
+        },
+        {
+          "name": "libc6",
+          "version": "2.36-9+deb12u7"
+        }
+      ],
+      "source": "https://security-tracker.debian.org/tracker/CVE-2025-8058",
+      "reason": "Debian 12 fixes it in glibc 2.36-9+deb12u13, and the image holds 2.36-9+deb12u7."
+    },
+    {
+      "id": "CVE-2025-9820",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "libgnutls30",
+          "version": "3.7.9-2+deb12u2"
+        }
+      ],
+      "source": "https://security-tracker.debian.org/tracker/CVE-2025-9820",
+      "reason": "Debian 12 fixes it in gnutls28 3.7.9-2+deb12u6, and the image holds 3.7.9-2+deb12u2."
+    },
+    {
+      "id": "CVE-2025-13151",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "libtasn1-6",
+          "version": "4.19.0-2"
+        }
+      ],
+      "source": "https://security-tracker.debian.org/tracker/CVE-2025-13151",
+      "reason": "Debian lists libtasn1-6 in Debian 12 as vulnerable, without a fixed version."
+    },
+    {
+      "id": "CVE-2025-14104",
+      "aliases": [],
+      "label": "undetermined",
+      "packages": [
+        {
+          "name": "bsdutils",
+          "version": "1:2.38.1-5+deb12u1"
+        },
+        {
+          "name": "libblkid1",
+          "version": "2.38.1-5+deb12u1"
+        },
+        {
+          "name": "libmount1",
+          "version": "2.38.1-5+deb12u1"
+        },
+        {
+          "name": "libsmartcols1",
+          "version": "2.38.1-5+deb12u1"
+        },
+        {
+          "name": "libuuid1",
+          "version": "2.38.1-5+deb12u1"
+        },
+        {
+          "name": "mount",
+          "version": "2.38.1-5+deb12u1"
+        },
+        {
+          "name": "util-linux",
+          "version": "2.38.1-5+deb12u1"
+        },
+        {
+          "name": "util-linux-extra",
+          "version": "2.38.1-5+deb12u1"
+        }
+      ],
+      "source": "https://security-tracker.debian.org/tracker/CVE-2025-14104",
+      "reason": "Debian marks it as unimportant in util-linux, which covers both a binary package that is not affected and an issue without impact in practice."
+    },
+    {
+      "id": "CVE-2025-14831",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "libgnutls30",
+          "version": "3.7.9-2+deb12u2"
+        }
+      ],
+      "source": "https://security-tracker.debian.org/tracker/CVE-2025-14831",
+      "reason": "Debian 12 fixes it in gnutls28 3.7.9-2+deb12u6, and the image holds 3.7.9-2+deb12u2."
+    },
+    {
+      "id": "CVE-2025-15281",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "libc-bin",
+          "version": "2.36-9+deb12u7"
+        },
+        {
+          "name": "libc6",
+          "version": "2.36-9+deb12u7"
+        }
+      ],
+      "source": "https://security-tracker.debian.org/tracker/CVE-2025-15281",
+      "reason": "Debian 12 fixes it in glibc 2.36-9+deb12u14, and the image holds 2.36-9+deb12u7."
+    },
+    {
+      "id": "CVE-2025-15649",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "perl-base",
+          "version": "5.36.0-7+deb12u1"
+        }
+      ],
+      "source": "https://security-tracker.debian.org/tracker/CVE-2025-15649",
+      "reason": "Debian 12 fixes it in perl 5.36.0-7+deb12u4, and the image holds 5.36.0-7+deb12u1."
+    },
+    {
+      "id": "CVE-2025-30258",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "gpgv",
+          "version": "2.2.40-1.1"
+        }
+      ],
+      "source": "https://security-tracker.debian.org/tracker/CVE-2025-30258",
+      "reason": "Debian lists gnupg2 in Debian 12 as vulnerable, without a fixed version."
+    },
+    {
+      "id": "CVE-2025-31115",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "liblzma5",
+          "version": "5.4.1-0.2"
+        }
+      ],
+      "source": "https://security-tracker.debian.org/tracker/CVE-2025-31115",
+      "reason": "Debian 12 fixes it in xz-utils 5.4.1-1, and the image holds 5.4.1-0.2."
+    },
+    {
+      "id": "CVE-2025-32988",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "libgnutls30",
+          "version": "3.7.9-2+deb12u2"
+        }
+      ],
+      "source": "https://security-tracker.debian.org/tracker/CVE-2025-32988",
+      "reason": "Debian 12 fixes it in gnutls28 3.7.9-2+deb12u5, and the image holds 3.7.9-2+deb12u2."
+    },
+    {
+      "id": "CVE-2025-32989",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "libgnutls30",
+          "version": "3.7.9-2+deb12u2"
+        }
+      ],
+      "source": "https://security-tracker.debian.org/tracker/CVE-2025-32989",
+      "reason": "Debian 12 fixes it in gnutls28 3.7.9-2+deb12u5, and the image holds 3.7.9-2+deb12u2."
+    },
+    {
+      "id": "CVE-2025-32990",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "libgnutls30",
+          "version": "3.7.9-2+deb12u2"
+        }
+      ],
+      "source": "https://security-tracker.debian.org/tracker/CVE-2025-32990",
+      "reason": "Debian 12 fixes it in gnutls28 3.7.9-2+deb12u5, and the image holds 3.7.9-2+deb12u2."
+    },
+    {
+      "id": "CVE-2025-40909",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "perl-base",
+          "version": "5.36.0-7+deb12u1"
+        }
+      ],
+      "source": "https://security-tracker.debian.org/tracker/CVE-2025-40909",
+      "reason": "Debian 12 fixes it in perl 5.36.0-7+deb12u3, and the image holds 5.36.0-7+deb12u1."
+    },
+    {
+      "id": "CVE-2025-68972",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "gpgv",
+          "version": "2.2.40-1.1"
+        }
+      ],
+      "source": "https://security-tracker.debian.org/tracker/CVE-2025-68972",
+      "reason": "Debian lists gnupg2 in Debian 12 as vulnerable, without a fixed version."
+    },
+    {
+      "id": "CVE-2025-68973",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "gpgv",
+          "version": "2.2.40-1.1"
+        }
+      ],
+      "source": "https://security-tracker.debian.org/tracker/CVE-2025-68973",
+      "reason": "Debian 12 fixes it in gnupg2 2.2.40-1.1+deb12u2, and the image holds 2.2.40-1.1."
+    },
+    {
+      "id": "CVE-2025-69720",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "libtinfo6",
+          "version": "6.4-4"
+        },
+        {
+          "name": "ncurses-base",
+          "version": "6.4-4"
+        },
+        {
+          "name": "ncurses-bin",
+          "version": "6.4-4"
+        }
+      ],
+      "source": "https://security-tracker.debian.org/tracker/CVE-2025-69720",
+      "reason": "Debian lists ncurses in Debian 12 as vulnerable, without a fixed version."
+    },
+    {
+      "id": "CVE-2026-0861",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "libc-bin",
+          "version": "2.36-9+deb12u7"
+        },
+        {
+          "name": "libc6",
+          "version": "2.36-9+deb12u7"
+        }
+      ],
+      "source": "https://security-tracker.debian.org/tracker/CVE-2026-0861",
+      "reason": "Debian 12 fixes it in glibc 2.36-9+deb12u14, and the image holds 2.36-9+deb12u7."
+    },
+    {
+      "id": "CVE-2026-0915",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "libc-bin",
+          "version": "2.36-9+deb12u7"
+        },
+        {
+          "name": "libc6",
+          "version": "2.36-9+deb12u7"
+        }
+      ],
+      "source": "https://security-tracker.debian.org/tracker/CVE-2026-0915",
+      "reason": "Debian 12 fixes it in glibc 2.36-9+deb12u14, and the image holds 2.36-9+deb12u7."
+    },
+    {
+      "id": "CVE-2026-2219",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "dpkg",
+          "version": "1.21.22"
+        }
+      ],
+      "source": "https://security-tracker.debian.org/tracker/CVE-2026-2219",
+      "reason": "Debian 12 fixes it in dpkg 1.21.23, and the image holds 1.21.22."
+    },
+    {
+      "id": "CVE-2026-3184",
+      "aliases": [],
+      "label": "false positive",
+      "packages": [
+        {
+          "name": "bsdutils",
+          "version": "1:2.38.1-5+deb12u1"
+        },
+        {
+          "name": "libblkid1",
+          "version": "2.38.1-5+deb12u1"
+        },
+        {
+          "name": "libmount1",
+          "version": "2.38.1-5+deb12u1"
+        },
+        {
+          "name": "libsmartcols1",
+          "version": "2.38.1-5+deb12u1"
+        },
+        {
+          "name": "libuuid1",
+          "version": "2.38.1-5+deb12u1"
+        },
+        {
+          "name": "mount",
+          "version": "2.38.1-5+deb12u1"
+        },
+        {
+          "name": "util-linux",
+          "version": "2.38.1-5+deb12u1"
+        },
+        {
+          "name": "util-linux-extra",
+          "version": "2.38.1-5+deb12u1"
+        }
+      ],
+      "source": "https://security-tracker.debian.org/tracker/CVE-2026-3184",
+      "reason": "Debian does not build the vulnerable part of util-linux: \"login not build from src:util-linux; only taken over in 2.40.2-3\"."
+    },
+    {
+      "id": "CVE-2026-3833",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "libgnutls30",
+          "version": "3.7.9-2+deb12u2"
+        }
+      ],
+      "source": "https://security-tracker.debian.org/tracker/CVE-2026-3833",
+      "reason": "Debian 12 fixes it in gnutls28 3.7.9-2+deb12u7, and the image holds 3.7.9-2+deb12u2."
+    },
+    {
+      "id": "CVE-2026-4046",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "libc-bin",
+          "version": "2.36-9+deb12u7"
+        },
+        {
+          "name": "libc6",
+          "version": "2.36-9+deb12u7"
+        }
+      ],
+      "source": "https://security-tracker.debian.org/tracker/CVE-2026-4046",
+      "reason": "Debian 12 fixes it in glibc 2.36-9+deb12u14, and the image holds 2.36-9+deb12u7."
+    },
+    {
+      "id": "CVE-2026-4105",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "libsystemd0",
+          "version": "252.22-1~deb12u1"
+        },
+        {
+          "name": "libudev1",
+          "version": "252.22-1~deb12u1"
+        }
+      ],
+      "source": "https://security-tracker.debian.org/tracker/CVE-2026-4105",
+      "reason": "Debian 12 fixes it in systemd 252.39-1~deb12u2, and the image holds 252.22-1~deb12u1."
+    },
+    {
+      "id": "CVE-2026-4437",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "libc-bin",
+          "version": "2.36-9+deb12u7"
+        },
+        {
+          "name": "libc6",
+          "version": "2.36-9+deb12u7"
+        }
+      ],
+      "source": "https://security-tracker.debian.org/tracker/CVE-2026-4437",
+      "reason": "Debian 12 fixes it in glibc 2.36-9+deb12u14, and the image holds 2.36-9+deb12u7."
+    },
+    {
+      "id": "CVE-2026-4438",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "libc-bin",
+          "version": "2.36-9+deb12u7"
+        },
+        {
+          "name": "libc6",
+          "version": "2.36-9+deb12u7"
+        }
+      ],
+      "source": "https://security-tracker.debian.org/tracker/CVE-2026-4438",
+      "reason": "Debian 12 fixes it in glibc 2.36-9+deb12u14, and the image holds 2.36-9+deb12u7."
+    },
+    {
+      "id": "CVE-2026-4878",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "libcap2",
+          "version": "1:2.66-4"
+        }
+      ],
+      "source": "https://security-tracker.debian.org/tracker/CVE-2026-4878",
+      "reason": "Debian 12 fixes it in libcap2 1:2.66-4+deb12u3, and the image holds 1:2.66-4."
+    },
+    {
+      "id": "CVE-2026-5260",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "libgnutls30",
+          "version": "3.7.9-2+deb12u2"
+        }
+      ],
+      "source": "https://security-tracker.debian.org/tracker/CVE-2026-5260",
+      "reason": "Debian 12 fixes it in gnutls28 3.7.9-2+deb12u7, and the image holds 3.7.9-2+deb12u2."
+    },
+    {
+      "id": "CVE-2026-5419",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "libgnutls30",
+          "version": "3.7.9-2+deb12u2"
+        }
+      ],
+      "source": "https://security-tracker.debian.org/tracker/CVE-2026-5419",
+      "reason": "Debian 12 fixes it in gnutls28 3.7.9-2+deb12u7, and the image holds 3.7.9-2+deb12u2."
+    },
+    {
+      "id": "CVE-2026-5435",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "libc-bin",
+          "version": "2.36-9+deb12u7"
+        },
+        {
+          "name": "libc6",
+          "version": "2.36-9+deb12u7"
+        }
+      ],
+      "source": "https://security-tracker.debian.org/tracker/CVE-2026-5435",
+      "reason": "Debian lists glibc in Debian 12 as vulnerable, without a fixed version."
+    },
+    {
+      "id": "CVE-2026-5450",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "libc-bin",
+          "version": "2.36-9+deb12u7"
+        },
+        {
+          "name": "libc6",
+          "version": "2.36-9+deb12u7"
+        }
+      ],
+      "source": "https://security-tracker.debian.org/tracker/CVE-2026-5450",
+      "reason": "Debian lists glibc in Debian 12 as vulnerable, without a fixed version."
+    },
+    {
+      "id": "CVE-2026-5704",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "tar",
+          "version": "1.34+dfsg-1.2+deb12u1"
+        }
+      ],
+      "source": "https://security-tracker.debian.org/tracker/CVE-2026-5704",
+      "reason": "Debian lists tar in Debian 12 as vulnerable, without a fixed version."
+    },
+    {
+      "id": "CVE-2026-5928",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "libc-bin",
+          "version": "2.36-9+deb12u7"
+        },
+        {
+          "name": "libc6",
+          "version": "2.36-9+deb12u7"
+        }
+      ],
+      "source": "https://security-tracker.debian.org/tracker/CVE-2026-5928",
+      "reason": "Debian lists glibc in Debian 12 as vulnerable, without a fixed version."
+    },
+    {
+      "id": "CVE-2026-5958",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "sed",
+          "version": "4.9-1"
+        }
+      ],
+      "source": "https://security-tracker.debian.org/tracker/CVE-2026-5958",
+      "reason": "Debian 12 fixes it in sed 4.9-1+deb12u1, and the image holds 4.9-1."
+    },
+    {
+      "id": "CVE-2026-6238",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "libc-bin",
+          "version": "2.36-9+deb12u7"
+        },
+        {
+          "name": "libc6",
+          "version": "2.36-9+deb12u7"
+        }
+      ],
+      "source": "https://security-tracker.debian.org/tracker/CVE-2026-6238",
+      "reason": "Debian lists glibc in Debian 12 as vulnerable, without a fixed version."
+    },
+    {
+      "id": "CVE-2026-6368",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "libc-bin",
+          "version": "2.36-9+deb12u7"
+        },
+        {
+          "name": "libc6",
+          "version": "2.36-9+deb12u7"
+        }
+      ],
+      "source": "https://security-tracker.debian.org/tracker/CVE-2026-6368",
+      "reason": "Debian lists glibc in Debian 12 as vulnerable, without a fixed version."
+    },
+    {
+      "id": "CVE-2026-6791",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "libc-bin",
+          "version": "2.36-9+deb12u7"
+        },
+        {
+          "name": "libc6",
+          "version": "2.36-9+deb12u7"
+        }
+      ],
+      "source": "https://security-tracker.debian.org/tracker/CVE-2026-6791",
+      "reason": "Debian lists glibc in Debian 12 as vulnerable, without a fixed version."
+    },
+    {
+      "id": "CVE-2026-7010",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "perl-base",
+          "version": "5.36.0-7+deb12u1"
+        }
+      ],
+      "source": "https://security-tracker.debian.org/tracker/CVE-2026-7010",
+      "reason": "Debian 12 fixes it in perl 5.36.0-7+deb12u4, and the image holds 5.36.0-7+deb12u1."
+    },
+    {
+      "id": "CVE-2026-7017",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "perl-base",
+          "version": "5.36.0-7+deb12u1"
+        }
+      ],
+      "source": "https://security-tracker.debian.org/tracker/CVE-2026-7017",
+      "reason": "Debian 12 fixes it in perl 5.36.0-7+deb12u4, and the image holds 5.36.0-7+deb12u1."
+    },
+    {
+      "id": "CVE-2026-8376",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "perl-base",
+          "version": "5.36.0-7+deb12u1"
+        }
+      ],
+      "source": "https://security-tracker.debian.org/tracker/CVE-2026-8376",
+      "reason": "Debian 12 fixes it in perl 5.36.0-7+deb12u4, and the image holds 5.36.0-7+deb12u1."
+    },
+    {
+      "id": "CVE-2026-8674",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "libc-bin",
+          "version": "2.36-9+deb12u7"
+        },
+        {
+          "name": "libc6",
+          "version": "2.36-9+deb12u7"
+        }
+      ],
+      "source": "https://security-tracker.debian.org/tracker/CVE-2026-8674",
+      "reason": "Debian lists glibc in Debian 12 as vulnerable, without a fixed version."
+    },
+    {
+      "id": "CVE-2026-9538",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "perl-base",
+          "version": "5.36.0-7+deb12u1"
+        }
+      ],
+      "source": "https://security-tracker.debian.org/tracker/CVE-2026-9538",
+      "reason": "Debian lists perl in Debian 12 as vulnerable, without a fixed version."
+    },
+    {
+      "id": "CVE-2026-12087",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "perl-base",
+          "version": "5.36.0-7+deb12u1"
+        }
+      ],
+      "source": "https://security-tracker.debian.org/tracker/CVE-2026-12087",
+      "reason": "Debian 12 fixes it in perl 5.36.0-7+deb12u4, and the image holds 5.36.0-7+deb12u1."
+    },
+    {
+      "id": "CVE-2026-13221",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "perl-base",
+          "version": "5.36.0-7+deb12u1"
+        }
+      ],
+      "source": "https://security-tracker.debian.org/tracker/CVE-2026-13221",
+      "reason": "Debian 12 fixes it in perl 5.36.0-7+deb12u4, and the image holds 5.36.0-7+deb12u1."
+    },
+    {
+      "id": "CVE-2026-13595",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "bsdutils",
+          "version": "1:2.38.1-5+deb12u1"
+        },
+        {
+          "name": "libblkid1",
+          "version": "2.38.1-5+deb12u1"
+        },
+        {
+          "name": "libmount1",
+          "version": "2.38.1-5+deb12u1"
+        },
+        {
+          "name": "libsmartcols1",
+          "version": "2.38.1-5+deb12u1"
+        },
+        {
+          "name": "libuuid1",
+          "version": "2.38.1-5+deb12u1"
+        },
+        {
+          "name": "mount",
+          "version": "2.38.1-5+deb12u1"
+        },
+        {
+          "name": "util-linux",
+          "version": "2.38.1-5+deb12u1"
+        },
+        {
+          "name": "util-linux-extra",
+          "version": "2.38.1-5+deb12u1"
+        }
+      ],
+      "source": "https://security-tracker.debian.org/tracker/CVE-2026-13595",
+      "reason": "Debian 12 fixes it in util-linux 2.38.1-5+deb12u4, and the image holds 2.38.1-5+deb12u1."
+    },
+    {
+      "id": "CVE-2026-13757",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "libp11-kit0",
+          "version": "0.24.1-2"
+        }
+      ],
+      "source": "https://security-tracker.debian.org/tracker/CVE-2026-13757",
+      "reason": "Debian lists p11-kit in Debian 12 as vulnerable, without a fixed version."
+    },
+    {
+      "id": "CVE-2026-15059",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "libsystemd0",
+          "version": "252.22-1~deb12u1"
+        },
+        {
+          "name": "libudev1",
+          "version": "252.22-1~deb12u1"
+        }
+      ],
+      "source": "https://security-tracker.debian.org/tracker/CVE-2026-15059",
+      "reason": "Debian lists systemd in Debian 12 as vulnerable, without a fixed version."
+    },
+    {
+      "id": "CVE-2026-15534",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "perl-base",
+          "version": "5.36.0-7+deb12u1"
+        }
+      ],
+      "source": "https://security-tracker.debian.org/tracker/CVE-2026-15534",
+      "reason": "Debian lists perl in Debian 12 as vulnerable, without a fixed version."
+    },
+    {
+      "id": "CVE-2026-16742",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "libsystemd0",
+          "version": "252.22-1~deb12u1"
+        },
+        {
+          "name": "libudev1",
+          "version": "252.22-1~deb12u1"
+        }
+      ],
+      "source": "https://security-tracker.debian.org/tracker/CVE-2026-16742",
+      "reason": "Debian lists systemd in Debian 12 as vulnerable, without a fixed version."
+    },
+    {
+      "id": "CVE-2026-18374",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "libc-bin",
+          "version": "2.36-9+deb12u7"
+        },
+        {
+          "name": "libc6",
+          "version": "2.36-9+deb12u7"
+        }
+      ],
+      "source": "https://security-tracker.debian.org/tracker/CVE-2026-18374",
+      "reason": "Debian lists glibc in Debian 12 as vulnerable, without a fixed version."
+    },
+    {
+      "id": "CVE-2026-18477",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "tar",
+          "version": "1.34+dfsg-1.2+deb12u1"
+        }
+      ],
+      "source": "https://security-tracker.debian.org/tracker/CVE-2026-18477",
+      "reason": "Debian lists tar in Debian 12 as vulnerable, without a fixed version."
+    },
+    {
+      "id": "CVE-2026-18508",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "tar",
+          "version": "1.34+dfsg-1.2+deb12u1"
+        }
+      ],
+      "source": "https://security-tracker.debian.org/tracker/CVE-2026-18508",
+      "reason": "Debian lists tar in Debian 12 as vulnerable, without a fixed version."
+    },
+    {
+      "id": "CVE-2026-18938",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "libp11-kit0",
+          "version": "0.24.1-2"
+        }
+      ],
+      "source": "https://security-tracker.debian.org/tracker/CVE-2026-18938",
+      "reason": "Debian lists p11-kit in Debian 12 as vulnerable, without a fixed version."
+    },
+    {
+      "id": "CVE-2026-19487",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "perl-base",
+          "version": "5.36.0-7+deb12u1"
+        }
+      ],
+      "source": "https://security-tracker.debian.org/tracker/CVE-2026-19487",
+      "reason": "Debian 12 fixes it in perl 5.36.0-7+deb12u4, and the image holds 5.36.0-7+deb12u1."
+    },
+    {
+      "id": "CVE-2026-19499",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "libc-bin",
+          "version": "2.36-9+deb12u7"
+        },
+        {
+          "name": "libc6",
+          "version": "2.36-9+deb12u7"
+        }
+      ],
+      "source": "https://security-tracker.debian.org/tracker/CVE-2026-19499",
+      "reason": "Debian lists glibc in Debian 12 as vulnerable, without a fixed version."
+    },
+    {
+      "id": "CVE-2026-19542",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "libc-bin",
+          "version": "2.36-9+deb12u7"
+        },
+        {
+          "name": "libc6",
+          "version": "2.36-9+deb12u7"
+        }
+      ],
+      "source": "https://security-tracker.debian.org/tracker/CVE-2026-19542",
+      "reason": "Debian lists glibc in Debian 12 as vulnerable, without a fixed version."
+    },
+    {
+      "id": "CVE-2026-27171",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "zlib1g",
+          "version": "1:1.2.13.dfsg-1"
+        }
+      ],
+      "source": "https://security-tracker.debian.org/tracker/CVE-2026-27171",
+      "reason": "Debian 12 fixes it in zlib 1:1.2.13.dfsg-1+deb12u1, and the image holds 1:1.2.13.dfsg-1."
+    },
+    {
+      "id": "CVE-2026-27456",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "bsdutils",
+          "version": "1:2.38.1-5+deb12u1"
+        },
+        {
+          "name": "libblkid1",
+          "version": "2.38.1-5+deb12u1"
+        },
+        {
+          "name": "libmount1",
+          "version": "2.38.1-5+deb12u1"
+        },
+        {
+          "name": "libsmartcols1",
+          "version": "2.38.1-5+deb12u1"
+        },
+        {
+          "name": "libuuid1",
+          "version": "2.38.1-5+deb12u1"
+        },
+        {
+          "name": "mount",
+          "version": "2.38.1-5+deb12u1"
+        },
+        {
+          "name": "util-linux",
+          "version": "2.38.1-5+deb12u1"
+        },
+        {
+          "name": "util-linux-extra",
+          "version": "2.38.1-5+deb12u1"
+        }
+      ],
+      "source": "https://security-tracker.debian.org/tracker/CVE-2026-27456",
+      "reason": "Debian 12 fixes it in util-linux 2.38.1-5+deb12u4, and the image holds 2.38.1-5+deb12u1."
+    },
+    {
+      "id": "CVE-2026-29111",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "libsystemd0",
+          "version": "252.22-1~deb12u1"
+        },
+        {
+          "name": "libudev1",
+          "version": "252.22-1~deb12u1"
+        }
+      ],
+      "source": "https://security-tracker.debian.org/tracker/CVE-2026-29111",
+      "reason": "Debian 12 fixes it in systemd 252.39-1~deb12u2, and the image holds 252.22-1~deb12u1."
+    },
+    {
+      "id": "CVE-2026-33845",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "libgnutls30",
+          "version": "3.7.9-2+deb12u2"
+        }
+      ],
+      "source": "https://security-tracker.debian.org/tracker/CVE-2026-33845",
+      "reason": "Debian 12 fixes it in gnutls28 3.7.9-2+deb12u7, and the image holds 3.7.9-2+deb12u2."
+    },
+    {
+      "id": "CVE-2026-33846",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "libgnutls30",
+          "version": "3.7.9-2+deb12u2"
+        }
+      ],
+      "source": "https://security-tracker.debian.org/tracker/CVE-2026-33846",
+      "reason": "Debian 12 fixes it in gnutls28 3.7.9-2+deb12u7, and the image holds 3.7.9-2+deb12u2."
+    },
+    {
+      "id": "CVE-2026-34743",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "liblzma5",
+          "version": "5.4.1-0.2"
+        }
+      ],
+      "source": "https://security-tracker.debian.org/tracker/CVE-2026-34743",
+      "reason": "Debian 12 fixes it in xz-utils 5.4.1-1+deb12u1, and the image holds 5.4.1-0.2."
+    },
+    {
+      "id": "CVE-2026-40225",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "libsystemd0",
+          "version": "252.22-1~deb12u1"
+        },
+        {
+          "name": "libudev1",
+          "version": "252.22-1~deb12u1"
+        }
+      ],
+      "source": "https://security-tracker.debian.org/tracker/CVE-2026-40225",
+      "reason": "Debian 12 fixes it in systemd 252.39-1~deb12u2, and the image holds 252.22-1~deb12u1."
+    },
+    {
+      "id": "CVE-2026-40226",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "libsystemd0",
+          "version": "252.22-1~deb12u1"
+        },
+        {
+          "name": "libudev1",
+          "version": "252.22-1~deb12u1"
+        }
+      ],
+      "source": "https://security-tracker.debian.org/tracker/CVE-2026-40226",
+      "reason": "Debian 12 fixes it in systemd 252.39-1~deb12u2, and the image holds 252.22-1~deb12u1."
+    },
+    {
+      "id": "CVE-2026-40558",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "perl-base",
+          "version": "5.36.0-7+deb12u1"
+        }
+      ],
+      "source": "https://security-tracker.debian.org/tracker/CVE-2026-40558",
+      "reason": "Debian lists perl in Debian 12 as vulnerable, without a fixed version."
+    },
+    {
+      "id": "CVE-2026-41989",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "libgcrypt20",
+          "version": "1.10.1-3"
+        }
+      ],
+      "source": "https://security-tracker.debian.org/tracker/CVE-2026-41989",
+      "reason": "Debian 12 fixes it in libgcrypt20 1.10.1-3+deb12u1, and the image holds 1.10.1-3."
+    },
+    {
+      "id": "CVE-2026-41991",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "gzip",
+          "version": "1.12-1"
+        }
+      ],
+      "source": "https://security-tracker.debian.org/tracker/CVE-2026-41991",
+      "reason": "Debian lists gzip in Debian 12 as vulnerable, without a fixed version."
+    },
+    {
+      "id": "CVE-2026-41992",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "gzip",
+          "version": "1.12-1"
+        }
+      ],
+      "source": "https://security-tracker.debian.org/tracker/CVE-2026-41992",
+      "reason": "Debian lists gzip in Debian 12 as vulnerable, without a fixed version."
+    },
+    {
+      "id": "CVE-2026-42009",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "libgnutls30",
+          "version": "3.7.9-2+deb12u2"
+        }
+      ],
+      "source": "https://security-tracker.debian.org/tracker/CVE-2026-42009",
+      "reason": "Debian 12 fixes it in gnutls28 3.7.9-2+deb12u7, and the image holds 3.7.9-2+deb12u2."
+    },
+    {
+      "id": "CVE-2026-42010",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "libgnutls30",
+          "version": "3.7.9-2+deb12u2"
+        }
+      ],
+      "source": "https://security-tracker.debian.org/tracker/CVE-2026-42010",
+      "reason": "Debian 12 fixes it in gnutls28 3.7.9-2+deb12u7, and the image holds 3.7.9-2+deb12u2."
+    },
+    {
+      "id": "CVE-2026-42011",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "libgnutls30",
+          "version": "3.7.9-2+deb12u2"
+        }
+      ],
+      "source": "https://security-tracker.debian.org/tracker/CVE-2026-42011",
+      "reason": "Debian 12 fixes it in gnutls28 3.7.9-2+deb12u7, and the image holds 3.7.9-2+deb12u2."
+    },
+    {
+      "id": "CVE-2026-42012",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "libgnutls30",
+          "version": "3.7.9-2+deb12u2"
+        }
+      ],
+      "source": "https://security-tracker.debian.org/tracker/CVE-2026-42012",
+      "reason": "Debian 12 fixes it in gnutls28 3.7.9-2+deb12u7, and the image holds 3.7.9-2+deb12u2."
+    },
+    {
+      "id": "CVE-2026-42013",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "libgnutls30",
+          "version": "3.7.9-2+deb12u2"
+        }
+      ],
+      "source": "https://security-tracker.debian.org/tracker/CVE-2026-42013",
+      "reason": "Debian 12 fixes it in gnutls28 3.7.9-2+deb12u7, and the image holds 3.7.9-2+deb12u2."
+    },
+    {
+      "id": "CVE-2026-42014",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "libgnutls30",
+          "version": "3.7.9-2+deb12u2"
+        }
+      ],
+      "source": "https://security-tracker.debian.org/tracker/CVE-2026-42014",
+      "reason": "Debian 12 fixes it in gnutls28 3.7.9-2+deb12u7, and the image holds 3.7.9-2+deb12u2."
+    },
+    {
+      "id": "CVE-2026-42015",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "libgnutls30",
+          "version": "3.7.9-2+deb12u2"
+        }
+      ],
+      "source": "https://security-tracker.debian.org/tracker/CVE-2026-42015",
+      "reason": "Debian 12 fixes it in gnutls28 3.7.9-2+deb12u7, and the image holds 3.7.9-2+deb12u2."
+    },
+    {
+      "id": "CVE-2026-42250",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "libbz2-1.0",
+          "version": "1.0.8-5+b1"
+        }
+      ],
+      "source": "https://security-tracker.debian.org/tracker/CVE-2026-42250",
+      "reason": "Debian lists bzip2 in Debian 12 as vulnerable, without a fixed version."
+    },
+    {
+      "id": "CVE-2026-42496",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "perl-base",
+          "version": "5.36.0-7+deb12u1"
+        }
+      ],
+      "source": "https://security-tracker.debian.org/tracker/CVE-2026-42496",
+      "reason": "Debian 12 fixes it in perl 5.36.0-7+deb12u4, and the image holds 5.36.0-7+deb12u1."
+    },
+    {
+      "id": "CVE-2026-42497",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "perl-base",
+          "version": "5.36.0-7+deb12u1"
+        }
+      ],
+      "source": "https://security-tracker.debian.org/tracker/CVE-2026-42497",
+      "reason": "Debian 12 fixes it in perl 5.36.0-7+deb12u4, and the image holds 5.36.0-7+deb12u1."
+    },
+    {
+      "id": "CVE-2026-48959",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "perl-base",
+          "version": "5.36.0-7+deb12u1"
+        }
+      ],
+      "source": "https://security-tracker.debian.org/tracker/CVE-2026-48959",
+      "reason": "Debian 12 fixes it in perl 5.36.0-7+deb12u4, and the image holds 5.36.0-7+deb12u1."
+    },
+    {
+      "id": "CVE-2026-48962",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "perl-base",
+          "version": "5.36.0-7+deb12u1"
+        }
+      ],
+      "source": "https://security-tracker.debian.org/tracker/CVE-2026-48962",
+      "reason": "Debian 12 fixes it in perl 5.36.0-7+deb12u4, and the image holds 5.36.0-7+deb12u1."
+    },
+    {
+      "id": "CVE-2026-53613",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "bsdutils",
+          "version": "1:2.38.1-5+deb12u1"
+        },
+        {
+          "name": "libblkid1",
+          "version": "2.38.1-5+deb12u1"
+        },
+        {
+          "name": "libmount1",
+          "version": "2.38.1-5+deb12u1"
+        },
+        {
+          "name": "libsmartcols1",
+          "version": "2.38.1-5+deb12u1"
+        },
+        {
+          "name": "libuuid1",
+          "version": "2.38.1-5+deb12u1"
+        },
+        {
+          "name": "mount",
+          "version": "2.38.1-5+deb12u1"
+        },
+        {
+          "name": "util-linux",
+          "version": "2.38.1-5+deb12u1"
+        },
+        {
+          "name": "util-linux-extra",
+          "version": "2.38.1-5+deb12u1"
+        }
+      ],
+      "source": "https://security-tracker.debian.org/tracker/CVE-2026-53613",
+      "reason": "Debian 12 fixes it in util-linux 2.38.1-5+deb12u4, and the image holds 2.38.1-5+deb12u1."
+    },
+    {
+      "id": "CVE-2026-53615",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "bsdutils",
+          "version": "1:2.38.1-5+deb12u1"
+        },
+        {
+          "name": "libblkid1",
+          "version": "2.38.1-5+deb12u1"
+        },
+        {
+          "name": "libmount1",
+          "version": "2.38.1-5+deb12u1"
+        },
+        {
+          "name": "libsmartcols1",
+          "version": "2.38.1-5+deb12u1"
+        },
+        {
+          "name": "libuuid1",
+          "version": "2.38.1-5+deb12u1"
+        },
+        {
+          "name": "mount",
+          "version": "2.38.1-5+deb12u1"
+        },
+        {
+          "name": "util-linux",
+          "version": "2.38.1-5+deb12u1"
+        },
+        {
+          "name": "util-linux-extra",
+          "version": "2.38.1-5+deb12u1"
+        }
+      ],
+      "source": "https://security-tracker.debian.org/tracker/CVE-2026-53615",
+      "reason": "Debian 12 fixes it in util-linux 2.38.1-5+deb12u4, and the image holds 2.38.1-5+deb12u1."
+    },
+    {
+      "id": "CVE-2026-53910",
+      "aliases": [],
+      "label": "undetermined",
+      "packages": [
+        {
+          "name": "diffutils",
+          "version": "1:3.8-4"
+        }
+      ],
+      "source": "https://security-tracker.debian.org/tracker/CVE-2026-53910",
+      "reason": "Debian marks it as unimportant in diffutils, which covers both a binary package that is not affected and an issue without impact in practice."
+    },
+    {
+      "id": "CVE-2026-54369",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "libacl1",
+          "version": "2.3.1-3"
+        }
+      ],
+      "source": "https://security-tracker.debian.org/tracker/CVE-2026-54369",
+      "reason": "Debian lists acl in Debian 12 as vulnerable, without a fixed version."
+    },
+    {
+      "id": "CVE-2026-54370",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "libacl1",
+          "version": "2.3.1-3"
+        }
+      ],
+      "source": "https://security-tracker.debian.org/tracker/CVE-2026-54370",
+      "reason": "Debian lists acl in Debian 12 as vulnerable, without a fixed version."
+    },
+    {
+      "id": "CVE-2026-54371",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "libattr1",
+          "version": "1:2.5.1-4"
+        }
+      ],
+      "source": "https://security-tracker.debian.org/tracker/CVE-2026-54371",
+      "reason": "Debian lists attr in Debian 12 as vulnerable, without a fixed version."
+    },
+    {
+      "id": "CVE-2026-54411",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "libpam-modules",
+          "version": "1.5.2-6+deb12u1"
+        },
+        {
+          "name": "libpam-modules-bin",
+          "version": "1.5.2-6+deb12u1"
+        },
+        {
+          "name": "libpam-runtime",
+          "version": "1.5.2-6+deb12u1"
+        },
+        {
+          "name": "libpam0g",
+          "version": "1.5.2-6+deb12u1"
+        }
+      ],
+      "source": "https://security-tracker.debian.org/tracker/CVE-2026-54411",
+      "reason": "Debian lists pam in Debian 12 as vulnerable, without a fixed version."
+    },
+    {
+      "id": "CVE-2026-56391",
+      "aliases": [],
+      "label": "undetermined",
+      "packages": [
+        {
+          "name": "coreutils",
+          "version": "9.1-1"
+        }
+      ],
+      "source": "https://security-tracker.debian.org/tracker/CVE-2026-56391",
+      "reason": "Debian marks it as unimportant in coreutils, which covers both a binary package that is not affected and an issue without impact in practice."
+    },
+    {
+      "id": "CVE-2026-56392",
+      "aliases": [],
+      "label": "undetermined",
+      "packages": [
+        {
+          "name": "coreutils",
+          "version": "9.1-1"
+        }
+      ],
+      "source": "https://security-tracker.debian.org/tracker/CVE-2026-56392",
+      "reason": "Debian marks it as unimportant in coreutils, which covers both a binary package that is not affected and an issue without impact in practice."
+    },
+    {
+      "id": "CVE-2026-57062",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "gpgv",
+          "version": "2.2.40-1.1"
+        }
+      ],
+      "source": "https://security-tracker.debian.org/tracker/CVE-2026-57062",
+      "reason": "Debian lists gnupg2 in Debian 12 as vulnerable, without a fixed version."
+    },
+    {
+      "id": "CVE-2026-57432",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "perl-base",
+          "version": "5.36.0-7+deb12u1"
+        }
+      ],
+      "source": "https://security-tracker.debian.org/tracker/CVE-2026-57432",
+      "reason": "Debian 12 fixes it in perl 5.36.0-7+deb12u4, and the image holds 5.36.0-7+deb12u1."
+    },
+    {
+      "id": "CVE-2026-57433",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "perl-base",
+          "version": "5.36.0-7+deb12u1"
+        }
+      ],
+      "source": "https://security-tracker.debian.org/tracker/CVE-2026-57433",
+      "reason": "Debian 12 fixes it in perl 5.36.0-7+deb12u4, and the image holds 5.36.0-7+deb12u1."
+    },
+    {
+      "id": "CVE-2026-67693",
+      "aliases": [],
+      "label": "undetermined",
+      "packages": [
+        {
+          "name": "libgnutls30",
+          "version": "3.7.9-2+deb12u2"
+        }
+      ],
+      "source": "https://security-tracker.debian.org/tracker/CVE-2026-67693",
+      "reason": "Debian marks it as unimportant in gnutls28, which covers both a binary package that is not affected and an issue without impact in practice."
+    },
+    {
+      "id": "CVE-2026-77117",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "libc-bin",
+          "version": "2.36-9+deb12u7"
+        },
+        {
+          "name": "libc6",
+          "version": "2.36-9+deb12u7"
+        }
+      ],
+      "source": "https://security-tracker.debian.org/tracker/CVE-2026-77117",
+      "reason": "Debian lists glibc in Debian 12 as vulnerable, without a fixed version."
+    },
+    {
+      "id": "CVE-2026-80489",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "libc-bin",
+          "version": "2.36-9+deb12u7"
+        },
+        {
+          "name": "libc6",
+          "version": "2.36-9+deb12u7"
+        }
+      ],
+      "source": "https://security-tracker.debian.org/tracker/CVE-2026-80489",
+      "reason": "Debian lists glibc in Debian 12 as vulnerable, without a fixed version."
+    },
+    {
+      "id": "CVE-2026-82560",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "perl-base",
+          "version": "5.36.0-7+deb12u1"
+        }
+      ],
+      "source": "https://security-tracker.debian.org/tracker/CVE-2026-82560",
+      "reason": "Debian lists perl in Debian 12 as vulnerable, without a fixed version."
+    },
+    {
+      "id": "CVE-2026-84243",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "libc-bin",
+          "version": "2.36-9+deb12u7"
+        },
+        {
+          "name": "libc6",
+          "version": "2.36-9+deb12u7"
+        }
+      ],
+      "source": "https://security-tracker.debian.org/tracker/CVE-2026-84243",
+      "reason": "Debian lists glibc in Debian 12 as vulnerable, without a fixed version."
+    },
+    {
+      "id": "CVE-2026-85091",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "zlib1g",
+          "version": "1:1.2.13.dfsg-1"
+        }
+      ],
+      "source": "https://security-tracker.debian.org/tracker/CVE-2026-85091",
+      "reason": "Debian 12 fixes it in zlib 1:1.2.13.dfsg-1+deb12u1, and the image holds 1:1.2.13.dfsg-1."
+    },
+    {
+      "id": "CVE-2026-86145",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "libpcre2-8-0",
+          "version": "10.42-1"
+        }
+      ],
+      "source": "https://security-tracker.debian.org/tracker/CVE-2026-86145",
+      "reason": "Debian 12 fixes it in pcre2 10.42-1+deb12u1, and the image holds 10.42-1."
+    },
+    {
+      "id": "CVE-2026-86805",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "libc-bin",
+          "version": "2.36-9+deb12u7"
+        },
+        {
+          "name": "libc6",
+          "version": "2.36-9+deb12u7"
+        }
+      ],
+      "source": "https://security-tracker.debian.org/tracker/CVE-2026-86805",
+      "reason": "Debian lists glibc in Debian 12 as vulnerable, without a fixed version."
+    },
+    {
+      "id": "CVE-2026-88647",
+      "aliases": [],
+      "label": "undetermined",
+      "packages": [
+        {
+          "name": "libgnutls30",
+          "version": "3.7.9-2+deb12u2"
+        }
+      ],
+      "source": "https://security-tracker.debian.org/tracker/CVE-2026-88647",
+      "reason": "Debian marks it as unimportant in gnutls28, which covers both a binary package that is not affected and an issue without impact in practice."
+    },
+    {
+      "id": "CVE-2026-88648",
+      "aliases": [],
+      "label": "undetermined",
+      "packages": [
+        {
+          "name": "libgnutls30",
+          "version": "3.7.9-2+deb12u2"
+        }
+      ],
+      "source": "https://security-tracker.debian.org/tracker/CVE-2026-88648",
+      "reason": "Debian marks it as unimportant in gnutls28, which covers both a binary package that is not affected and an issue without impact in practice."
+    },
+    {
+      "id": "CVE-2026-89092",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "libc-bin",
+          "version": "2.36-9+deb12u7"
+        },
+        {
+          "name": "libc6",
+          "version": "2.36-9+deb12u7"
+        }
+      ],
+      "source": "https://security-tracker.debian.org/tracker/CVE-2026-89092",
+      "reason": "Debian lists glibc in Debian 12 as vulnerable, without a fixed version."
+    },
+    {
+      "id": "CVE-2026-89156",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "libpcre2-8-0",
+          "version": "10.42-1"
+        }
+      ],
+      "source": "https://security-tracker.debian.org/tracker/CVE-2026-89156",
+      "reason": "Debian 12 fixes it in pcre2 10.42-1+deb12u1, and the image holds 10.42-1."
+    },
+    {
+      "id": "CVE-2026-89157",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "libpcre2-8-0",
+          "version": "10.42-1"
+        }
+      ],
+      "source": "https://security-tracker.debian.org/tracker/CVE-2026-89157",
+      "reason": "Debian 12 fixes it in pcre2 10.42-1+deb12u1, and the image holds 10.42-1."
+    },
+    {
+      "id": "CVE-2026-89158",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "libpcre2-8-0",
+          "version": "10.42-1"
+        }
+      ],
+      "source": "https://security-tracker.debian.org/tracker/CVE-2026-89158",
+      "reason": "Debian 12 fixes it in pcre2 10.42-1+deb12u1, and the image holds 10.42-1."
+    },
+    {
+      "id": "CVE-2026-89160",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "libpcre2-8-0",
+          "version": "10.42-1"
+        }
+      ],
+      "source": "https://security-tracker.debian.org/tracker/CVE-2026-89160",
+      "reason": "Debian 12 fixes it in pcre2 10.42-1+deb12u1, and the image holds 10.42-1."
+    },
+    {
+      "id": "CVE-2026-89161",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "libpcre2-8-0",
+          "version": "10.42-1"
+        }
+      ],
+      "source": "https://security-tracker.debian.org/tracker/CVE-2026-89161",
+      "reason": "Debian 12 fixes it in pcre2 10.42-1+deb12u1, and the image holds 10.42-1."
+    },
+    {
+      "id": "CVE-2026-91094",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "dpkg",
+          "version": "1.21.22"
+        }
+      ],
+      "source": "https://security-tracker.debian.org/tracker/CVE-2026-91094",
+      "reason": "Debian lists dpkg in Debian 12 as vulnerable, without a fixed version."
+    },
+    {
+      "id": "CVE-2026-95184",
+      "aliases": [],
+      "label": "undetermined",
+      "packages": [
+        {
+          "name": "libgnutls30",
+          "version": "3.7.9-2+deb12u2"
+        }
+      ],
+      "source": "https://security-tracker.debian.org/tracker/CVE-2026-95184",
+      "reason": "Debian marks it as unimportant in gnutls28, which covers both a binary package that is not affected and an issue without impact in practice."
+    },
+    {
+      "id": "CVE-2026-95210",
+      "aliases": [],
+      "label": "undetermined",
+      "packages": [
+        {
+          "name": "libgnutls30",
+          "version": "3.7.9-2+deb12u2"
+        }
+      ],
+      "source": "https://security-tracker.debian.org/tracker/CVE-2026-95210",
+      "reason": "Debian marks it as unimportant in gnutls28, which covers both a binary package that is not affected and an issue without impact in practice."
+    },
+    {
+      "id": "CVE-2026-95619",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "gcc-12-base",
+          "version": "12.2.0-14"
+        },
+        {
+          "name": "libgcc-s1",
+          "version": "12.2.0-14"
+        },
+        {
+          "name": "libstdc++6",
+          "version": "12.2.0-14"
+        }
+      ],
+      "source": "https://security-tracker.debian.org/tracker/CVE-2026-95619",
+      "reason": "Debian lists gcc-12 in Debian 12 as vulnerable, without a fixed version."
+    },
+    {
+      "id": "CVE-2026-95818",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "libc-bin",
+          "version": "2.36-9+deb12u7"
+        },
+        {
+          "name": "libc6",
+          "version": "2.36-9+deb12u7"
+        }
+      ],
+      "source": "https://security-tracker.debian.org/tracker/CVE-2026-95818",
+      "reason": "Debian lists glibc in Debian 12 as vulnerable, without a fixed version."
+    },
+    {
+      "id": "CVE-2026-97399",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "libc-bin",
+          "version": "2.36-9+deb12u7"
+        },
+        {
+          "name": "libc6",
+          "version": "2.36-9+deb12u7"
+        }
+      ],
+      "source": "https://security-tracker.debian.org/tracker/CVE-2026-97399",
+      "reason": "Debian lists glibc in Debian 12 as vulnerable, without a fixed version."
+    },
+    {
+      "id": "CVE-2026-100290",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "libc-bin",
+          "version": "2.36-9+deb12u7"
+        },
+        {
+          "name": "libc6",
+          "version": "2.36-9+deb12u7"
+        }
+      ],
+      "source": "https://security-tracker.debian.org/tracker/CVE-2026-100290",
+      "reason": "Debian lists glibc in Debian 12 as vulnerable, without a fixed version."
+    },
+    {
+      "id": "CVE-2026-102010",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "gcc-12-base",
+          "version": "12.2.0-14"
+        },
+        {
+          "name": "libgcc-s1",
+          "version": "12.2.0-14"
+        },
+        {
+          "name": "libstdc++6",
+          "version": "12.2.0-14"
+        }
+      ],
+      "source": "https://security-tracker.debian.org/tracker/CVE-2026-102010",
+      "reason": "Debian lists gcc-12 in Debian 12 as vulnerable, without a fixed version."
+    },
+    {
+      "id": "CVE-2026-102473",
+      "aliases": [],
+      "label": "undetermined",
+      "packages": [
+        {
+          "name": "dash",
+          "version": "0.5.12-2"
+        }
+      ],
+      "source": "https://security-tracker.debian.org/tracker/CVE-2026-102473",
+      "reason": "Debian marks it as unimportant in dash, which covers both a binary package that is not affected and an issue without impact in practice."
+    },
+    {
+      "id": "CVE-2026-102474",
+      "aliases": [],
+      "label": "undetermined",
+      "packages": [
+        {
+          "name": "dash",
+          "version": "0.5.12-2"
+        }
+      ],
+      "source": "https://security-tracker.debian.org/tracker/CVE-2026-102474",
+      "reason": "Debian marks it as unimportant in dash, which covers both a binary package that is not affected and an issue without impact in practice."
+    },
+    {
+      "id": "CVE-2026-103111",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "libpcre2-8-0",
+          "version": "10.42-1"
+        }
+      ],
+      "source": "https://security-tracker.debian.org/tracker/CVE-2026-103111",
+      "reason": "Debian 12 fixes it in pcre2 10.42-1+deb12u2, and the image holds 10.42-1."
+    },
+    {
+      "id": "CVE-2026-105712",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "gpgv",
+          "version": "2.2.40-1.1"
+        }
+      ],
+      "source": "https://security-tracker.debian.org/tracker/CVE-2026-105712",
+      "reason": "Debian lists gnupg2 in Debian 12 as vulnerable, without a fixed version."
+    },
+    {
+      "id": "CVE-2026-109518",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "apt",
+          "version": "2.6.1"
+        },
+        {
+          "name": "libapt-pkg6.0",
+          "version": "2.6.1"
+        }
+      ],
+      "source": "https://security-tracker.debian.org/tracker/CVE-2026-109518",
+      "reason": "Debian 12 fixes it in apt 2.6.2, and the image holds 2.6.1."
+    },
+    {
+      "id": "CVE-2026-114690",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "gcc-12-base",
+          "version": "12.2.0-14"
+        },
+        {
+          "name": "libgcc-s1",
+          "version": "12.2.0-14"
+        },
+        {
+          "name": "libstdc++6",
+          "version": "12.2.0-14"
+        }
+      ],
+      "source": "https://security-tracker.debian.org/tracker/CVE-2026-114690",
+      "reason": "Debian lists gcc-12 in Debian 12 as vulnerable, without a fixed version."
+    },
+    {
+      "id": "CVE-2026-114691",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "gcc-12-base",
+          "version": "12.2.0-14"
+        },
+        {
+          "name": "libgcc-s1",
+          "version": "12.2.0-14"
+        },
+        {
+          "name": "libstdc++6",
+          "version": "12.2.0-14"
+        }
+      ],
+      "source": "https://security-tracker.debian.org/tracker/CVE-2026-114691",
+      "reason": "Debian lists gcc-12 in Debian 12 as vulnerable, without a fixed version."
+    },
+    {
+      "id": "CVE-2026-115456",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "gcc-12-base",
+          "version": "12.2.0-14"
+        },
+        {
+          "name": "libgcc-s1",
+          "version": "12.2.0-14"
+        },
+        {
+          "name": "libstdc++6",
+          "version": "12.2.0-14"
+        }
+      ],
+      "source": "https://security-tracker.debian.org/tracker/CVE-2026-115456",
+      "reason": "Debian lists gcc-12 in Debian 12 as vulnerable, without a fixed version."
+    },
+    {
+      "id": "CVE-2026-115819",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "libc-bin",
+          "version": "2.36-9+deb12u7"
+        },
+        {
+          "name": "libc6",
+          "version": "2.36-9+deb12u7"
+        }
+      ],
+      "source": "https://security-tracker.debian.org/tracker/CVE-2026-115819",
+      "reason": "Debian 12 fixes it in glibc 2.36-9+deb12u15, and the image holds 2.36-9+deb12u7."
+    },
+    {
+      "id": "CVE-2026-121757",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "libc-bin",
+          "version": "2.36-9+deb12u7"
+        },
+        {
+          "name": "libc6",
+          "version": "2.36-9+deb12u7"
+        }
+      ],
+      "source": "https://security-tracker.debian.org/tracker/CVE-2026-121757",
+      "reason": "Debian lists glibc in Debian 12 as vulnerable, without a fixed version."
+    },
+    {
+      "id": "CVE-2026-121758",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "libc-bin",
+          "version": "2.36-9+deb12u7"
+        },
+        {
+          "name": "libc6",
+          "version": "2.36-9+deb12u7"
+        }
+      ],
+      "source": "https://security-tracker.debian.org/tracker/CVE-2026-121758",
+      "reason": "Debian 12 fixes it in glibc 2.36-9+deb12u15, and the image holds 2.36-9+deb12u7."
+    },
+    {
+      "id": "CVE-2026-124024",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "libc-bin",
+          "version": "2.36-9+deb12u7"
+        },
+        {
+          "name": "libc6",
+          "version": "2.36-9+deb12u7"
+        }
+      ],
+      "source": "https://security-tracker.debian.org/tracker/CVE-2026-124024",
+      "reason": "Debian lists glibc in Debian 12 as vulnerable, without a fixed version."
+    },
+    {
+      "id": "CVE-2026-124851",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "libzstd1",
+          "version": "1.5.4+dfsg2-5"
+        }
+      ],
+      "source": "https://security-tracker.debian.org/tracker/CVE-2026-124851",
+      "reason": "Debian 12 fixes it in libzstd 1.5.4+dfsg2-5+deb12u1, and the image holds 1.5.4+dfsg2-5."
+    },
+    {
+      "id": "CVE-2026-125709",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "gcc-12-base",
+          "version": "12.2.0-14"
+        },
+        {
+          "name": "libgcc-s1",
+          "version": "12.2.0-14"
+        },
+        {
+          "name": "libstdc++6",
+          "version": "12.2.0-14"
+        }
+      ],
+      "source": "https://security-tracker.debian.org/tracker/CVE-2026-125709",
+      "reason": "Debian lists gcc-12 in Debian 12 as vulnerable, without a fixed version."
+    },
+    {
+      "id": "CVE-2026-126765",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "libc-bin",
+          "version": "2.36-9+deb12u7"
+        },
+        {
+          "name": "libc6",
+          "version": "2.36-9+deb12u7"
+        }
+      ],
+      "source": "https://security-tracker.debian.org/tracker/CVE-2026-126765",
+      "reason": "Debian 12 fixes it in glibc 2.36-9+deb12u15, and the image holds 2.36-9+deb12u7."
+    },
+    {
+      "id": "CVE-2026-127039",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "libgnutls30",
+          "version": "3.7.9-2+deb12u2"
+        }
+      ],
+      "source": "https://security-tracker.debian.org/tracker/CVE-2026-127039",
+      "reason": "Debian lists gnutls28 in Debian 12 as vulnerable, without a fixed version."
+    },
+    {
+      "id": "CVE-2026-127040",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "libgnutls30",
+          "version": "3.7.9-2+deb12u2"
+        }
+      ],
+      "source": "https://security-tracker.debian.org/tracker/CVE-2026-127040",
+      "reason": "Debian lists gnutls28 in Debian 12 as vulnerable, without a fixed version."
+    },
+    {
+      "id": "CVE-2026-127231",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "libgnutls30",
+          "version": "3.7.9-2+deb12u2"
+        }
+      ],
+      "source": "https://security-tracker.debian.org/tracker/CVE-2026-127231",
+      "reason": "Debian lists gnutls28 in Debian 12 as vulnerable, without a fixed version."
+    },
+    {
+      "id": "CVE-2026-136270",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "libc-bin",
+          "version": "2.36-9+deb12u7"
+        },
+        {
+          "name": "libc6",
+          "version": "2.36-9+deb12u7"
+        }
+      ],
+      "source": "https://security-tracker.debian.org/tracker/CVE-2026-136270",
+      "reason": "Debian 12 fixes it in glibc 2.36-9+deb12u15, and the image holds 2.36-9+deb12u7."
+    },
+    {
+      "id": "CVE-2026-137898",
+      "aliases": [],
+      "label": "undetermined",
+      "packages": [
+        {
+          "name": "libpam-modules",
+          "version": "1.5.2-6+deb12u1"
+        },
+        {
+          "name": "libpam-modules-bin",
+          "version": "1.5.2-6+deb12u1"
+        },
+        {
+          "name": "libpam-runtime",
+          "version": "1.5.2-6+deb12u1"
+        },
+        {
+          "name": "libpam0g",
+          "version": "1.5.2-6+deb12u1"
+        }
+      ],
+      "source": "https://security-tracker.debian.org/tracker/CVE-2026-137898",
+      "reason": "Debian marks it as unimportant in pam, which covers both a binary package that is not affected and an issue without impact in practice."
+    },
+    {
+      "id": "CVE-2026-139841",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "perl-base",
+          "version": "5.36.0-7+deb12u1"
+        }
+      ],
+      "source": "https://security-tracker.debian.org/tracker/CVE-2026-139841",
+      "reason": "Debian lists perl in Debian 12 as vulnerable, without a fixed version."
+    },
+    {
+      "id": "CVE-2026-139842",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "perl-base",
+          "version": "5.36.0-7+deb12u1"
+        }
+      ],
+      "source": "https://security-tracker.debian.org/tracker/CVE-2026-139842",
+      "reason": "Debian lists perl in Debian 12 as vulnerable, without a fixed version."
+    },
+    {
+      "id": "CVE-2026-139843",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "perl-base",
+          "version": "5.36.0-7+deb12u1"
+        }
+      ],
+      "source": "https://security-tracker.debian.org/tracker/CVE-2026-139843",
+      "reason": "Debian lists perl in Debian 12 as vulnerable, without a fixed version."
+    },
+    {
+      "id": "CVE-2026-139845",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "perl-base",
+          "version": "5.36.0-7+deb12u1"
+        }
+      ],
+      "source": "https://security-tracker.debian.org/tracker/CVE-2026-139845",
+      "reason": "Debian lists perl in Debian 12 as vulnerable, without a fixed version."
+    },
+    {
+      "id": "CVE-2026-145112",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "libc-bin",
+          "version": "2.36-9+deb12u7"
+        },
+        {
+          "name": "libc6",
+          "version": "2.36-9+deb12u7"
+        }
+      ],
+      "source": "https://security-tracker.debian.org/tracker/CVE-2026-145112",
+      "reason": "Debian lists glibc in Debian 12 as vulnerable, without a fixed version."
+    },
+    {
+      "id": "CVE-2026-146837",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "libc-bin",
+          "version": "2.36-9+deb12u7"
+        },
+        {
+          "name": "libc6",
+          "version": "2.36-9+deb12u7"
+        }
+      ],
+      "source": "https://security-tracker.debian.org/tracker/CVE-2026-146837",
+      "reason": "Debian lists glibc in Debian 12 as vulnerable, without a fixed version."
+    },
+    {
+      "id": "CVE-2026-146838",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "libc-bin",
+          "version": "2.36-9+deb12u7"
+        },
+        {
+          "name": "libc6",
+          "version": "2.36-9+deb12u7"
+        }
+      ],
+      "source": "https://security-tracker.debian.org/tracker/CVE-2026-146838",
+      "reason": "Debian lists glibc in Debian 12 as vulnerable, without a fixed version."
+    },
+    {
+      "id": "CVE-2026-148636",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "perl-base",
+          "version": "5.36.0-7+deb12u1"
+        }
+      ],
+      "source": "https://security-tracker.debian.org/tracker/CVE-2026-148636",
+      "reason": "Debian lists perl in Debian 12 as vulnerable, without a fixed version."
+    },
+    {
+      "id": "CVE-2026-148716",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "libc-bin",
+          "version": "2.36-9+deb12u7"
+        },
+        {
+          "name": "libc6",
+          "version": "2.36-9+deb12u7"
+        }
+      ],
+      "source": "https://security-tracker.debian.org/tracker/CVE-2026-148716",
+      "reason": "Debian lists glibc in Debian 12 as vulnerable, without a fixed version."
+    },
+    {
+      "id": "CVE-2026-150246",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "login",
+          "version": "1:4.13+dfsg1-1+b1"
+        },
+        {
+          "name": "passwd",
+          "version": "1:4.13+dfsg1-1+b1"
+        }
+      ],
+      "source": "https://security-tracker.debian.org/tracker/CVE-2026-150246",
+      "reason": "Debian 12 fixes it in shadow 1:4.13.1+dfsg1-0+deb12u1, and the image holds 1:4.13+dfsg1-1."
+    },
+    {
+      "id": "CVE-2026-151128",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "perl-base",
+          "version": "5.36.0-7+deb12u1"
+        }
+      ],
+      "source": "https://security-tracker.debian.org/tracker/CVE-2026-151128",
+      "reason": "Debian lists perl in Debian 12 as vulnerable, without a fixed version."
+    },
+    {
+      "id": "CVE-2026-151129",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "perl-base",
+          "version": "5.36.0-7+deb12u1"
+        }
+      ],
+      "source": "https://security-tracker.debian.org/tracker/CVE-2026-151129",
+      "reason": "Debian lists perl in Debian 12 as vulnerable, without a fixed version."
+    },
+    {
+      "id": "DLA-4783-1",
+      "aliases": [],
+      "label": "undetermined",
+      "packages": [
+        {
+          "name": "liblzma5",
+          "version": "5.4.1-0.2"
+        }
+      ],
+      "source": "https://security-tracker.debian.org/tracker/DLA-4783-1",
+      "reason": "It is a Debian advisory, which does not name the vulnerabilities that it covers."
+    },
+    {
+      "id": "DLA-4792-1",
+      "aliases": [],
+      "label": "false positive",
+      "packages": [
+        {
+          "name": "tzdata",
+          "version": "2024a-0+deb12u1"
+        }
+      ],
+      "source": "https://security-tracker.debian.org/tracker/DLA-4792-1",
+      "reason": "It is a Debian update of the time zone data, not a vulnerability."
+    },
+    {
+      "id": "DLA-4854-1",
+      "aliases": [],
+      "label": "false positive",
+      "packages": [
+        {
+          "name": "tzdata",
+          "version": "2024a-0+deb12u1"
+        }
+      ],
+      "source": "https://security-tracker.debian.org/tracker/DLA-4854-1",
+      "reason": "It is a Debian update of the time zone data, not a vulnerability."
+    },
+    {
+      "id": "DLA-4867-1",
+      "aliases": [],
+      "label": "false positive",
+      "packages": [
+        {
+          "name": "tzdata",
+          "version": "2024a-0+deb12u1"
+        }
+      ],
+      "source": "https://security-tracker.debian.org/tracker/DLA-4867-1",
+      "reason": "It is a Debian update of the time zone data, not a vulnerability."
+    },
+    {
+      "id": "TEMP-0841856-B18BAF",
+      "aliases": [],
+      "label": "undetermined",
+      "packages": [
+        {
+          "name": "bash",
+          "version": "5.2.15-2+b2"
+        }
+      ],
+      "source": "https://security-tracker.debian.org/tracker/TEMP-0841856-B18BAF",
+      "reason": "Debian marks it as unimportant in bash, which covers both a binary package that is not affected and an issue without impact in practice."
+    },
+    {
+      "id": "TEMP-0000000-071C74",
+      "aliases": [
+        "GHSA-vhhh-g38j-pr8q"
+      ],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "liblzma5",
+          "version": "5.4.1-0.2"
+        }
+      ],
+      "source": "https://security-tracker.debian.org/tracker/TEMP-0000000-071C74",
+      "reason": "Debian lists xz-utils in Debian 12 as vulnerable, without a fixed version."
+    },
+    {
+      "id": "TEMP-0000000-6EAC3E",
+      "aliases": [
+        "GHSA-6237-3fq8-r2hg"
+      ],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "liblzma5",
+          "version": "5.4.1-0.2"
+        }
+      ],
+      "source": "https://security-tracker.debian.org/tracker/TEMP-0000000-6EAC3E",
+      "reason": "Debian lists xz-utils in Debian 12 as vulnerable, without a fixed version."
+    },
+    {
+      "id": "TEMP-0000000-BA0480",
+      "aliases": [
+        "GHSA-jvh7-x64f-69mg"
+      ],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "liblzma5",
+          "version": "5.4.1-0.2"
+        }
+      ],
+      "source": "https://security-tracker.debian.org/tracker/TEMP-0000000-BA0480",
+      "reason": "Debian lists xz-utils in Debian 12 as vulnerable, without a fixed version."
+    },
+    {
+      "id": "TEMP-1147318-639065",
+      "aliases": [
+        "GHSA-5qpq-xqfv-j9pg"
+      ],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "liblzma5",
+          "version": "5.4.1-0.2"
+        }
+      ],
+      "source": "https://security-tracker.debian.org/tracker/TEMP-1147318-639065",
+      "reason": "Debian 12 fixes it in xz-utils 5.4.1-1+deb12u2, and the image holds 5.4.1-0.2."
+    },
+    {
+      "id": "TEMP-0000000-402D17",
+      "aliases": [
+        "GHSA-4q85-33p6-j5g6"
+      ],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "libseccomp2",
+          "version": "2.5.4-1+b3"
+        }
+      ],
+      "source": "https://security-tracker.debian.org/tracker/TEMP-0000000-402D17",
+      "reason": "Debian lists libseccomp in Debian 12 as vulnerable, without a fixed version."
+    },
+    {
+      "id": "TEMP-0000000-414660",
+      "aliases": [
+        "GHSA-35x7-vh54-jvqf"
+      ],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "libseccomp2",
+          "version": "2.5.4-1+b3"
+        }
+      ],
+      "source": "https://security-tracker.debian.org/tracker/TEMP-0000000-414660",
+      "reason": "Debian lists libseccomp in Debian 12 as vulnerable, without a fixed version."
+    },
+    {
+      "id": "TEMP-0000000-43231F",
+      "aliases": [
+        "GHSA-2hqh-5c36-grrm"
+      ],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "libseccomp2",
+          "version": "2.5.4-1+b3"
+        }
+      ],
+      "source": "https://security-tracker.debian.org/tracker/TEMP-0000000-43231F",
+      "reason": "Debian lists libseccomp in Debian 12 as vulnerable, without a fixed version."
+    },
+    {
+      "id": "TEMP-0000000-AE2C66",
+      "aliases": [
+        "GHSA-84vx-jqqr-h4f2"
+      ],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "libseccomp2",
+          "version": "2.5.4-1+b3"
+        }
+      ],
+      "source": "https://security-tracker.debian.org/tracker/TEMP-0000000-AE2C66",
+      "reason": "Debian lists libseccomp in Debian 12 as vulnerable, without a fixed version."
+    },
+    {
+      "id": "TEMP-0000000-ED49F3",
+      "aliases": [
+        "GHSA-q75f-27j4-2h7j"
+      ],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "libseccomp2",
+          "version": "2.5.4-1+b3"
+        }
+      ],
+      "source": "https://security-tracker.debian.org/tracker/TEMP-0000000-ED49F3",
+      "reason": "Debian lists libseccomp in Debian 12 as vulnerable, without a fixed version."
+    },
+    {
+      "id": "TEMP-0000000-F88C7E",
+      "aliases": [
+        "GHSA-qxh5-4cq9-6mjx"
+      ],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "libseccomp2",
+          "version": "2.5.4-1+b3"
+        }
+      ],
+      "source": "https://security-tracker.debian.org/tracker/TEMP-0000000-F88C7E",
+      "reason": "Debian lists libseccomp in Debian 12 as vulnerable, without a fixed version."
+    },
+    {
+      "id": "TEMP-0000000-FCA4C0",
+      "aliases": [
+        "GHSA-46fr-jh49-xvhx"
+      ],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "libseccomp2",
+          "version": "2.5.4-1+b3"
+        }
+      ],
+      "source": "https://security-tracker.debian.org/tracker/TEMP-0000000-FCA4C0",
+      "reason": "Debian lists libseccomp in Debian 12 as vulnerable, without a fixed version."
+    },
+    {
+      "id": "TEMP-0628843-DBAD28",
+      "aliases": [],
+      "label": "undetermined",
+      "packages": [
+        {
+          "name": "login",
+          "version": "1:4.13+dfsg1-1+b1"
+        },
+        {
+          "name": "passwd",
+          "version": "1:4.13+dfsg1-1+b1"
+        }
+      ],
+      "source": "https://security-tracker.debian.org/tracker/TEMP-0628843-DBAD28",
+      "reason": "Debian marks it as unimportant in shadow, which covers both a binary package that is not affected and an issue without impact in practice."
+    },
+    {
+      "id": "TEMP-0517018-A83CE6",
+      "aliases": [],
+      "label": "undetermined",
+      "packages": [
+        {
+          "name": "sysvinit-utils",
+          "version": "3.06-4"
+        }
+      ],
+      "source": "https://security-tracker.debian.org/tracker/TEMP-0517018-A83CE6",
+      "reason": "Debian marks it as unimportant in sysvinit, which covers both a binary package that is not affected and an issue without impact in practice."
+    },
+    {
+      "id": "TEMP-0290435-0B57B5",
+      "aliases": [],
+      "label": "undetermined",
+      "packages": [
+        {
+          "name": "tar",
+          "version": "1.34+dfsg-1.2+deb12u1"
+        }
+      ],
+      "source": "https://security-tracker.debian.org/tracker/TEMP-0290435-0B57B5",
+      "reason": "Debian marks it as unimportant in tar, which covers both a binary package that is not affected and an issue without impact in practice."
+    }
+  ]
+}

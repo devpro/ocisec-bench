@@ -1,0 +1,2022 @@
+{
+  "name": "ubi9-minimal",
+  "image": "registry.access.redhat.com/ubi9/ubi-minimal:9.9-1797914194@sha256:86638b0af48c43458a1f8ea850d0847137359b95d0db1615672affd49bf4e88b",
+  "reviewed": "2026-12-22",
+  "findings": [
+    {
+      "id": "CVE-2013-4235",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "shadow-utils",
+          "version": "2:4.9-17.el9"
+        }
+      ],
+      "source": "https://access.redhat.com/security/cve/CVE-2013-4235",
+      "reason": "Red Hat gives the state \"Will not fix\" for shadow-utils in Red Hat Enterprise Linux 9."
+    },
+    {
+      "id": "CVE-2021-46195",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "libgcc",
+          "version": "11.5.0-17.el9_9"
+        },
+        {
+          "name": "libstdc++",
+          "version": "11.5.0-17.el9_9"
+        }
+      ],
+      "source": "https://access.redhat.com/security/cve/CVE-2021-46195",
+      "reason": "Red Hat gives the state \"Fix deferred\" for gcc in Red Hat Enterprise Linux 9."
+    },
+    {
+      "id": "CVE-2022-3219",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "gnupg2",
+          "version": "2.3.3-6.el9_9"
+        }
+      ],
+      "source": "https://access.redhat.com/security/cve/CVE-2022-3219",
+      "reason": "Red Hat gives the state \"Fix deferred\" for gnupg2 in Red Hat Enterprise Linux 9."
+    },
+    {
+      "id": "CVE-2022-27943",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "libgcc",
+          "version": "11.5.0-17.el9_9"
+        },
+        {
+          "name": "libstdc++",
+          "version": "11.5.0-17.el9_9"
+        }
+      ],
+      "source": "https://access.redhat.com/security/cve/CVE-2022-27943",
+      "reason": "Red Hat gives the state \"Fix deferred\" for gcc in Red Hat Enterprise Linux 9."
+    },
+    {
+      "id": "CVE-2022-41409",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "pcre2",
+          "version": "10.40-7.el9_8"
+        },
+        {
+          "name": "pcre2-syntax",
+          "version": "10.40-7.el9_8"
+        }
+      ],
+      "source": "https://access.redhat.com/security/cve/CVE-2022-41409",
+      "reason": "Red Hat gives the state \"Fix deferred\" for pcre2 in Red Hat Enterprise Linux 9."
+    },
+    {
+      "id": "CVE-2023-4156",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "gawk",
+          "version": "5.1.0-7.el9"
+        }
+      ],
+      "source": "https://access.redhat.com/security/cve/CVE-2023-4156",
+      "reason": "Red Hat gives the state \"Fix deferred\" for gawk in Red Hat Enterprise Linux 9."
+    },
+    {
+      "id": "CVE-2023-30571",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "libarchive",
+          "version": "3.5.3-11.el9_8"
+        }
+      ],
+      "source": "https://access.redhat.com/security/cve/CVE-2023-30571",
+      "reason": "Red Hat gives the state \"Will not fix\" for libarchive in Red Hat Enterprise Linux 9."
+    },
+    {
+      "id": "CVE-2023-32636",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "glib2",
+          "version": "2.68.4-29.el9_9.2"
+        }
+      ],
+      "source": "https://access.redhat.com/security/cve/CVE-2023-32636",
+      "reason": "Red Hat gives the state \"Fix deferred\" for glib2 in Red Hat Enterprise Linux 9."
+    },
+    {
+      "id": "CVE-2023-45322",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "libxml2",
+          "version": "2.9.13-18.el9_9.2"
+        }
+      ],
+      "source": "https://access.redhat.com/security/cve/CVE-2023-45322",
+      "reason": "Red Hat gives the state \"Fix deferred\" for libxml2 in Red Hat Enterprise Linux 9."
+    },
+    {
+      "id": "CVE-2023-50495",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "ncurses-base",
+          "version": "6.2-12.20210508.el9"
+        },
+        {
+          "name": "ncurses-libs",
+          "version": "6.2-12.20210508.el9"
+        }
+      ],
+      "source": "https://access.redhat.com/security/cve/CVE-2023-50495",
+      "reason": "Red Hat gives the state \"Fix deferred\" for ncurses in Red Hat Enterprise Linux 9."
+    },
+    {
+      "id": "CVE-2024-0232",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "sqlite-libs",
+          "version": "3.34.1-13.el9_9"
+        }
+      ],
+      "source": "https://access.redhat.com/security/cve/CVE-2024-0232",
+      "reason": "Red Hat gives the state \"Fix deferred\" for sqlite in Red Hat Enterprise Linux 9."
+    },
+    {
+      "id": "CVE-2024-9681",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "curl-minimal",
+          "version": "7.76.1-44.el9_9.1"
+        },
+        {
+          "name": "libcurl-minimal",
+          "version": "7.76.1-44.el9_9.1"
+        }
+      ],
+      "source": "https://access.redhat.com/security/cve/CVE-2024-9681",
+      "reason": "Red Hat gives the state \"Fix deferred\" for curl in Red Hat Enterprise Linux 9."
+    },
+    {
+      "id": "CVE-2024-11053",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "curl-minimal",
+          "version": "7.76.1-44.el9_9.1"
+        },
+        {
+          "name": "libcurl-minimal",
+          "version": "7.76.1-44.el9_9.1"
+        }
+      ],
+      "source": "https://access.redhat.com/security/cve/CVE-2024-11053",
+      "reason": "Red Hat gives the state \"Affected\" for curl in Red Hat Enterprise Linux 9."
+    },
+    {
+      "id": "CVE-2024-41996",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "openssl-libs",
+          "version": "1:3.5.10-1.el9_9"
+        }
+      ],
+      "source": "https://access.redhat.com/security/cve/CVE-2024-41996",
+      "reason": "Red Hat gives the state \"Will not fix\" for openssl in Red Hat Enterprise Linux 9."
+    },
+    {
+      "id": "CVE-2025-1632",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "libarchive",
+          "version": "3.5.3-11.el9_8"
+        }
+      ],
+      "source": "https://access.redhat.com/security/cve/CVE-2025-1632",
+      "reason": "Red Hat gives the state \"Fix deferred\" for libarchive in Red Hat Enterprise Linux 9."
+    },
+    {
+      "id": "CVE-2025-3360",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "glib2",
+          "version": "2.68.4-29.el9_9.2"
+        }
+      ],
+      "source": "https://access.redhat.com/security/cve/CVE-2025-3360",
+      "reason": "Red Hat gives the state \"Fix deferred\" for glib2 in Red Hat Enterprise Linux 9."
+    },
+    {
+      "id": "CVE-2025-5915",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "libarchive",
+          "version": "3.5.3-11.el9_8"
+        }
+      ],
+      "source": "https://access.redhat.com/security/cve/CVE-2025-5915",
+      "reason": "Red Hat gives the state \"Fix deferred\" for libarchive in Red Hat Enterprise Linux 9."
+    },
+    {
+      "id": "CVE-2025-5916",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "libarchive",
+          "version": "3.5.3-11.el9_8"
+        }
+      ],
+      "source": "https://access.redhat.com/security/cve/CVE-2025-5916",
+      "reason": "Red Hat gives the state \"Fix deferred\" for libarchive in Red Hat Enterprise Linux 9."
+    },
+    {
+      "id": "CVE-2025-5917",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "libarchive",
+          "version": "3.5.3-11.el9_8"
+        }
+      ],
+      "source": "https://access.redhat.com/security/cve/CVE-2025-5917",
+      "reason": "Red Hat gives the state \"Fix deferred\" for libarchive in Red Hat Enterprise Linux 9."
+    },
+    {
+      "id": "CVE-2025-5918",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "libarchive",
+          "version": "3.5.3-11.el9_8"
+        }
+      ],
+      "source": "https://access.redhat.com/security/cve/CVE-2025-5918",
+      "reason": "Red Hat gives the state \"Fix deferred\" for libarchive in Red Hat Enterprise Linux 9."
+    },
+    {
+      "id": "CVE-2025-7039",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "glib2",
+          "version": "2.68.4-29.el9_9.2"
+        }
+      ],
+      "source": "https://access.redhat.com/security/cve/CVE-2025-7039",
+      "reason": "Red Hat gives the state \"Fix deferred\" for glib2 in Red Hat Enterprise Linux 9."
+    },
+    {
+      "id": "CVE-2025-9232",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "openssl-libs",
+          "version": "1:3.5.10-1.el9_9"
+        }
+      ],
+      "source": "https://access.redhat.com/security/cve/CVE-2025-9232",
+      "reason": "Red Hat gives the state \"Fix deferred\" for openssl in Red Hat Enterprise Linux 9."
+    },
+    {
+      "id": "CVE-2025-13034",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "curl-minimal",
+          "version": "7.76.1-44.el9_9.1"
+        },
+        {
+          "name": "libcurl-minimal",
+          "version": "7.76.1-44.el9_9.1"
+        }
+      ],
+      "source": "https://access.redhat.com/security/cve/CVE-2025-13034",
+      "reason": "Red Hat gives the state \"Fix deferred\" for curl in Red Hat Enterprise Linux 9."
+    },
+    {
+      "id": "CVE-2025-14017",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "curl-minimal",
+          "version": "7.76.1-44.el9_9.1"
+        },
+        {
+          "name": "libcurl-minimal",
+          "version": "7.76.1-44.el9_9.1"
+        }
+      ],
+      "source": "https://access.redhat.com/security/cve/CVE-2025-14017",
+      "reason": "Red Hat gives the state \"Affected\" for curl in Red Hat Enterprise Linux 9."
+    },
+    {
+      "id": "CVE-2025-14524",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "curl-minimal",
+          "version": "7.76.1-44.el9_9.1"
+        },
+        {
+          "name": "libcurl-minimal",
+          "version": "7.76.1-44.el9_9.1"
+        }
+      ],
+      "source": "https://access.redhat.com/security/cve/CVE-2025-14524",
+      "reason": "Red Hat gives the state \"Fix deferred\" for curl in Red Hat Enterprise Linux 9."
+    },
+    {
+      "id": "CVE-2025-15079",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "curl-minimal",
+          "version": "7.76.1-44.el9_9.1"
+        },
+        {
+          "name": "libcurl-minimal",
+          "version": "7.76.1-44.el9_9.1"
+        }
+      ],
+      "source": "https://access.redhat.com/security/cve/CVE-2025-15079",
+      "reason": "Red Hat gives the state \"Fix deferred\" for curl in Red Hat Enterprise Linux 9."
+    },
+    {
+      "id": "CVE-2025-15224",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "curl-minimal",
+          "version": "7.76.1-44.el9_9.1"
+        },
+        {
+          "name": "libcurl-minimal",
+          "version": "7.76.1-44.el9_9.1"
+        }
+      ],
+      "source": "https://access.redhat.com/security/cve/CVE-2025-15224",
+      "reason": "Red Hat gives the state \"Fix deferred\" for curl in Red Hat Enterprise Linux 9."
+    },
+    {
+      "id": "CVE-2025-27113",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "libxml2",
+          "version": "2.9.13-18.el9_9.2"
+        }
+      ],
+      "source": "https://access.redhat.com/security/cve/CVE-2025-27113",
+      "reason": "Red Hat gives the state \"Fix deferred\" for libxml2 in Red Hat Enterprise Linux 9."
+    },
+    {
+      "id": "CVE-2025-30258",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "gnupg2",
+          "version": "2.3.3-6.el9_9"
+        }
+      ],
+      "source": "https://access.redhat.com/security/cve/CVE-2025-30258",
+      "reason": "Red Hat gives the state \"Fix deferred\" for gnupg2 in Red Hat Enterprise Linux 9."
+    },
+    {
+      "id": "CVE-2025-60753",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "libarchive",
+          "version": "3.5.3-11.el9_8"
+        }
+      ],
+      "source": "https://access.redhat.com/security/cve/CVE-2025-60753",
+      "reason": "Red Hat gives the state \"Fix deferred\" for libarchive in Red Hat Enterprise Linux 9."
+    },
+    {
+      "id": "CVE-2025-68972",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "gnupg2",
+          "version": "2.3.3-6.el9_9"
+        }
+      ],
+      "source": "https://access.redhat.com/security/cve/CVE-2025-68972",
+      "reason": "Red Hat gives the state \"Fix deferred\" for gnupg2 in Red Hat Enterprise Linux 9."
+    },
+    {
+      "id": "CVE-2025-70873",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "sqlite-libs",
+          "version": "3.34.1-13.el9_9"
+        }
+      ],
+      "source": "https://access.redhat.com/security/cve/CVE-2025-70873",
+      "reason": "Red Hat gives the state \"Fix deferred\" for sqlite in Red Hat Enterprise Linux 9."
+    },
+    {
+      "id": "CVE-2026-0988",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "glib2",
+          "version": "2.68.4-29.el9_9.2"
+        }
+      ],
+      "source": "https://access.redhat.com/security/cve/CVE-2026-0988",
+      "reason": "Red Hat gives the state \"Fix deferred\" for glib2 in Red Hat Enterprise Linux 9."
+    },
+    {
+      "id": "CVE-2026-0989",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "libxml2",
+          "version": "2.9.13-18.el9_9.2"
+        }
+      ],
+      "source": "https://access.redhat.com/security/cve/CVE-2026-0989",
+      "reason": "Red Hat gives the state \"Fix deferred\" for libxml2 in Red Hat Enterprise Linux 9."
+    },
+    {
+      "id": "CVE-2026-0990",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "libxml2",
+          "version": "2.9.13-18.el9_9.2"
+        }
+      ],
+      "source": "https://access.redhat.com/security/cve/CVE-2026-0990",
+      "reason": "Red Hat gives the state \"Fix deferred\" for libxml2 in Red Hat Enterprise Linux 9."
+    },
+    {
+      "id": "CVE-2026-0992",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "libxml2",
+          "version": "2.9.13-18.el9_9.2"
+        }
+      ],
+      "source": "https://access.redhat.com/security/cve/CVE-2026-0992",
+      "reason": "Red Hat gives the state \"Fix deferred\" for libxml2 in Red Hat Enterprise Linux 9."
+    },
+    {
+      "id": "CVE-2026-1484",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "glib2",
+          "version": "2.68.4-29.el9_9.2"
+        }
+      ],
+      "source": "https://access.redhat.com/security/cve/CVE-2026-1484",
+      "reason": "Red Hat gives the state \"Fix deferred\" for glib2 in Red Hat Enterprise Linux 9."
+    },
+    {
+      "id": "CVE-2026-1485",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "glib2",
+          "version": "2.68.4-29.el9_9.2"
+        }
+      ],
+      "source": "https://access.redhat.com/security/cve/CVE-2026-1485",
+      "reason": "Red Hat gives the state \"Fix deferred\" for glib2 in Red Hat Enterprise Linux 9."
+    },
+    {
+      "id": "CVE-2026-1489",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "glib2",
+          "version": "2.68.4-29.el9_9.2"
+        }
+      ],
+      "source": "https://access.redhat.com/security/cve/CVE-2026-1489",
+      "reason": "Red Hat gives the state \"Fix deferred\" for glib2 in Red Hat Enterprise Linux 9."
+    },
+    {
+      "id": "CVE-2026-1757",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "libxml2",
+          "version": "2.9.13-18.el9_9.2"
+        }
+      ],
+      "source": "https://access.redhat.com/security/cve/CVE-2026-1757",
+      "reason": "Red Hat gives the state \"Fix deferred\" for libxml2 in Red Hat Enterprise Linux 9."
+    },
+    {
+      "id": "CVE-2026-4105",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "systemd-libs",
+          "version": "252-79.el9_9.1"
+        }
+      ],
+      "source": "https://access.redhat.com/security/cve/CVE-2026-4105",
+      "reason": "Red Hat gives the state \"Fix deferred\" for systemd in Red Hat Enterprise Linux 9."
+    },
+    {
+      "id": "CVE-2026-4426",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "libarchive",
+          "version": "3.5.3-11.el9_8"
+        }
+      ],
+      "source": "https://access.redhat.com/security/cve/CVE-2026-4426",
+      "reason": "Red Hat gives the state \"Fix deferred\" for libarchive in Red Hat Enterprise Linux 9."
+    },
+    {
+      "id": "CVE-2026-4873",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "curl-minimal",
+          "version": "7.76.1-44.el9_9.1"
+        },
+        {
+          "name": "libcurl-minimal",
+          "version": "7.76.1-44.el9_9.1"
+        }
+      ],
+      "source": "https://access.redhat.com/security/cve/CVE-2026-4873",
+      "reason": "Red Hat gives the state \"Fix deferred\" for curl in Red Hat Enterprise Linux 9."
+    },
+    {
+      "id": "CVE-2026-5745",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "libarchive",
+          "version": "3.5.3-11.el9_8"
+        }
+      ],
+      "source": "https://access.redhat.com/security/cve/CVE-2026-5745",
+      "reason": "Red Hat gives the state \"Fix deferred\" for libarchive in Red Hat Enterprise Linux 9."
+    },
+    {
+      "id": "CVE-2026-5773",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "curl-minimal",
+          "version": "7.76.1-44.el9_9.1"
+        },
+        {
+          "name": "libcurl-minimal",
+          "version": "7.76.1-44.el9_9.1"
+        }
+      ],
+      "source": "https://access.redhat.com/security/cve/CVE-2026-5773",
+      "reason": "Red Hat gives the state \"Fix deferred\" for curl in Red Hat Enterprise Linux 9."
+    },
+    {
+      "id": "CVE-2026-5958",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "sed",
+          "version": "4.8-10.el9"
+        }
+      ],
+      "source": "https://access.redhat.com/security/cve/CVE-2026-5958",
+      "reason": "Red Hat gives the state \"Fix deferred\" for sed in Red Hat Enterprise Linux 9."
+    },
+    {
+      "id": "CVE-2026-6276",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "curl-minimal",
+          "version": "7.76.1-44.el9_9.1"
+        },
+        {
+          "name": "libcurl-minimal",
+          "version": "7.76.1-44.el9_9.1"
+        }
+      ],
+      "source": "https://access.redhat.com/security/cve/CVE-2026-6276",
+      "reason": "Red Hat gives the state \"Affected\" for curl in Red Hat Enterprise Linux 9."
+    },
+    {
+      "id": "CVE-2026-9149",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "libsolv",
+          "version": "0.7.24-6.el9_8"
+        }
+      ],
+      "source": "https://access.redhat.com/security/cve/CVE-2026-9149",
+      "reason": "Red Hat gives the state \"Fix deferred\" for libsolv in Red Hat Enterprise Linux 9."
+    },
+    {
+      "id": "CVE-2026-9150",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "libsolv",
+          "version": "0.7.24-6.el9_8"
+        }
+      ],
+      "source": "https://access.redhat.com/security/cve/CVE-2026-9150",
+      "reason": "Red Hat gives the state \"Fix deferred\" for libsolv in Red Hat Enterprise Linux 9."
+    },
+    {
+      "id": "CVE-2026-11850",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "krb5-libs",
+          "version": "1.21.1-10.el9_9.2"
+        }
+      ],
+      "source": "https://access.redhat.com/security/cve/CVE-2026-11850",
+      "reason": "Red Hat gives the state \"Fix deferred\" for krb5 in Red Hat Enterprise Linux 9."
+    },
+    {
+      "id": "CVE-2026-15028",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "libarchive",
+          "version": "3.5.3-11.el9_8"
+        }
+      ],
+      "source": "https://access.redhat.com/security/cve/CVE-2026-15028",
+      "reason": "Red Hat gives the state \"Fix deferred\" for libarchive in Red Hat Enterprise Linux 9."
+    },
+    {
+      "id": "CVE-2026-15059",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "systemd-libs",
+          "version": "252-79.el9_9.1"
+        }
+      ],
+      "source": "https://access.redhat.com/security/cve/CVE-2026-15059",
+      "reason": "Red Hat gives the state \"Fix deferred\" for systemd in Red Hat Enterprise Linux 9."
+    },
+    {
+      "id": "CVE-2026-17591",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "libarchive",
+          "version": "3.5.3-11.el9_8"
+        }
+      ],
+      "source": "https://access.redhat.com/security/cve/CVE-2026-17591",
+      "reason": "Red Hat gives the state \"Fix deferred\" for libarchive in Red Hat Enterprise Linux 9."
+    },
+    {
+      "id": "CVE-2026-18739",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "popt",
+          "version": "1.18-8.el9"
+        }
+      ],
+      "source": "https://access.redhat.com/security/cve/CVE-2026-18739",
+      "reason": "Red Hat gives the state \"Fix deferred\" for popt in Red Hat Enterprise Linux 9."
+    },
+    {
+      "id": "CVE-2026-18743",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "popt",
+          "version": "1.18-8.el9"
+        }
+      ],
+      "source": "https://access.redhat.com/security/cve/CVE-2026-18743",
+      "reason": "Red Hat gives the state \"Fix deferred\" for popt in Red Hat Enterprise Linux 9."
+    },
+    {
+      "id": "CVE-2026-18839",
+      "aliases": [],
+      "label": "undetermined",
+      "packages": [
+        {
+          "name": "popt",
+          "version": "1.18-8.el9"
+        }
+      ],
+      "source": "https://access.redhat.com/security/cve/CVE-2026-18839",
+      "reason": "Red Hat gives the state \"Under investigation\" for popt in Red Hat Enterprise Linux 9."
+    },
+    {
+      "id": "CVE-2026-18924",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "curl-minimal",
+          "version": "7.76.1-44.el9_9.1"
+        },
+        {
+          "name": "libcurl-minimal",
+          "version": "7.76.1-44.el9_9.1"
+        }
+      ],
+      "source": "https://access.redhat.com/security/cve/CVE-2026-18924",
+      "reason": "Red Hat gives the state \"Affected\" for curl in Red Hat Enterprise Linux 9."
+    },
+    {
+      "id": "CVE-2026-19931",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "curl-minimal",
+          "version": "7.76.1-44.el9_9.1"
+        },
+        {
+          "name": "libcurl-minimal",
+          "version": "7.76.1-44.el9_9.1"
+        }
+      ],
+      "source": "https://access.redhat.com/security/cve/CVE-2026-19931",
+      "reason": "Red Hat gives the state \"Affected\" for curl in Red Hat Enterprise Linux 9."
+    },
+    {
+      "id": "CVE-2026-22185",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "openldap",
+          "version": "2.6.13-1.el9"
+        }
+      ],
+      "source": "https://access.redhat.com/security/cve/CVE-2026-22185",
+      "reason": "Red Hat gives the state \"Fix deferred\" for openldap in Red Hat Enterprise Linux 9."
+    },
+    {
+      "id": "CVE-2026-24883",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "gnupg2",
+          "version": "2.3.3-6.el9_9"
+        }
+      ],
+      "source": "https://access.redhat.com/security/cve/CVE-2026-24883",
+      "reason": "Red Hat gives the state \"Fix deferred\" for gnupg2 in Red Hat Enterprise Linux 9."
+    },
+    {
+      "id": "CVE-2026-27171",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "zlib",
+          "version": "1.2.11-40.el9"
+        }
+      ],
+      "source": "https://access.redhat.com/security/cve/CVE-2026-27171",
+      "reason": "Red Hat gives the state \"Fix deferred\" for zlib in Red Hat Enterprise Linux 9."
+    },
+    {
+      "id": "CVE-2026-27456",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "libblkid",
+          "version": "2.37.4-28.el9_9.1"
+        },
+        {
+          "name": "libmount",
+          "version": "2.37.4-28.el9_9.1"
+        },
+        {
+          "name": "libsmartcols",
+          "version": "2.37.4-28.el9_9.1"
+        },
+        {
+          "name": "libuuid",
+          "version": "2.37.4-28.el9_9.1"
+        }
+      ],
+      "source": "https://access.redhat.com/security/cve/CVE-2026-27456",
+      "reason": "Red Hat gives the state \"Fix deferred\" for util-linux in Red Hat Enterprise Linux 9."
+    },
+    {
+      "id": "CVE-2026-28387",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "openssl-libs",
+          "version": "1:3.5.10-1.el9_9"
+        }
+      ],
+      "source": "https://access.redhat.com/security/cve/CVE-2026-28387",
+      "reason": "Red Hat gives the state \"Fix deferred\" for openssl in Red Hat Enterprise Linux 9."
+    },
+    {
+      "id": "CVE-2026-28388",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "openssl-libs",
+          "version": "1:3.5.10-1.el9_9"
+        }
+      ],
+      "source": "https://access.redhat.com/security/cve/CVE-2026-28388",
+      "reason": "Red Hat gives the state \"Fix deferred\" for openssl in Red Hat Enterprise Linux 9."
+    },
+    {
+      "id": "CVE-2026-28389",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "openssl-libs",
+          "version": "1:3.5.10-1.el9_9"
+        }
+      ],
+      "source": "https://access.redhat.com/security/cve/CVE-2026-28389",
+      "reason": "Red Hat gives the state \"Fix deferred\" for openssl in Red Hat Enterprise Linux 9."
+    },
+    {
+      "id": "CVE-2026-31789",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "openssl-libs",
+          "version": "1:3.5.10-1.el9_9"
+        }
+      ],
+      "source": "https://access.redhat.com/security/cve/CVE-2026-31789",
+      "reason": "Red Hat gives the state \"Fix deferred\" for openssl in Red Hat Enterprise Linux 9."
+    },
+    {
+      "id": "CVE-2026-41990",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "libgcrypt",
+          "version": "1.10.0-13.el9_8"
+        }
+      ],
+      "source": "https://access.redhat.com/security/cve/CVE-2026-41990",
+      "reason": "Red Hat gives the state \"Fix deferred\" for libgcrypt in Red Hat Enterprise Linux 9."
+    },
+    {
+      "id": "CVE-2026-42250",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "bzip2-libs",
+          "version": "1.0.8-11.el9"
+        }
+      ],
+      "source": "https://access.redhat.com/security/cve/CVE-2026-42250",
+      "reason": "Red Hat gives the state \"Fix deferred\" for bzip2 in Red Hat Enterprise Linux 9."
+    },
+    {
+      "id": "CVE-2026-42765",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "openssl-libs",
+          "version": "1:3.5.10-1.el9_9"
+        }
+      ],
+      "source": "https://access.redhat.com/security/cve/CVE-2026-42765",
+      "reason": "Red Hat gives the state \"Fix deferred\" for openssl in Red Hat Enterprise Linux 9."
+    },
+    {
+      "id": "CVE-2026-44605",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "rpm",
+          "version": "4.16.1.3-45.el9_9"
+        },
+        {
+          "name": "rpm-libs",
+          "version": "4.16.1.3-45.el9_9"
+        }
+      ],
+      "source": "https://access.redhat.com/security/cve/CVE-2026-44605",
+      "reason": "Red Hat gives the state \"Fix deferred\" for rpm in Red Hat Enterprise Linux 9."
+    },
+    {
+      "id": "CVE-2026-50812",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "sqlite-libs",
+          "version": "3.34.1-13.el9_9"
+        }
+      ],
+      "source": "https://access.redhat.com/security/cve/CVE-2026-50812",
+      "reason": "Red Hat gives the state \"Fix deferred\" for sqlite in Red Hat Enterprise Linux 9."
+    },
+    {
+      "id": "CVE-2026-56391",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "coreutils-single",
+          "version": "8.32-43.el9"
+        }
+      ],
+      "source": "https://access.redhat.com/security/cve/CVE-2026-56391",
+      "reason": "Red Hat gives the state \"Fix deferred\" for coreutils in Red Hat Enterprise Linux 9."
+    },
+    {
+      "id": "CVE-2026-57062",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "gnupg2",
+          "version": "2.3.3-6.el9_9"
+        }
+      ],
+      "source": "https://access.redhat.com/security/cve/CVE-2026-57062",
+      "reason": "Red Hat gives the state \"Fix deferred\" for gnupg2 in Red Hat Enterprise Linux 9."
+    },
+    {
+      "id": "CVE-2026-67693",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "gnutls",
+          "version": "3.8.10-10.el9_9"
+        }
+      ],
+      "source": "https://access.redhat.com/security/cve/CVE-2026-67693",
+      "reason": "Red Hat gives the state \"Fix deferred\" for gnutls in Red Hat Enterprise Linux 9."
+    },
+    {
+      "id": "CVE-2026-80230",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "curl-minimal",
+          "version": "7.76.1-44.el9_9.1"
+        },
+        {
+          "name": "libcurl-minimal",
+          "version": "7.76.1-44.el9_9.1"
+        }
+      ],
+      "source": "https://access.redhat.com/security/cve/CVE-2026-80230",
+      "reason": "Red Hat gives the state \"Affected\" for curl in Red Hat Enterprise Linux 9."
+    },
+    {
+      "id": "CVE-2026-82209",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "curl-minimal",
+          "version": "7.76.1-44.el9_9.1"
+        },
+        {
+          "name": "libcurl-minimal",
+          "version": "7.76.1-44.el9_9.1"
+        }
+      ],
+      "source": "https://access.redhat.com/security/cve/CVE-2026-82209",
+      "reason": "Red Hat gives the state \"Fix deferred\" for curl in Red Hat Enterprise Linux 9."
+    },
+    {
+      "id": "CVE-2026-82327",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "libsolv",
+          "version": "0.7.24-6.el9_8"
+        }
+      ],
+      "source": "https://access.redhat.com/security/cve/CVE-2026-82327",
+      "reason": "Red Hat gives the state \"Fix deferred\" for libsolv in Red Hat Enterprise Linux 9."
+    },
+    {
+      "id": "CVE-2026-86409",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "curl-minimal",
+          "version": "7.76.1-44.el9_9.1"
+        },
+        {
+          "name": "libcurl-minimal",
+          "version": "7.76.1-44.el9_9.1"
+        }
+      ],
+      "source": "https://access.redhat.com/security/cve/CVE-2026-86409",
+      "reason": "Red Hat gives the state \"Affected\" for curl in Red Hat Enterprise Linux 9."
+    },
+    {
+      "id": "CVE-2026-86414",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "curl-minimal",
+          "version": "7.76.1-44.el9_9.1"
+        },
+        {
+          "name": "libcurl-minimal",
+          "version": "7.76.1-44.el9_9.1"
+        }
+      ],
+      "source": "https://access.redhat.com/security/cve/CVE-2026-86414",
+      "reason": "Red Hat gives the state \"Fix deferred\" for curl in Red Hat Enterprise Linux 9."
+    },
+    {
+      "id": "CVE-2026-87864",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "curl-minimal",
+          "version": "7.76.1-44.el9_9.1"
+        },
+        {
+          "name": "libcurl-minimal",
+          "version": "7.76.1-44.el9_9.1"
+        }
+      ],
+      "source": "https://access.redhat.com/security/cve/CVE-2026-87864",
+      "reason": "Red Hat gives the state \"Affected\" for curl in Red Hat Enterprise Linux 9."
+    },
+    {
+      "id": "CVE-2026-88647",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "gnutls",
+          "version": "3.8.10-10.el9_9"
+        }
+      ],
+      "source": "https://access.redhat.com/security/cve/CVE-2026-88647",
+      "reason": "Red Hat gives the state \"Fix deferred\" for gnutls in Red Hat Enterprise Linux 9."
+    },
+    {
+      "id": "CVE-2026-88648",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "gnutls",
+          "version": "3.8.10-10.el9_9"
+        }
+      ],
+      "source": "https://access.redhat.com/security/cve/CVE-2026-88648",
+      "reason": "Red Hat gives the state \"Fix deferred\" for gnutls in Red Hat Enterprise Linux 9."
+    },
+    {
+      "id": "CVE-2026-92388",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "curl-minimal",
+          "version": "7.76.1-44.el9_9.1"
+        },
+        {
+          "name": "libcurl-minimal",
+          "version": "7.76.1-44.el9_9.1"
+        }
+      ],
+      "source": "https://access.redhat.com/security/cve/CVE-2026-92388",
+      "reason": "Red Hat gives the state \"Affected\" for curl in Red Hat Enterprise Linux 9."
+    },
+    {
+      "id": "CVE-2026-92389",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "curl-minimal",
+          "version": "7.76.1-44.el9_9.1"
+        },
+        {
+          "name": "libcurl-minimal",
+          "version": "7.76.1-44.el9_9.1"
+        }
+      ],
+      "source": "https://access.redhat.com/security/cve/CVE-2026-92389",
+      "reason": "Red Hat gives the state \"Affected\" for curl in Red Hat Enterprise Linux 9."
+    },
+    {
+      "id": "CVE-2026-92390",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "curl-minimal",
+          "version": "7.76.1-44.el9_9.1"
+        },
+        {
+          "name": "libcurl-minimal",
+          "version": "7.76.1-44.el9_9.1"
+        }
+      ],
+      "source": "https://access.redhat.com/security/cve/CVE-2026-92390",
+      "reason": "Red Hat gives the state \"Affected\" for curl in Red Hat Enterprise Linux 9."
+    },
+    {
+      "id": "CVE-2026-92391",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "curl-minimal",
+          "version": "7.76.1-44.el9_9.1"
+        },
+        {
+          "name": "libcurl-minimal",
+          "version": "7.76.1-44.el9_9.1"
+        }
+      ],
+      "source": "https://access.redhat.com/security/cve/CVE-2026-92391",
+      "reason": "Red Hat gives the state \"Affected\" for curl in Red Hat Enterprise Linux 9."
+    },
+    {
+      "id": "CVE-2026-94266",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "curl-minimal",
+          "version": "7.76.1-44.el9_9.1"
+        },
+        {
+          "name": "libcurl-minimal",
+          "version": "7.76.1-44.el9_9.1"
+        }
+      ],
+      "source": "https://access.redhat.com/security/cve/CVE-2026-94266",
+      "reason": "Red Hat gives the state \"Affected\" for curl in Red Hat Enterprise Linux 9."
+    },
+    {
+      "id": "CVE-2026-97399",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "glibc",
+          "version": "2.34-290.el9_9.3"
+        },
+        {
+          "name": "glibc-common",
+          "version": "2.34-290.el9_9.3"
+        },
+        {
+          "name": "glibc-minimal-langpack",
+          "version": "2.34-290.el9_9.3"
+        }
+      ],
+      "source": "https://access.redhat.com/security/cve/CVE-2026-97399",
+      "reason": "Red Hat gives the state \"Affected\" for glibc in Red Hat Enterprise Linux 9."
+    },
+    {
+      "id": "CVE-2026-100290",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "glibc",
+          "version": "2.34-290.el9_9.3"
+        },
+        {
+          "name": "glibc-common",
+          "version": "2.34-290.el9_9.3"
+        },
+        {
+          "name": "glibc-minimal-langpack",
+          "version": "2.34-290.el9_9.3"
+        }
+      ],
+      "source": "https://access.redhat.com/security/cve/CVE-2026-100290",
+      "reason": "Red Hat gives the state \"Affected\" for glibc in Red Hat Enterprise Linux 9."
+    },
+    {
+      "id": "CVE-2026-107161",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "cyrus-sasl-lib",
+          "version": "2.1.27-22.el9"
+        }
+      ],
+      "source": "https://access.redhat.com/security/cve/CVE-2026-107161",
+      "reason": "Red Hat gives the state \"Affected\" for cyrus-sasl in Red Hat Enterprise Linux 9."
+    },
+    {
+      "id": "CVE-2026-111480",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "curl-minimal",
+          "version": "7.76.1-44.el9_9.1"
+        },
+        {
+          "name": "libcurl-minimal",
+          "version": "7.76.1-44.el9_9.1"
+        }
+      ],
+      "source": "https://access.redhat.com/security/cve/CVE-2026-111480",
+      "reason": "Red Hat gives the state \"Fix deferred\" for curl in Red Hat Enterprise Linux 9."
+    },
+    {
+      "id": "CVE-2026-111481",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "curl-minimal",
+          "version": "7.76.1-44.el9_9.1"
+        },
+        {
+          "name": "libcurl-minimal",
+          "version": "7.76.1-44.el9_9.1"
+        }
+      ],
+      "source": "https://access.redhat.com/security/cve/CVE-2026-111481",
+      "reason": "Red Hat gives the state \"Fix deferred\" for curl in Red Hat Enterprise Linux 9."
+    },
+    {
+      "id": "CVE-2026-111482",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "curl-minimal",
+          "version": "7.76.1-44.el9_9.1"
+        },
+        {
+          "name": "libcurl-minimal",
+          "version": "7.76.1-44.el9_9.1"
+        }
+      ],
+      "source": "https://access.redhat.com/security/cve/CVE-2026-111482",
+      "reason": "Red Hat gives the state \"Fix deferred\" for curl in Red Hat Enterprise Linux 9."
+    },
+    {
+      "id": "CVE-2026-111483",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "curl-minimal",
+          "version": "7.76.1-44.el9_9.1"
+        },
+        {
+          "name": "libcurl-minimal",
+          "version": "7.76.1-44.el9_9.1"
+        }
+      ],
+      "source": "https://access.redhat.com/security/cve/CVE-2026-111483",
+      "reason": "Red Hat gives the state \"Fix deferred\" for curl in Red Hat Enterprise Linux 9."
+    },
+    {
+      "id": "CVE-2026-111484",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "curl-minimal",
+          "version": "7.76.1-44.el9_9.1"
+        },
+        {
+          "name": "libcurl-minimal",
+          "version": "7.76.1-44.el9_9.1"
+        }
+      ],
+      "source": "https://access.redhat.com/security/cve/CVE-2026-111484",
+      "reason": "Red Hat gives the state \"Fix deferred\" for curl in Red Hat Enterprise Linux 9."
+    },
+    {
+      "id": "CVE-2026-111878",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "curl-minimal",
+          "version": "7.76.1-44.el9_9.1"
+        },
+        {
+          "name": "libcurl-minimal",
+          "version": "7.76.1-44.el9_9.1"
+        }
+      ],
+      "source": "https://access.redhat.com/security/cve/CVE-2026-111878",
+      "reason": "Red Hat gives the state \"Fix deferred\" for curl in Red Hat Enterprise Linux 9."
+    },
+    {
+      "id": "CVE-2026-111950",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "curl-minimal",
+          "version": "7.76.1-44.el9_9.1"
+        },
+        {
+          "name": "libcurl-minimal",
+          "version": "7.76.1-44.el9_9.1"
+        }
+      ],
+      "source": "https://access.redhat.com/security/cve/CVE-2026-111950",
+      "reason": "Red Hat gives the state \"Fix deferred\" for curl in Red Hat Enterprise Linux 9."
+    },
+    {
+      "id": "CVE-2026-111951",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "curl-minimal",
+          "version": "7.76.1-44.el9_9.1"
+        },
+        {
+          "name": "libcurl-minimal",
+          "version": "7.76.1-44.el9_9.1"
+        }
+      ],
+      "source": "https://access.redhat.com/security/cve/CVE-2026-111951",
+      "reason": "Red Hat gives the state \"Fix deferred\" for curl in Red Hat Enterprise Linux 9."
+    },
+    {
+      "id": "CVE-2026-111952",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "curl-minimal",
+          "version": "7.76.1-44.el9_9.1"
+        },
+        {
+          "name": "libcurl-minimal",
+          "version": "7.76.1-44.el9_9.1"
+        }
+      ],
+      "source": "https://access.redhat.com/security/cve/CVE-2026-111952",
+      "reason": "Red Hat gives the state \"Fix deferred\" for curl in Red Hat Enterprise Linux 9."
+    },
+    {
+      "id": "CVE-2026-111953",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "curl-minimal",
+          "version": "7.76.1-44.el9_9.1"
+        },
+        {
+          "name": "libcurl-minimal",
+          "version": "7.76.1-44.el9_9.1"
+        }
+      ],
+      "source": "https://access.redhat.com/security/cve/CVE-2026-111953",
+      "reason": "Red Hat gives the state \"Fix deferred\" for curl in Red Hat Enterprise Linux 9."
+    },
+    {
+      "id": "CVE-2026-111954",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "curl-minimal",
+          "version": "7.76.1-44.el9_9.1"
+        },
+        {
+          "name": "libcurl-minimal",
+          "version": "7.76.1-44.el9_9.1"
+        }
+      ],
+      "source": "https://access.redhat.com/security/cve/CVE-2026-111954",
+      "reason": "Red Hat gives the state \"Fix deferred\" for curl in Red Hat Enterprise Linux 9."
+    },
+    {
+      "id": "CVE-2026-115528",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "curl-minimal",
+          "version": "7.76.1-44.el9_9.1"
+        },
+        {
+          "name": "libcurl-minimal",
+          "version": "7.76.1-44.el9_9.1"
+        }
+      ],
+      "source": "https://access.redhat.com/security/cve/CVE-2026-115528",
+      "reason": "Red Hat gives the state \"Fix deferred\" for curl in Red Hat Enterprise Linux 9."
+    },
+    {
+      "id": "CVE-2026-115529",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "curl-minimal",
+          "version": "7.76.1-44.el9_9.1"
+        },
+        {
+          "name": "libcurl-minimal",
+          "version": "7.76.1-44.el9_9.1"
+        }
+      ],
+      "source": "https://access.redhat.com/security/cve/CVE-2026-115529",
+      "reason": "Red Hat gives the state \"Fix deferred\" for curl in Red Hat Enterprise Linux 9."
+    },
+    {
+      "id": "CVE-2026-115819",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "glibc",
+          "version": "2.34-290.el9_9.3"
+        },
+        {
+          "name": "glibc-common",
+          "version": "2.34-290.el9_9.3"
+        },
+        {
+          "name": "glibc-minimal-langpack",
+          "version": "2.34-290.el9_9.3"
+        }
+      ],
+      "source": "https://access.redhat.com/security/cve/CVE-2026-115819",
+      "reason": "Red Hat gives the state \"Affected\" for glibc in Red Hat Enterprise Linux 9."
+    },
+    {
+      "id": "CVE-2026-119377",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "sqlite-libs",
+          "version": "3.34.1-13.el9_9"
+        }
+      ],
+      "source": "https://access.redhat.com/security/cve/CVE-2026-119377",
+      "reason": "Red Hat gives the state \"Fix deferred\" for sqlite in Red Hat Enterprise Linux 9."
+    },
+    {
+      "id": "CVE-2026-120666",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "openssl-libs",
+          "version": "1:3.5.10-1.el9_9"
+        }
+      ],
+      "source": "https://access.redhat.com/security/cve/CVE-2026-120666",
+      "reason": "Red Hat gives the state \"Fix deferred\" for openssl in Red Hat Enterprise Linux 9."
+    },
+    {
+      "id": "CVE-2026-121757",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "glibc",
+          "version": "2.34-290.el9_9.3"
+        },
+        {
+          "name": "glibc-common",
+          "version": "2.34-290.el9_9.3"
+        },
+        {
+          "name": "glibc-minimal-langpack",
+          "version": "2.34-290.el9_9.3"
+        }
+      ],
+      "source": "https://access.redhat.com/security/cve/CVE-2026-121757",
+      "reason": "Red Hat gives the state \"Affected\" for glibc in Red Hat Enterprise Linux 9."
+    },
+    {
+      "id": "CVE-2026-121758",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "glibc",
+          "version": "2.34-290.el9_9.3"
+        },
+        {
+          "name": "glibc-common",
+          "version": "2.34-290.el9_9.3"
+        },
+        {
+          "name": "glibc-minimal-langpack",
+          "version": "2.34-290.el9_9.3"
+        }
+      ],
+      "source": "https://access.redhat.com/security/cve/CVE-2026-121758",
+      "reason": "Red Hat gives the state \"Affected\" for glibc in Red Hat Enterprise Linux 9."
+    },
+    {
+      "id": "CVE-2026-124024",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "glibc",
+          "version": "2.34-290.el9_9.3"
+        },
+        {
+          "name": "glibc-common",
+          "version": "2.34-290.el9_9.3"
+        },
+        {
+          "name": "glibc-minimal-langpack",
+          "version": "2.34-290.el9_9.3"
+        }
+      ],
+      "source": "https://access.redhat.com/security/cve/CVE-2026-124024",
+      "reason": "Red Hat gives the state \"Affected\" for glibc in Red Hat Enterprise Linux 9."
+    },
+    {
+      "id": "CVE-2026-124333",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "curl-minimal",
+          "version": "7.76.1-44.el9_9.1"
+        },
+        {
+          "name": "libcurl-minimal",
+          "version": "7.76.1-44.el9_9.1"
+        }
+      ],
+      "source": "https://access.redhat.com/security/cve/CVE-2026-124333",
+      "reason": "Red Hat gives the state \"Fix deferred\" for curl in Red Hat Enterprise Linux 9."
+    },
+    {
+      "id": "CVE-2026-124334",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "curl-minimal",
+          "version": "7.76.1-44.el9_9.1"
+        },
+        {
+          "name": "libcurl-minimal",
+          "version": "7.76.1-44.el9_9.1"
+        }
+      ],
+      "source": "https://access.redhat.com/security/cve/CVE-2026-124334",
+      "reason": "Red Hat gives the state \"Fix deferred\" for curl in Red Hat Enterprise Linux 9."
+    },
+    {
+      "id": "CVE-2026-124335",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "curl-minimal",
+          "version": "7.76.1-44.el9_9.1"
+        },
+        {
+          "name": "libcurl-minimal",
+          "version": "7.76.1-44.el9_9.1"
+        }
+      ],
+      "source": "https://access.redhat.com/security/cve/CVE-2026-124335",
+      "reason": "Red Hat gives the state \"Fix deferred\" for curl in Red Hat Enterprise Linux 9."
+    },
+    {
+      "id": "CVE-2026-125700",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "curl-minimal",
+          "version": "7.76.1-44.el9_9.1"
+        },
+        {
+          "name": "libcurl-minimal",
+          "version": "7.76.1-44.el9_9.1"
+        }
+      ],
+      "source": "https://access.redhat.com/security/cve/CVE-2026-125700",
+      "reason": "Red Hat gives the state \"Fix deferred\" for curl in Red Hat Enterprise Linux 9."
+    },
+    {
+      "id": "CVE-2026-125701",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "curl-minimal",
+          "version": "7.76.1-44.el9_9.1"
+        },
+        {
+          "name": "libcurl-minimal",
+          "version": "7.76.1-44.el9_9.1"
+        }
+      ],
+      "source": "https://access.redhat.com/security/cve/CVE-2026-125701",
+      "reason": "Red Hat gives the state \"Fix deferred\" for curl in Red Hat Enterprise Linux 9."
+    },
+    {
+      "id": "CVE-2026-125709",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "libgcc",
+          "version": "11.5.0-17.el9_9"
+        },
+        {
+          "name": "libstdc++",
+          "version": "11.5.0-17.el9_9"
+        }
+      ],
+      "source": "https://access.redhat.com/security/cve/CVE-2026-125709",
+      "reason": "Red Hat gives the state \"Fix deferred\" for gcc in Red Hat Enterprise Linux 9."
+    },
+    {
+      "id": "CVE-2026-126765",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "glibc",
+          "version": "2.34-290.el9_9.3"
+        },
+        {
+          "name": "glibc-common",
+          "version": "2.34-290.el9_9.3"
+        },
+        {
+          "name": "glibc-minimal-langpack",
+          "version": "2.34-290.el9_9.3"
+        }
+      ],
+      "source": "https://access.redhat.com/security/cve/CVE-2026-126765",
+      "reason": "Red Hat gives the state \"Affected\" for glibc in Red Hat Enterprise Linux 9."
+    },
+    {
+      "id": "CVE-2026-131917",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "krb5-libs",
+          "version": "1.21.1-10.el9_9.2"
+        }
+      ],
+      "source": "https://access.redhat.com/security/cve/CVE-2026-131917",
+      "reason": "Red Hat gives the state \"Affected\" for krb5 in Red Hat Enterprise Linux 9."
+    },
+    {
+      "id": "CVE-2026-131918",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "krb5-libs",
+          "version": "1.21.1-10.el9_9.2"
+        }
+      ],
+      "source": "https://access.redhat.com/security/cve/CVE-2026-131918",
+      "reason": "Red Hat gives the state \"Affected\" for krb5 in Red Hat Enterprise Linux 9."
+    },
+    {
+      "id": "CVE-2026-132138",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "cyrus-sasl-lib",
+          "version": "2.1.27-22.el9"
+        }
+      ],
+      "source": "https://access.redhat.com/security/cve/CVE-2026-132138",
+      "reason": "Red Hat gives the state \"Affected\" for cyrus-sasl in Red Hat Enterprise Linux 9."
+    },
+    {
+      "id": "CVE-2026-137717",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "krb5-libs",
+          "version": "1.21.1-10.el9_9.2"
+        }
+      ],
+      "source": "https://access.redhat.com/security/cve/CVE-2026-137717",
+      "reason": "Red Hat gives the state \"Affected\" for krb5 in Red Hat Enterprise Linux 9."
+    },
+    {
+      "id": "CVE-2026-138338",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "krb5-libs",
+          "version": "1.21.1-10.el9_9.2"
+        }
+      ],
+      "source": "https://access.redhat.com/security/cve/CVE-2026-138338",
+      "reason": "Red Hat gives the state \"Affected\" for krb5 in Red Hat Enterprise Linux 9."
+    },
+    {
+      "id": "CVE-2026-139844",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "glib2",
+          "version": "2.68.4-29.el9_9.2"
+        }
+      ],
+      "source": "https://access.redhat.com/security/cve/CVE-2026-139844",
+      "reason": "Red Hat gives the state \"Fix deferred\" for glib2 in Red Hat Enterprise Linux 9."
+    },
+    {
+      "id": "CVE-2026-140063",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "glib2",
+          "version": "2.68.4-29.el9_9.2"
+        }
+      ],
+      "source": "https://access.redhat.com/security/cve/CVE-2026-140063",
+      "reason": "Red Hat gives the state \"Fix deferred\" for glib2 in Red Hat Enterprise Linux 9."
+    },
+    {
+      "id": "CVE-2026-140124",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "glib2",
+          "version": "2.68.4-29.el9_9.2"
+        }
+      ],
+      "source": "https://access.redhat.com/security/cve/CVE-2026-140124",
+      "reason": "Red Hat gives the state \"Fix deferred\" for glib2 in Red Hat Enterprise Linux 9."
+    },
+    {
+      "id": "CVE-2026-141180",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "libmodulemd",
+          "version": "2.13.0-3.el9_9"
+        }
+      ],
+      "source": "https://access.redhat.com/security/cve/CVE-2026-141180",
+      "reason": "Red Hat gives the state \"Fix deferred\" for libmodulemd in Red Hat Enterprise Linux 9."
+    },
+    {
+      "id": "CVE-2026-144713",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "krb5-libs",
+          "version": "1.21.1-10.el9_9.2"
+        }
+      ],
+      "source": "https://access.redhat.com/security/cve/CVE-2026-144713",
+      "reason": "Red Hat gives the state \"Affected\" for krb5 in Red Hat Enterprise Linux 9."
+    },
+    {
+      "id": "CVE-2026-144714",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "krb5-libs",
+          "version": "1.21.1-10.el9_9.2"
+        }
+      ],
+      "source": "https://access.redhat.com/security/cve/CVE-2026-144714",
+      "reason": "Red Hat gives the state \"Affected\" for krb5 in Red Hat Enterprise Linux 9."
+    },
+    {
+      "id": "CVE-2026-144715",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "krb5-libs",
+          "version": "1.21.1-10.el9_9.2"
+        }
+      ],
+      "source": "https://access.redhat.com/security/cve/CVE-2026-144715",
+      "reason": "Red Hat gives the state \"Affected\" for krb5 in Red Hat Enterprise Linux 9."
+    },
+    {
+      "id": "CVE-2026-144716",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "krb5-libs",
+          "version": "1.21.1-10.el9_9.2"
+        }
+      ],
+      "source": "https://access.redhat.com/security/cve/CVE-2026-144716",
+      "reason": "Red Hat gives the state \"Affected\" for krb5 in Red Hat Enterprise Linux 9."
+    },
+    {
+      "id": "CVE-2026-148716",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "glibc",
+          "version": "2.34-290.el9_9.3"
+        },
+        {
+          "name": "glibc-common",
+          "version": "2.34-290.el9_9.3"
+        },
+        {
+          "name": "glibc-minimal-langpack",
+          "version": "2.34-290.el9_9.3"
+        }
+      ],
+      "source": "https://access.redhat.com/security/cve/CVE-2026-148716",
+      "reason": "Red Hat gives the state \"Fix deferred\" for glibc in Red Hat Enterprise Linux 9."
+    },
+    {
+      "id": "CVE-2026-149375",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "librepo",
+          "version": "1.19.0-1.el9"
+        }
+      ],
+      "source": "https://access.redhat.com/security/cve/CVE-2026-149375",
+      "reason": "Red Hat gives the state \"Fix deferred\" for librepo in Red Hat Enterprise Linux 9."
+    },
+    {
+      "id": "CVE-2026-150246",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "shadow-utils",
+          "version": "2:4.9-17.el9"
+        }
+      ],
+      "source": "https://access.redhat.com/security/cve/CVE-2026-150246",
+      "reason": "Red Hat Enterprise Linux 9 fixes it in shadow-utils 4.9-17.el9_9.1, and the image holds shadow-utils 4.9-17.el9."
+    },
+    {
+      "id": "CVE-2026-152923",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "sqlite-libs",
+          "version": "3.34.1-13.el9_9"
+        }
+      ],
+      "source": "https://access.redhat.com/security/cve/CVE-2026-152923",
+      "reason": "Red Hat gives the state \"Affected\" for sqlite in Red Hat Enterprise Linux 9."
+    },
+    {
+      "id": "CVE-2026-154031",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "librepo",
+          "version": "1.19.0-1.el9"
+        }
+      ],
+      "source": "https://access.redhat.com/security/cve/CVE-2026-154031",
+      "reason": "Red Hat gives the state \"Fix deferred\" for librepo in Red Hat Enterprise Linux 9."
+    },
+    {
+      "id": "CVE-2026-155100",
+      "aliases": [],
+      "label": "undetermined",
+      "packages": [
+        {
+          "name": "libsolv",
+          "version": "0.7.24-6.el9_8"
+        }
+      ],
+      "source": "https://access.redhat.com/security/cve/CVE-2026-155100",
+      "reason": "Red Hat publishes no page for it."
+    }
+  ]
+}

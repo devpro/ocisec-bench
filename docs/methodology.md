@@ -20,7 +20,9 @@ Secrets, misconfigurations, malware and runtime detection are out of scope.
 2. It is saved once as an archive, and never started.
 3. Each scanner reads that same archive with its default detection settings.
 4. Skopeo converts the archive to an OCI archive and to an OCI directory, and each scanner reads both copies.
-5. The raw JSON report of each scanner is kept, so that every figure can be traced back to a finding.
+5. A public image is also read again from its registry, without the Docker daemon.
+6. A sample is also built with Buildah, by a separate workflow, and each scanner reads both images.
+7. The raw JSON report of each scanner is kept, so that every figure can be traced back to a finding.
 
 A finding is a result and never fails a scan, whereas an error of a scanner on the first archive does.
 A format that a scanner cannot read is a result too.
@@ -42,6 +44,9 @@ The source is the advisory of the distribution or of the package maintainer.
 A version range that covers every unsupported version by default is not a proof, because it can include versions without the affected feature.
 Without an advisory that settles the question, the source code of the installed version can, and the reason of the label says so.
 The agreement of several scanners is not a proof, because they often read the same data.
+The state "unimportant" of Debian is undetermined, because it covers both a package that is not affected and an issue without impact in practice.
+A Go module is affected when the program holds one of the vulnerable functions, because the compiler leaves out the code that is not used.
+The scan lists the functions of the program for this purpose, which does not prove that a function is called.
 An undetermined finding is counted apart, never for or against a scanner.
 A package takes the label of its source package, because advisories are written at that level: `ssl_client` takes the label of `busybox`.
 Without a package database, the version that the program itself gives is accepted in addition to the one of the package: `1.38.0` for `1.38.0-r9`.
@@ -60,7 +65,7 @@ A study compares:
 - **Overlap**: the findings that scanners share, and those that only one reports
 - **Data source**: the database behind each finding, such as a distribution advisory or the National Vulnerability Database (NVD)
 - **Severity**: the differences on a same vulnerability, since each scanner chooses its own source
-- **Format**: the findings that change with the format of the image, by vulnerability, severity, package, version and data source
+- **Variant**: the findings that change with the format of the image, its registry or its build tool, by vulnerability, severity, package, version and data source
 
 ## Content to test
 
@@ -68,16 +73,17 @@ Content                                                               | Purpose 
 ----------------------------------------------------------------------|--------------------------------------------------|----------
 Up to date Alpine image                                               | Reference with few findings                      | Available
 Old Alpine image, no longer supported                                 | Known vulnerabilities, end of life distribution  | Available
-Debian or Ubuntu image                                                | Another package database                         | Planned
+Debian or Ubuntu image                                                | Another package database                         | Available
 Image of the Red Hat family                                           | Backported fixes                                 | Available
-Distroless image                                                      | Reduced package metadata                         | Planned
+Distroless image                                                      | Reduced package metadata                         | Available
 npm content                                                           | Language packages                                | Available
-Python, Java and Go content                                           | Language packages                                | Planned
+Go content                                                            | Language packages, listed in the program itself  | Available
+Python and Java content                                               | Language packages                                | Planned
 Software installed without a package manager                          | Detection without package metadata               | Available
 Deleted package database, or package removed in a later layer         | Reading of the layers                            | Available
-Same content from several builders (BuildKit, Buildah)                | Influence of the build tool                      | Planned
+Same content from several builders (BuildKit, Buildah)                | Influence of the build tool                      | Available
 Same image as a Docker archive, an OCI archive and an OCI directory   | Influence of the format                          | Available
-Same image read from a registry                                       | Influence of the format                          | Planned
+Same image read from a registry                                       | Influence of the format                          | Available
 
 ## Study record
 
