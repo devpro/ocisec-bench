@@ -111,7 +111,7 @@ done
   echo "## ${name}"
   echo
   if [[ -s "${report}/study.json" ]]; then
-    jq -r '"- Date: \(.date)", "- Commit: `\(.commit)`", "- Image: `\(.image)`", "- Image ID: `\(.id)`", (.digests[] | "- Digest: `\(.)`")' "${report}/study.json"
+    jq -r '"- Date: \(.date)", "- Commit: `\(.commit)`", "- Image: `\(.image)`", "- Image ID: `\(.id)`", (.digests[] | "- Digest: `\(.)`"), (.skopeo // "" | select(. != "") | "- Skopeo: \(.)")' "${report}/study.json"
     echo
   fi
   echo "Scanner | Version | Database | Critical | High | Medium | Low | Other | Total"

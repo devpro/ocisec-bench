@@ -19,9 +19,12 @@ Secrets, misconfigurations, malware and runtime detection are out of scope.
 1. An image is pinned by digest, so that its content never changes between two studies.
 2. It is saved once as an archive, and never started.
 3. Each scanner reads that same archive with its default detection settings.
-4. The raw JSON report of each scanner is kept, so that every figure can be traced back to a finding.
+4. Skopeo converts the archive to an OCI archive and to an OCI directory, and each scanner reads both copies.
+5. The raw JSON report of each scanner is kept, so that every figure can be traced back to a finding.
 
-A finding is a result and never fails a scan, whereas an error of a scanner does.
+A finding is a result and never fails a scan, whereas an error of a scanner on the first archive does.
+A format that a scanner cannot read is a result too.
+The layer cache of Trivy is disabled, because it would give the findings of the first format to the next ones.
 
 ## Ground truth
 
@@ -56,6 +59,7 @@ A study compares:
 - **Overlap**: the findings that scanners share, and those that only one reports
 - **Data source**: the database behind each finding, such as a distribution advisory or the National Vulnerability Database (NVD)
 - **Severity**: the differences on a same vulnerability, since each scanner chooses its own source
+- **Format**: the findings that change with the format of the image, by vulnerability, severity, package, version and data source
 
 ## Content to test
 
@@ -71,7 +75,8 @@ Python, Java and Go content                                           | Language
 Software installed without a package manager                          | Detection without package metadata               | Available
 Deleted package database, or package removed in a later layer         | Reading of the layers                            | Planned
 Same content from several builders (BuildKit, Buildah)                | Influence of the build tool                      | Planned
-Same image in several formats (Docker archive, OCI archive, registry) | Influence of the format                          | Planned
+Same image as a Docker archive, an OCI archive and an OCI directory   | Influence of the format                          | Available
+Same image read from a registry                                       | Influence of the format                          | Planned
 
 ## Study record
 
@@ -80,7 +85,7 @@ A study states:
 
 - The date, and the commit of this repository
 - The digest of each image
-- The version of each scanner, and the date of its vulnerability database
+- The version of each scanner and of Skopeo, and the date of each vulnerability database
 - The settings that differ from the default ones
 - The limits of its conclusions
 

@@ -8,10 +8,11 @@ It illustrates the [methodology](methodology.md), and is neither a ranking nor a
 Item                  | Value
 ----------------------|----------------------------------------------------------
 Date                  | 2026-12-22
-Commit                | `c4d7c25`
+Commit                | `8e6fba9`
 Environment           | Local run with IstarCI, in an isolated Docker daemon
 Trivy                 | 0.77.0, database updated on 2026-12-22
 Grype                 | 0.124.0, database built on 2026-12-22
+Skopeo                | Version not recorded
 Settings              | Default detection settings, vulnerabilities only
 
 Image           | Origin
@@ -97,7 +98,7 @@ Node.js is not installed as an Alpine package: Trivy reports nothing for it, and
 One CVE that Grype takes from the NVD is also in another row, so its rows add up to 204 for 203 distinct CVEs.
 
 **On the runtime, one scanner misses everything and the other adds noise.**
-The [ground truth](../ground_truth/node-16.13.0.json) labels the 94 CVEs of the Node.js runtime, and was written from the reports of this scan:
+The [ground truth](../ground_truth/node-16.13.0.json) labels the 94 CVEs of the Node.js runtime, and was also written from the reports of an earlier scan:
 
 Label          | CVEs | Reason
 ---------------|------|---------------------------------------------------------------------------------------
@@ -111,12 +112,29 @@ Trivy misses the 44 true positives, and Grype reports all 94 CVEs, wrong ones in
 On `alpine-wait`, both scanners report the same 4 CVEs, but only one has the same severity in both reports.
 A pipeline that blocks on high severities would therefore react to 1 CVE with Trivy, and to 3 with Grype.
 
+**The format does not change the findings, but one scanner cannot read them all.**
+A finding is here a CVE in a package, so the figures are higher than the totals in CVEs:
+
+Image           | Scanner | Docker archive | OCI directory | OCI archive
+----------------|---------|----------------|---------------|------------
+`alpine-wait`   | Trivy   | 12             | Identical     | Not read
+`alpine-wait`   | Grype   | 12             | Identical     | Identical
+`alpine-3.14.0` | Trivy   | 48             | Identical     | Not read
+`alpine-3.14.0` | Grype   | 145            | Identical     | Identical
+`ubi9-minimal`  | Trivy   | 200            | Identical     | Not read
+`ubi9-minimal`  | Grype   | 198            | Identical     | Identical
+`node-16.13.0`  | Trivy   | 72             | Identical     | Not read
+`node-16.13.0`  | Grype   | 263            | Identical     | Identical
+
+Trivy stops with an error on an OCI archive, because it only opens a Docker archive or an OCI directory.
+It does not report such an image as free of vulnerabilities.
+
 ## Limits
 
 - Four images of two distributions, with npm as the only language content.
 - The findings of `alpine-wait` and `ubi9-minimal` are not labelled, so nothing is concluded on their false positives, nor on backported fixes.
 - On `node-16.13.0`, only the runtime is labelled: the npm and Alpine packages are not.
-- One build tool and one archive format, so nothing is concluded on OCI layers.
+- The three formats come from the same Docker archive, so nothing is concluded on the build tool, nor on an image read from a registry.
 - The labels cover every reported CVE of `alpine-3.14.0`, but start from the reports, so a vulnerability that both scanners miss is not visible.
 - The labels of 5 CVEs in BusyBox and zlib rely in part on a reading of the source code.
 - The labels of 21 CVEs in Node.js rely on a reading of the source code, without a reproduction of the flaw.

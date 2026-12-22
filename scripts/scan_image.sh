@@ -23,7 +23,8 @@ docker image inspect "$image" | jq \
   --arg date "$(date -u +%Y-%m-%dT%H:%M:%SZ)" \
   --arg commit "${GITHUB_SHA:-$(git rev-parse HEAD 2>/dev/null || echo unknown)}" \
   --arg image "$image" \
-  '{date: $date, commit: $commit, image: $image, id: .[0].Id, digests: (.[0].RepoDigests // [])}' > "${report}/study.json"
+  --arg skopeo "$(skopeo --version 2>/dev/null | awk '{ print $3 }')" \
+  '{date: $date, commit: $commit, image: $image, id: .[0].Id, digests: (.[0].RepoDigests // []), skopeo: $skopeo}' > "${report}/study.json"
 
 # scans one copy of the image, and keeps the message of a scanner that fails
 # the layer cache of Trivy is not used, because it would give the findings of the first format to the next ones
