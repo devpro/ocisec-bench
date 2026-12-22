@@ -95,7 +95,17 @@ Node.js runtime, from the NVD           | 0     | 94
 Both scanners report the same 50 CVEs in the npm packages.
 Node.js is not installed as an Alpine package: Trivy reports nothing for it, and Grype recognizes the program.
 One CVE that Grype takes from the NVD is also in another row, so its rows add up to 204 for 203 distinct CVEs.
-These findings are not labelled, so the gap says neither that Trivy misses them nor that Grype is wrong.
+
+**On the runtime, one scanner misses everything and the other adds noise.**
+The [ground truth](../ground_truth/node-16.13.0.json) labels the 94 CVEs of the Node.js runtime, and was written from the reports of this scan:
+
+Label          | CVEs | Reason
+---------------|------|---------------------------------------------------------------------------------------
+True positive  | 44   | 23 are in a version range of a maintainer, 21 have the flaw in the source of 16.13.0
+False positive | 20   | 18 concern something that 16.13.0 does not have, 2 concern Windows only
+Undetermined   | 30   | 29 postdate the support of Node.js 16, and 1 has contradictory sources
+
+Trivy misses the 44 true positives, and Grype reports all 94 CVEs, wrong ones included.
 
 **A same finding can have two severities.**
 On `alpine-wait`, both scanners report the same 4 CVEs, but only one has the same severity in both reports.
@@ -104,7 +114,9 @@ A pipeline that blocks on high severities would therefore react to 1 CVE with Tr
 ## Limits
 
 - Four images of two distributions, with npm as the only language content.
-- The findings of `alpine-wait`, `ubi9-minimal` and `node-16.13.0` are not labelled, so nothing is concluded on their false positives, nor on backported fixes.
+- The findings of `alpine-wait` and `ubi9-minimal` are not labelled, so nothing is concluded on their false positives, nor on backported fixes.
+- On `node-16.13.0`, only the runtime is labelled: the npm and Alpine packages are not.
 - One build tool and one archive format, so nothing is concluded on OCI layers.
 - The labels cover every reported CVE of `alpine-3.14.0`, but start from the reports, so a vulnerability that both scanners miss is not visible.
 - The labels of 5 CVEs in BusyBox and zlib rely in part on a reading of the source code.
+- The labels of 21 CVEs in Node.js rely on a reading of the source code, without a reproduction of the flaw.

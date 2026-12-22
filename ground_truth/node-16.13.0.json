@@ -1,0 +1,1229 @@
+{
+  "name": "node-16.13.0",
+  "image": "node:16.13.0-alpine3.14@sha256:60ef0bed1dc2ec835cfe3c4226d074fdfaba571fd619c280474cc04e93f0ec5b",
+  "reviewed": "2026-12-22",
+  "findings": [
+    {
+      "id": "CVE-2021-44531",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "node",
+          "version": "16.13.0"
+        }
+      ],
+      "source": "https://nodejs.org/en/blog/vulnerability/jan-2022-security-releases/",
+      "reason": "Node.js lists 16.x before 16.13.2 as affected."
+    },
+    {
+      "id": "CVE-2021-44532",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "node",
+          "version": "16.13.0"
+        }
+      ],
+      "source": "https://nodejs.org/en/blog/vulnerability/jan-2022-security-releases/",
+      "reason": "Node.js lists 16.x before 16.13.2 as affected."
+    },
+    {
+      "id": "CVE-2021-44533",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "node",
+          "version": "16.13.0"
+        }
+      ],
+      "source": "https://nodejs.org/en/blog/vulnerability/jan-2022-security-releases/",
+      "reason": "Node.js lists 16.x before 16.13.2 as affected."
+    },
+    {
+      "id": "CVE-2022-0778",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "node",
+          "version": "16.13.0"
+        }
+      ],
+      "source": "https://nodejs.org/en/blog/vulnerability/mar-2022-security-releases/",
+      "reason": "Node.js 16 is affected before 16.14.2, through the OpenSSL that it bundles."
+    },
+    {
+      "id": "CVE-2022-21824",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "node",
+          "version": "16.13.0"
+        }
+      ],
+      "source": "https://nodejs.org/en/blog/vulnerability/jan-2022-security-releases/",
+      "reason": "Node.js lists 16.x before 16.13.2 as affected."
+    },
+    {
+      "id": "CVE-2022-32212",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "node",
+          "version": "16.13.0"
+        }
+      ],
+      "source": "https://nodejs.org/en/blog/vulnerability/september-2022-security-releases/",
+      "reason": "Node.js lists 16.x before 16.17.1 as affected."
+    },
+    {
+      "id": "CVE-2022-32213",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "node",
+          "version": "16.13.0"
+        }
+      ],
+      "source": "https://nodejs.org/en/blog/vulnerability/september-2022-security-releases/",
+      "reason": "Node.js lists 16.x before 16.17.1 as affected."
+    },
+    {
+      "id": "CVE-2022-32214",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "node",
+          "version": "16.13.0"
+        }
+      ],
+      "source": "https://nodejs.org/en/blog/vulnerability/july-2022-security-releases/",
+      "reason": "Node.js lists 16.x before 16.20.0 as affected."
+    },
+    {
+      "id": "CVE-2022-32215",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "node",
+          "version": "16.13.0"
+        }
+      ],
+      "source": "https://nodejs.org/en/blog/vulnerability/september-2022-security-releases/",
+      "reason": "Node.js lists 16.x before 16.17.1 as affected."
+    },
+    {
+      "id": "CVE-2022-35255",
+      "aliases": [],
+      "label": "undetermined",
+      "packages": [
+        {
+          "name": "node",
+          "version": "16.13.0"
+        }
+      ],
+      "source": "https://nodejs.org/en/blog/vulnerability/september-2022-security-releases/",
+      "reason": "Node.js does not list 16.x, which it still supported, but the source of 16.13.0 has the unchecked call."
+    },
+    {
+      "id": "CVE-2022-35256",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "node",
+          "version": "16.13.0"
+        }
+      ],
+      "source": "https://nodejs.org/en/blog/vulnerability/september-2022-security-releases/",
+      "reason": "Node.js lists 16.x before 16.17.1 as affected."
+    },
+    {
+      "id": "CVE-2022-43548",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "node",
+          "version": "16.13.0"
+        }
+      ],
+      "source": "https://nodejs.org/en/blog/vulnerability/november-2022-security-releases/",
+      "reason": "Node.js lists 16.x before 16.18.1 as affected."
+    },
+    {
+      "id": "CVE-2023-23918",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "node",
+          "version": "16.13.0"
+        }
+      ],
+      "source": "https://nodejs.org/en/blog/vulnerability/february-2023-security-releases/",
+      "reason": "Node.js lists 16.x before 16.19.1 as affected."
+    },
+    {
+      "id": "CVE-2023-23919",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "node",
+          "version": "16.13.0"
+        }
+      ],
+      "source": "https://nodejs.org/en/blog/vulnerability/february-2023-security-releases/",
+      "reason": "Node.js lists 16.x before 16.19.1 as affected."
+    },
+    {
+      "id": "CVE-2023-23920",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "node",
+          "version": "16.13.0"
+        }
+      ],
+      "source": "https://nodejs.org/en/blog/vulnerability/february-2023-security-releases/",
+      "reason": "Node.js lists 16.x before 16.19.1 as affected."
+    },
+    {
+      "id": "CVE-2023-23936",
+      "aliases": [],
+      "label": "false positive",
+      "packages": [
+        {
+          "name": "node",
+          "version": "16.13.0"
+        }
+      ],
+      "source": "https://github.com/nodejs/node/blob/v16.13.0/doc/api/globals.md",
+      "reason": "It concerns the fetch API, which does not exist in Node.js 16.13.0."
+    },
+    {
+      "id": "CVE-2023-30581",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "node",
+          "version": "16.13.0"
+        }
+      ],
+      "source": "https://nodejs.org/en/blog/vulnerability/june-2023-security-releases/",
+      "reason": "Node.js lists 16.x before 16.20.1 as affected."
+    },
+    {
+      "id": "CVE-2023-30585",
+      "aliases": [],
+      "label": "false positive",
+      "packages": [
+        {
+          "name": "node",
+          "version": "16.13.0"
+        }
+      ],
+      "source": "https://nodejs.org/en/blog/vulnerability/june-2023-security-releases/",
+      "reason": "Node.js limits it to Windows, and the image runs on Linux."
+    },
+    {
+      "id": "CVE-2023-30588",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "node",
+          "version": "16.13.0"
+        }
+      ],
+      "source": "https://nodejs.org/en/blog/vulnerability/june-2023-security-releases/",
+      "reason": "Node.js lists 16.x before 16.20.1 as affected."
+    },
+    {
+      "id": "CVE-2023-30589",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "node",
+          "version": "16.13.0"
+        }
+      ],
+      "source": "https://nodejs.org/en/blog/vulnerability/june-2023-security-releases/",
+      "reason": "Node.js lists 16.x before 16.20.1 as affected."
+    },
+    {
+      "id": "CVE-2023-30590",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "node",
+          "version": "16.13.0"
+        }
+      ],
+      "source": "https://nodejs.org/en/blog/vulnerability/june-2023-security-releases/",
+      "reason": "Node.js lists 16.x before 16.20.1 as affected."
+    },
+    {
+      "id": "CVE-2023-32002",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "node",
+          "version": "16.13.0"
+        }
+      ],
+      "source": "https://nodejs.org/en/blog/vulnerability/august-2023-security-releases/",
+      "reason": "Node.js lists 16.x before 16.20.2 as affected."
+    },
+    {
+      "id": "CVE-2023-32006",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "node",
+          "version": "16.13.0"
+        }
+      ],
+      "source": "https://nodejs.org/en/blog/vulnerability/august-2023-security-releases/",
+      "reason": "Node.js lists 16.x before 16.20.2 as affected."
+    },
+    {
+      "id": "CVE-2023-32559",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "node",
+          "version": "16.13.0"
+        }
+      ],
+      "source": "https://nodejs.org/en/blog/vulnerability/august-2023-security-releases/",
+      "reason": "Node.js lists 16.x before 16.20.2 as affected."
+    },
+    {
+      "id": "CVE-2023-38552",
+      "aliases": [],
+      "label": "undetermined",
+      "packages": [
+        {
+          "name": "node",
+          "version": "16.13.0"
+        }
+      ],
+      "source": "https://nodejs.org/en/blog/vulnerability/october-2023-security-releases/",
+      "reason": "The advisory postdates the end of support of Node.js 16 and does not assess it."
+    },
+    {
+      "id": "CVE-2023-39333",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "node",
+          "version": "16.13.0"
+        }
+      ],
+      "source": "https://github.com/nodejs/node/blob/v16.13.0/lib/internal/modules/esm/create_dynamic_module.js",
+      "reason": "The source of 16.13.0 has the flaw: an export name is inserted in the generated code without escaping."
+    },
+    {
+      "id": "CVE-2023-44487",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "node",
+          "version": "16.13.0"
+        }
+      ],
+      "source": "https://github.com/nghttp2/nghttp2/security/advisories/GHSA-vx74-f528-fxqg",
+      "reason": "nghttp2 lists the versions before 1.57.0 as affected, and Node.js 16.13.0 bundles 1.45.1."
+    },
+    {
+      "id": "CVE-2023-46809",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "node",
+          "version": "16.13.0"
+        }
+      ],
+      "source": "https://github.com/nodejs/node/blob/v16.13.0/src/crypto/crypto_cipher.cc",
+      "reason": "The source of 16.13.0 has the flaw: PKCS#1 v1.5 padding is accepted without implicit rejection."
+    },
+    {
+      "id": "CVE-2024-21892",
+      "aliases": [],
+      "label": "false positive",
+      "packages": [
+        {
+          "name": "node",
+          "version": "16.13.0"
+        }
+      ],
+      "source": "https://github.com/nodejs/node/blob/v16.13.0/src/node_credentials.cc",
+      "reason": "It concerns an exception for Linux capabilities, which does not exist in Node.js 16.13.0."
+    },
+    {
+      "id": "CVE-2024-22019",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "node",
+          "version": "16.13.0"
+        }
+      ],
+      "source": "https://github.com/nodejs/node/blob/v16.13.0/src/node_http_parser.cc",
+      "reason": "The source of 16.13.0 has the flaw: the size of the chunk extensions is not limited."
+    },
+    {
+      "id": "CVE-2024-22020",
+      "aliases": [],
+      "label": "false positive",
+      "packages": [
+        {
+          "name": "node",
+          "version": "16.13.0"
+        }
+      ],
+      "source": "https://github.com/nodejs/node/blob/v16.13.0/doc/api/cli.md",
+      "reason": "It concerns network imports, which do not exist in Node.js 16.13.0."
+    },
+    {
+      "id": "CVE-2024-22025",
+      "aliases": [],
+      "label": "false positive",
+      "packages": [
+        {
+          "name": "node",
+          "version": "16.13.0"
+        }
+      ],
+      "source": "https://github.com/nodejs/node/blob/v16.13.0/doc/api/globals.md",
+      "reason": "It concerns the fetch API, which does not exist in Node.js 16.13.0."
+    },
+    {
+      "id": "CVE-2024-27982",
+      "aliases": [],
+      "label": "undetermined",
+      "packages": [
+        {
+          "name": "node",
+          "version": "16.13.0"
+        }
+      ],
+      "source": "https://nodejs.org/en/blog/vulnerability/april-2024-security-releases/",
+      "reason": "The advisory postdates the end of support of Node.js 16 and does not assess it."
+    },
+    {
+      "id": "CVE-2024-27983",
+      "aliases": [],
+      "label": "undetermined",
+      "packages": [
+        {
+          "name": "node",
+          "version": "16.13.0"
+        }
+      ],
+      "source": "https://nodejs.org/en/blog/vulnerability/april-2024-security-releases/",
+      "reason": "The advisory postdates the end of support of Node.js 16 and does not assess it."
+    },
+    {
+      "id": "CVE-2025-23085",
+      "aliases": [],
+      "label": "undetermined",
+      "packages": [
+        {
+          "name": "node",
+          "version": "16.13.0"
+        }
+      ],
+      "source": "https://nodejs.org/en/blog/vulnerability/january-2025-security-releases/",
+      "reason": "The advisory postdates the end of support of Node.js 16 and does not assess it."
+    },
+    {
+      "id": "CVE-2025-23165",
+      "aliases": [],
+      "label": "false positive",
+      "packages": [
+        {
+          "name": "node",
+          "version": "16.13.0"
+        }
+      ],
+      "source": "https://nodejs.org/en/blog/vulnerability/may-2025-security-releases/",
+      "reason": "Node.js limits it to Windows, and the image runs on Linux."
+    },
+    {
+      "id": "CVE-2025-23166",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "node",
+          "version": "16.13.0"
+        }
+      ],
+      "source": "https://github.com/nodejs/node/blob/v16.13.0/src/crypto/crypto_sig.cc",
+      "reason": "The source of 16.13.0 has the flaw: SignTraits::DeriveBits() can throw from a background thread."
+    },
+    {
+      "id": "CVE-2025-23167",
+      "aliases": [],
+      "label": "undetermined",
+      "packages": [
+        {
+          "name": "node",
+          "version": "16.13.0"
+        }
+      ],
+      "source": "https://nodejs.org/en/blog/vulnerability/may-2025-security-releases/",
+      "reason": "The advisory postdates the end of support of Node.js 16 and does not assess it."
+    },
+    {
+      "id": "CVE-2025-55131",
+      "aliases": [],
+      "label": "undetermined",
+      "packages": [
+        {
+          "name": "node",
+          "version": "16.13.0"
+        }
+      ],
+      "source": "https://nodejs.org/en/blog/vulnerability/december-2025-security-releases",
+      "reason": "The advisory postdates the end of support of Node.js 16 and does not assess it."
+    },
+    {
+      "id": "CVE-2025-59465",
+      "aliases": [],
+      "label": "undetermined",
+      "packages": [
+        {
+          "name": "node",
+          "version": "16.13.0"
+        }
+      ],
+      "source": "https://nodejs.org/en/blog/vulnerability/december-2025-security-releases",
+      "reason": "The advisory postdates the end of support of Node.js 16 and does not assess it."
+    },
+    {
+      "id": "CVE-2025-59466",
+      "aliases": [],
+      "label": "undetermined",
+      "packages": [
+        {
+          "name": "node",
+          "version": "16.13.0"
+        }
+      ],
+      "source": "https://nodejs.org/en/blog/vulnerability/december-2025-security-releases",
+      "reason": "The advisory postdates the end of support of Node.js 16 and does not assess it."
+    },
+    {
+      "id": "CVE-2026-21637",
+      "aliases": [],
+      "label": "undetermined",
+      "packages": [
+        {
+          "name": "node",
+          "version": "16.13.0"
+        }
+      ],
+      "source": "https://nodejs.org/en/blog/vulnerability/march-2026-security-releases",
+      "reason": "The advisory postdates the end of support of Node.js 16 and does not assess it."
+    },
+    {
+      "id": "CVE-2026-21710",
+      "aliases": [],
+      "label": "false positive",
+      "packages": [
+        {
+          "name": "node",
+          "version": "16.13.0"
+        }
+      ],
+      "source": "https://github.com/nodejs/node/blob/v16.13.0/lib/_http_incoming.js",
+      "reason": "It concerns req.headersDistinct, which does not exist in Node.js 16.13.0."
+    },
+    {
+      "id": "CVE-2026-21713",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "node",
+          "version": "16.13.0"
+        }
+      ],
+      "source": "https://github.com/nodejs/node/blob/v16.13.0/src/crypto/crypto_hmac.cc",
+      "reason": "The source of 16.13.0 has the flaw: the signature is compared with memcmp()."
+    },
+    {
+      "id": "CVE-2026-21714",
+      "aliases": [],
+      "label": "undetermined",
+      "packages": [
+        {
+          "name": "node",
+          "version": "16.13.0"
+        }
+      ],
+      "source": "https://nodejs.org/en/blog/vulnerability/march-2026-security-releases",
+      "reason": "The advisory postdates the end of support of Node.js 16 and does not assess it."
+    },
+    {
+      "id": "CVE-2026-21715",
+      "aliases": [],
+      "label": "false positive",
+      "packages": [
+        {
+          "name": "node",
+          "version": "16.13.0"
+        }
+      ],
+      "source": "https://github.com/nodejs/node/blob/v16.13.0/doc/api/cli.md",
+      "reason": "It concerns the permission model, which does not exist in Node.js 16.13.0."
+    },
+    {
+      "id": "CVE-2026-21716",
+      "aliases": [],
+      "label": "false positive",
+      "packages": [
+        {
+          "name": "node",
+          "version": "16.13.0"
+        }
+      ],
+      "source": "https://github.com/nodejs/node/blob/v16.13.0/doc/api/cli.md",
+      "reason": "It concerns the permission model, which does not exist in Node.js 16.13.0."
+    },
+    {
+      "id": "CVE-2026-21717",
+      "aliases": [],
+      "label": "undetermined",
+      "packages": [
+        {
+          "name": "node",
+          "version": "16.13.0"
+        }
+      ],
+      "source": "https://nodejs.org/en/blog/vulnerability/march-2026-security-releases",
+      "reason": "The advisory postdates the end of support of Node.js 16 and does not assess it."
+    },
+    {
+      "id": "CVE-2026-48617",
+      "aliases": [],
+      "label": "false positive",
+      "packages": [
+        {
+          "name": "node",
+          "version": "16.13.0"
+        }
+      ],
+      "source": "https://github.com/nodejs/node/blob/v16.13.0/doc/api/cli.md",
+      "reason": "It concerns the permission model, which does not exist in Node.js 16.13.0."
+    },
+    {
+      "id": "CVE-2026-48931",
+      "aliases": [],
+      "label": "undetermined",
+      "packages": [
+        {
+          "name": "node",
+          "version": "16.13.0"
+        }
+      ],
+      "source": "https://nodejs.org/en/blog/vulnerability/june-2026-security-releases",
+      "reason": "The advisory postdates the end of support of Node.js 16 and does not assess it."
+    },
+    {
+      "id": "CVE-2026-48932",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "node",
+          "version": "16.13.0"
+        }
+      ],
+      "source": "https://github.com/nodejs/node/blob/v16.13.0/lib/_http_common.js",
+      "reason": "The source of 16.13.0 has the flaw: the headers above the limit are hidden, but the parser still uses them."
+    },
+    {
+      "id": "CVE-2026-48937",
+      "aliases": [],
+      "label": "undetermined",
+      "packages": [
+        {
+          "name": "node",
+          "version": "16.13.0"
+        }
+      ],
+      "source": "https://nodejs.org/en/blog/vulnerability/june-2026-security-releases",
+      "reason": "The advisory postdates the end of support of Node.js 16 and does not assess it."
+    },
+    {
+      "id": "CVE-2026-56846",
+      "aliases": [],
+      "label": "undetermined",
+      "packages": [
+        {
+          "name": "node",
+          "version": "16.13.0"
+        }
+      ],
+      "source": "https://nodejs.org/en/blog/vulnerability/july-2026-security-releases",
+      "reason": "The advisory postdates the end of support of Node.js 16 and does not assess it."
+    },
+    {
+      "id": "CVE-2026-56847",
+      "aliases": [],
+      "label": "false positive",
+      "packages": [
+        {
+          "name": "node",
+          "version": "16.13.0"
+        }
+      ],
+      "source": "https://github.com/nodejs/node/blob/v16.13.0/doc/api/cli.md",
+      "reason": "It concerns the permission model, which does not exist in Node.js 16.13.0."
+    },
+    {
+      "id": "CVE-2026-56848",
+      "aliases": [],
+      "label": "undetermined",
+      "packages": [
+        {
+          "name": "node",
+          "version": "16.13.0"
+        }
+      ],
+      "source": "https://nodejs.org/en/blog/vulnerability/july-2026-security-releases",
+      "reason": "The advisory postdates the end of support of Node.js 16 and does not assess it."
+    },
+    {
+      "id": "CVE-2026-56850",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "node",
+          "version": "16.13.0"
+        }
+      ],
+      "source": "https://github.com/nodejs/node/blob/v16.13.0/lib/https.js",
+      "reason": "The source of 16.13.0 has the flaw: the agent key turns every pfx object into the same text."
+    },
+    {
+      "id": "CVE-2026-58039",
+      "aliases": [],
+      "label": "false positive",
+      "packages": [
+        {
+          "name": "node",
+          "version": "16.13.0"
+        }
+      ],
+      "source": "https://github.com/nodejs/node/blob/v16.13.0/doc/api/cli.md",
+      "reason": "It concerns the permission model, which does not exist in Node.js 16.13.0."
+    },
+    {
+      "id": "CVE-2026-58040",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "node",
+          "version": "16.13.0"
+        }
+      ],
+      "source": "https://github.com/nodejs/node/blob/v16.13.0/lib/_tls_wrap.js",
+      "reason": "The source of 16.13.0 has the flaw: a resumed session skips checkServerIdentity, which is not part of the agent key."
+    },
+    {
+      "id": "CVE-2026-58041",
+      "aliases": [],
+      "label": "false positive",
+      "packages": [
+        {
+          "name": "node",
+          "version": "16.13.0"
+        }
+      ],
+      "source": "https://github.com/nodejs/node/tree/v16.13.0/lib",
+      "reason": "It concerns node:sqlite, which does not exist in Node.js 16.13.0."
+    },
+    {
+      "id": "CVE-2026-58042",
+      "aliases": [],
+      "label": "undetermined",
+      "packages": [
+        {
+          "name": "node",
+          "version": "16.13.0"
+        }
+      ],
+      "source": "https://nodejs.org/en/blog/vulnerability/july-2026-security-releases",
+      "reason": "The advisory postdates the end of support of Node.js 16 and does not assess it."
+    },
+    {
+      "id": "CVE-2026-58043",
+      "aliases": [],
+      "label": "false positive",
+      "packages": [
+        {
+          "name": "node",
+          "version": "16.13.0"
+        }
+      ],
+      "source": "https://github.com/nodejs/node/blob/v16.13.0/doc/api/cli.md",
+      "reason": "It concerns the permission model, which does not exist in Node.js 16.13.0."
+    },
+    {
+      "id": "CVE-2026-58044",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "node",
+          "version": "16.13.0"
+        }
+      ],
+      "source": "https://github.com/nodejs/node/blob/v16.13.0/lib/_http_common.js",
+      "reason": "The source of 16.13.0 has the flaw: the headers above the limit are hidden, but the parser still uses them."
+    },
+    {
+      "id": "CVE-2026-58045",
+      "aliases": [],
+      "label": "undetermined",
+      "packages": [
+        {
+          "name": "node",
+          "version": "16.13.0"
+        }
+      ],
+      "source": "https://nodejs.org/en/blog/vulnerability/july-2026-security-releases",
+      "reason": "The advisory postdates the end of support of Node.js 16 and does not assess it."
+    },
+    {
+      "id": "CVE-2026-105481",
+      "aliases": [],
+      "label": "undetermined",
+      "packages": [
+        {
+          "name": "node",
+          "version": "16.13.0"
+        }
+      ],
+      "source": "https://nodejs.org/en/blog/vulnerability/october-2026-security-releases",
+      "reason": "The advisory postdates the end of support of Node.js 16 and does not assess it."
+    },
+    {
+      "id": "CVE-2026-105482",
+      "aliases": [],
+      "label": "undetermined",
+      "packages": [
+        {
+          "name": "node",
+          "version": "16.13.0"
+        }
+      ],
+      "source": "https://nodejs.org/en/blog/vulnerability/october-2026-security-releases",
+      "reason": "The advisory postdates the end of support of Node.js 16 and does not assess it."
+    },
+    {
+      "id": "CVE-2026-106069",
+      "aliases": [],
+      "label": "undetermined",
+      "packages": [
+        {
+          "name": "node",
+          "version": "16.13.0"
+        }
+      ],
+      "source": "https://nodejs.org/en/blog/vulnerability/october-2026-security-releases",
+      "reason": "The advisory postdates the end of support of Node.js 16 and does not assess it."
+    },
+    {
+      "id": "CVE-2026-106072",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "node",
+          "version": "16.13.0"
+        }
+      ],
+      "source": "https://github.com/nodejs/node/blob/v16.13.0/lib/tls.js",
+      "reason": "The source of 16.13.0 has the flaw: a non-canonical IPv4 address is compared with the DNS names of the certificate."
+    },
+    {
+      "id": "CVE-2026-106073",
+      "aliases": [],
+      "label": "false positive",
+      "packages": [
+        {
+          "name": "node",
+          "version": "16.13.0"
+        }
+      ],
+      "source": "https://github.com/nodejs/node/blob/v16.13.0/doc/api/cli.md",
+      "reason": "It concerns the permission model, which does not exist in Node.js 16.13.0."
+    },
+    {
+      "id": "CVE-2026-106074",
+      "aliases": [],
+      "label": "false positive",
+      "packages": [
+        {
+          "name": "node",
+          "version": "16.13.0"
+        }
+      ],
+      "source": "https://github.com/nodejs/node/blob/v16.13.0/doc/api/cli.md",
+      "reason": "It concerns startup snapshots and single executable applications, which do not exist in Node.js 16.13.0."
+    },
+    {
+      "id": "CVE-2026-111497",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "node",
+          "version": "16.13.0"
+        }
+      ],
+      "source": "https://cveawg.mitre.org/api/cve/CVE-2026-111497",
+      "reason": "The Brotli maintainer lists 1.0.3 to 1.0.9 as affected, and Node.js 16.13.0 bundles 1.0.9."
+    },
+    {
+      "id": "CVE-2026-123829",
+      "aliases": [],
+      "label": "false positive",
+      "packages": [
+        {
+          "name": "node",
+          "version": "16.13.0"
+        }
+      ],
+      "source": "https://github.com/nodejs/node/blob/v16.13.0/doc/api/cli.md",
+      "reason": "It concerns the permission model, which does not exist in Node.js 16.13.0."
+    },
+    {
+      "id": "CVE-2026-123862",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "node",
+          "version": "16.13.0"
+        }
+      ],
+      "source": "https://github.com/nodejs/node/blob/v16.13.0/lib/zlib.js",
+      "reason": "The source of 16.13.0 has the flaw: the callback of params() asserts that the handle still exists."
+    },
+    {
+      "id": "CVE-2026-123864",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "node",
+          "version": "16.13.0"
+        }
+      ],
+      "source": "https://github.com/nodejs/node/blob/v16.13.0/src/crypto/crypto_tls.cc",
+      "reason": "The source of 16.13.0 has the flaw: an empty write calls ClearOut() directly."
+    },
+    {
+      "id": "CVE-2026-123865",
+      "aliases": [],
+      "label": "undetermined",
+      "packages": [
+        {
+          "name": "node",
+          "version": "16.13.0"
+        }
+      ],
+      "source": "https://nodejs.org/en/blog/vulnerability/november-2026-security-releases",
+      "reason": "The advisory postdates the end of support of Node.js 16 and does not assess it."
+    },
+    {
+      "id": "CVE-2026-123866",
+      "aliases": [],
+      "label": "undetermined",
+      "packages": [
+        {
+          "name": "node",
+          "version": "16.13.0"
+        }
+      ],
+      "source": "https://nodejs.org/en/blog/vulnerability/november-2026-security-releases",
+      "reason": "The advisory postdates the end of support of Node.js 16 and does not assess it."
+    },
+    {
+      "id": "CVE-2026-123867",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "node",
+          "version": "16.13.0"
+        }
+      ],
+      "source": "https://github.com/nodejs/node/blob/v16.13.0/src/crypto/crypto_tls.cc",
+      "reason": "The source of 16.13.0 has the flaw: an SNI context without a certificate is skipped, with its client CA and its revocation list."
+    },
+    {
+      "id": "CVE-2026-123871",
+      "aliases": [],
+      "label": "false positive",
+      "packages": [
+        {
+          "name": "node",
+          "version": "16.13.0"
+        }
+      ],
+      "source": "https://github.com/nodejs/node/blob/v16.13.0/lib/_http_agent.js",
+      "reason": "It concerns the built-in proxy support, which does not exist in Node.js 16.13.0."
+    },
+    {
+      "id": "CVE-2026-123872",
+      "aliases": [],
+      "label": "undetermined",
+      "packages": [
+        {
+          "name": "node",
+          "version": "16.13.0"
+        }
+      ],
+      "source": "https://nodejs.org/en/blog/vulnerability/november-2026-security-releases",
+      "reason": "The advisory postdates the end of support of Node.js 16 and does not assess it."
+    },
+    {
+      "id": "CVE-2026-123873",
+      "aliases": [],
+      "label": "false positive",
+      "packages": [
+        {
+          "name": "node",
+          "version": "16.13.0"
+        }
+      ],
+      "source": "https://github.com/nodejs/node/blob/v16.13.0/lib/v8.js",
+      "reason": "It concerns v8.setHeapSnapshotNearHeapLimit() and the permission model, which do not exist in Node.js 16.13.0."
+    },
+    {
+      "id": "CVE-2026-123875",
+      "aliases": [],
+      "label": "undetermined",
+      "packages": [
+        {
+          "name": "node",
+          "version": "16.13.0"
+        }
+      ],
+      "source": "https://nodejs.org/en/blog/vulnerability/november-2026-security-releases",
+      "reason": "The advisory postdates the end of support of Node.js 16 and does not assess it."
+    },
+    {
+      "id": "CVE-2026-123877",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "node",
+          "version": "16.13.0"
+        }
+      ],
+      "source": "https://github.com/nodejs/node/blob/v16.13.0/lib/https.js",
+      "reason": "The source of 16.13.0 has the flaw: the agent key is the same for an omitted ca and for an empty list."
+    },
+    {
+      "id": "CVE-2026-143884",
+      "aliases": [],
+      "label": "undetermined",
+      "packages": [
+        {
+          "name": "node",
+          "version": "16.13.0"
+        }
+      ],
+      "source": "https://nodejs.org/en/blog/vulnerability/december-2026-security-releases",
+      "reason": "The advisory postdates the end of support of Node.js 16 and does not assess it."
+    },
+    {
+      "id": "CVE-2026-143937",
+      "aliases": [],
+      "label": "undetermined",
+      "packages": [
+        {
+          "name": "node",
+          "version": "16.13.0"
+        }
+      ],
+      "source": "https://nodejs.org/en/blog/vulnerability/december-2026-security-releases",
+      "reason": "The advisory postdates the end of support of Node.js 16 and does not assess it."
+    },
+    {
+      "id": "CVE-2026-143938",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "node",
+          "version": "16.13.0"
+        }
+      ],
+      "source": "https://github.com/nodejs/node/blob/v16.13.0/src/crypto/crypto_tls.cc",
+      "reason": "The source of 16.13.0 has the flaw: an SNI context without a certificate is skipped, with its client CA and its revocation list."
+    },
+    {
+      "id": "CVE-2026-143940",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "node",
+          "version": "16.13.0"
+        }
+      ],
+      "source": "https://github.com/nodejs/node/blob/v16.13.0/src/crypto/crypto_tls.cc",
+      "reason": "The source of 16.13.0 has the flaw: an SNI context without a certificate is skipped, with its client CA and its revocation list."
+    },
+    {
+      "id": "CVE-2026-143941",
+      "aliases": [],
+      "label": "undetermined",
+      "packages": [
+        {
+          "name": "node",
+          "version": "16.13.0"
+        }
+      ],
+      "source": "https://nodejs.org/en/blog/vulnerability/december-2026-security-releases",
+      "reason": "The advisory postdates the end of support of Node.js 16 and does not assess it."
+    },
+    {
+      "id": "CVE-2026-143942",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "node",
+          "version": "16.13.0"
+        }
+      ],
+      "source": "https://github.com/nodejs/node/blob/v16.13.0/lib/_tls_wrap.js",
+      "reason": "The source of 16.13.0 has the flaw: authorized is set to true and never reset to false."
+    },
+    {
+      "id": "CVE-2026-143943",
+      "aliases": [],
+      "label": "undetermined",
+      "packages": [
+        {
+          "name": "node",
+          "version": "16.13.0"
+        }
+      ],
+      "source": "https://nodejs.org/en/blog/vulnerability/december-2026-security-releases",
+      "reason": "The advisory postdates the end of support of Node.js 16 and does not assess it."
+    },
+    {
+      "id": "CVE-2026-143947",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "node",
+          "version": "16.13.0"
+        }
+      ],
+      "source": "https://github.com/nodejs/node/blob/v16.13.0/lib/_tls_wrap.js",
+      "reason": "The source of 16.13.0 has the flaw: an external session is loaded without a link to the hostname."
+    },
+    {
+      "id": "CVE-2026-143948",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "node",
+          "version": "16.13.0"
+        }
+      ],
+      "source": "https://github.com/nodejs/node/blob/v16.13.0/src/crypto/crypto_keys.cc",
+      "reason": "The source of 16.13.0 has the flaw: a PEM public key is read without a password callback."
+    },
+    {
+      "id": "CVE-2026-144275",
+      "aliases": [],
+      "label": "false positive",
+      "packages": [
+        {
+          "name": "node",
+          "version": "16.13.0"
+        }
+      ],
+      "source": "https://github.com/nodejs/node/blob/v16.13.0/lib/_http_agent.js",
+      "reason": "It concerns the built-in proxy support, which does not exist in Node.js 16.13.0."
+    },
+    {
+      "id": "CVE-2026-144276",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "node",
+          "version": "16.13.0"
+        }
+      ],
+      "source": "https://github.com/nodejs/node/blob/v16.13.0/lib/_tls_wrap.js",
+      "reason": "The source of 16.13.0 has the flaw: a resumed session skips checkServerIdentity, which is not part of the agent key."
+    },
+    {
+      "id": "CVE-2026-144277",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "node",
+          "version": "16.13.0"
+        }
+      ],
+      "source": "https://github.com/nodejs/node/blob/v16.13.0/lib/_tls_wrap.js",
+      "reason": "The source of 16.13.0 has the flaw: a resumed session skips the identity check, even when the first check failed."
+    },
+    {
+      "id": "CVE-2026-144283",
+      "aliases": [],
+      "label": "undetermined",
+      "packages": [
+        {
+          "name": "node",
+          "version": "16.13.0"
+        }
+      ],
+      "source": "https://nodejs.org/en/blog/vulnerability/december-2026-security-releases",
+      "reason": "The advisory postdates the end of support of Node.js 16 and does not assess it."
+    }
+  ]
+}

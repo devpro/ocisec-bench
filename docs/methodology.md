@@ -36,6 +36,8 @@ Undetermined   | No source settles the question yet
 Miss           | A true positive that a scanner does not report
 
 The source is the advisory of the distribution or of the package maintainer.
+A version range that covers every unsupported version by default is not a proof, because it can include versions without the affected feature.
+Without an advisory that settles the question, the source code of the installed version can, and the reason of the label says so.
 The agreement of several scanners is not a proof, because they often read the same data.
 An undetermined finding is counted apart, never for or against a scanner.
 A package takes the label of its source package, because advisories are written at that level: `ssl_client` takes the label of `busybox`.
