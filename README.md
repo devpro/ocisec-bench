@@ -8,20 +8,12 @@
 OCI-Sec Bench is a method and a set of test images to compare container image scanners, on a workstation.
 It provides:
 
-- **A methodology**: what is tested, how a finding is judged, and what a study must record
+- **[A methodology](docs/methodology.md)**: what is tested, how a finding is judged, and what a study must record
 - **The content to test**: small images pinned by digest, with known vulnerabilities
-- **A local run**: one command that scans every image with every available scanner
-- **An example study**: the results of one local run, and how to read them
+- **[A local run](CONTRIBUTING.md#run-the-scans)**: one command that scans every image with every available scanner
+- **[An example study](docs/example_study.md)**: the results of one local run, and how to read them
 
 It is not a ranking of scanners, and does not publish up to date results: these depend on the day, the versions and the databases, so each study produces its own.
-
-## Documentation
-
-Page                                   | Content
----------------------------------------|------------------------------------------------------
-[Methodology](docs/methodology.md)     | Questions, scope, protocol, ground truth, test content
-[Example study](docs/example_study.md) | Trivy and Grype on two Alpine images
-[Contributing](CONTRIBUTING.md)        | Local run of the scans, addition of an image
 
 ## Safety
 

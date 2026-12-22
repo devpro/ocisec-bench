@@ -8,10 +8,10 @@ It illustrates the [methodology](methodology.md), and is neither a ranking nor a
 Item                  | Value
 ----------------------|----------------------------------------------------------
 Date                  | 2026-12-22
-Commit                | `44a67b2`
+Commit                | `20a733a`
 Environment           | Local run with IstarCI, in an isolated Docker daemon
-Trivy                 | 0.77.0, database date not recorded
-Grype                 | 0.124.0, database built on 2026-12-21
+Trivy                 | 0.77.0, database updated on 2026-12-22
+Grype                 | 0.124.0, database built on 2026-12-22
 Settings              | Default detection settings, vulnerabilities only
 
 Image           | Origin
