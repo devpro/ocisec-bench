@@ -25,6 +25,14 @@ jobs:
           - name: alpine-wait
             image: ocisec-bench/alpine-wait:scan
             dockerfile: samples/alpine-wait/Dockerfile
+          # same base image, with a package removed in a later layer
+          - name: alpine-removed-package
+            image: ocisec-bench/alpine-removed-package:scan
+            dockerfile: samples/alpine-removed-package/Dockerfile
+          # same base image, with the package database deleted in a later layer
+          - name: alpine-deleted-database
+            image: ocisec-bench/alpine-deleted-database:scan
+            dockerfile: samples/alpine-deleted-database/Dockerfile
           # old public image with known vulnerabilities, fetched but never started, so that the repository holds no vulnerable sample
           - name: alpine-3.14.0
             image: alpine:3.14.0@sha256:adab3844f497ab9171f070d4cae4114b5aec565ac772e2f2579405b78be67c96
