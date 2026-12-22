@@ -71,8 +71,17 @@ jobs:
         run: |
           read -ra expected <<< "$EXPECTED"
           scripts/scan_image.sh "$NAME" "$IMAGE" "${expected[@]}"
-          cat "report/${NAME}/summary.md" >> "$GITHUB_STEP_SUMMARY"
+      # a scanner that fails must not hide the results of the others
+      - name: Show the summary
+        if: always()
+        env:
+          NAME: ${{ matrix.name }}
+        run: |
+          if [[ -f "report/${NAME}/summary.md" ]]; then
+            cat "report/${NAME}/summary.md" >> "$GITHUB_STEP_SUMMARY"
+          fi
       - name: Keep the report
+        if: always()
         uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9  # v7.0.2
         with:
           name: report-${{ matrix.name }}

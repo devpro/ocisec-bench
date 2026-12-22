@@ -14,42 +14,31 @@ report="report/${name}"
 archive="${report}/image.tar"
 
 mkdir -p "$report"
+# removes the output of a previous scan, so that a scanner that fails never shows old findings
+rm -f "$report"/{study,trivy,trivy_version,grype}.json "$report"/{trivy,grype}.tsv "${report}/summary.md"
 trap 'rm -f "$archive"' EXIT
 docker save --output "$archive" "$image"
 
-# a finding never fails the script, because a finding is a result, but an error of a scanner does
-trivy image --disable-telemetry --no-progress --scanners vuln --format json --output "${report}/trivy.json" --input "$archive"
-grype "docker-archive:${archive}" --quiet --output json --file "${report}/grype.json"
+docker image inspect "$image" | jq \
+  --arg date "$(date -u +%Y-%m-%dT%H:%M:%SZ)" \
+  --arg commit "${GITHUB_SHA:-$(git rev-parse HEAD 2>/dev/null || echo unknown)}" \
+  --arg image "$image" \
+  '{date: $date, commit: $commit, image: $image, id: .[0].Id, digests: (.[0].RepoDigests // [])}' > "${report}/study.json"
 
-jq -r '.Results[]?.Vulnerabilities[]? | [.VulnerabilityID, .Severity] | @tsv' "${report}/trivy.json" | sort -u > "${report}/trivy.tsv"
-jq -r '.matches[] | [.vulnerability.id, (.vulnerability.severity | ascii_upcase)] | @tsv' "${report}/grype.json" | sort -u > "${report}/grype.tsv"
+# a finding never fails the script, because a finding is a result, but an error of a scanner does, once every scanner has run
+failed=0
+if ! trivy image --disable-telemetry --no-progress --scanners vuln --format json --output "${report}/trivy.json" --input "$archive"; then
+  echo "Trivy failed" >&2
+  rm -f "${report}/trivy.json"
+  failed=1
+fi
+# the report of Trivy does not hold the date of its database, unlike the one of Grype
+trivy version --format json > "${report}/trivy_version.json" || failed=1
+if ! grype "docker-archive:${archive}" --quiet --output json --file "${report}/grype.json"; then
+  echo "Grype failed" >&2
+  rm -f "${report}/grype.json"
+  failed=1
+fi
 
-version() {
-  case "$1" in
-    trivy) trivy --version | awk '/^Version:/ { print $2 }' ;;
-    grype) grype version | awk '/^Version:/ { print $2 }' ;;
-  esac
-}
-
-count() { awk -F '\t' -v severity="$2" '$2 == severity' "${report}/$1.tsv" | wc -l; }
-
-{
-  echo "## ${name}"
-  echo
-  echo "Scanner | Version | Critical | High | Medium | Low | Total | Expected found | Missed"
-  echo "--------|---------|----------|------|--------|-----|-------|----------------|-------"
-  for scanner in trivy grype; do
-    ids="$(cut -f 1 "${report}/${scanner}.tsv" | sort -u)"
-    found=0
-    missed=""
-    for expected in "$@"; do
-      if grep -qxF "$expected" <<< "$ids"; then
-        found=$((found + 1))
-      else
-        missed+="${expected} "
-      fi
-    done
-    echo "${scanner} | $(version "$scanner") | $(count "$scanner" CRITICAL) | $(count "$scanner" HIGH) | $(count "$scanner" MEDIUM) | $(count "$scanner" LOW)" \
-      "| $(grep -c . <<< "$ids" || true) | ${found}/$# | ${missed:-none}"
-  done
-} | tee "${report}/summary.md"
+"$(dirname "$0")/summarize_scan.sh" "$name" "$@"
+exit "$failed"
