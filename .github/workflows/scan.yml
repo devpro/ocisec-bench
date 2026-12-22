@@ -14,7 +14,7 @@ permissions:
 jobs:
   scan:
     name: Scan ${{ matrix.name }}
-    # needs a virtual machine deleted after the job, which IstarCI does not give, so .istarci.yml skips this job
+    # needs a Docker daemon deleted after the job: the one of the virtual machine on GitHub, or the one .istarci.yml gives the job in a local run
     runs-on: ubuntu-latest
     timeout-minutes: 15
     strategy:

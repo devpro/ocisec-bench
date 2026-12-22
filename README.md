@@ -19,7 +19,7 @@ It compares:
 2. It is saved once as an archive, and never started.
 3. Every scanner reads that same archive, and the summary counts the findings and lists the expected CVEs that a scanner missed.
 
-The repository holds no vulnerable sample: a vulnerable image is a public one, fetched only on a hosted GitHub runner, a virtual machine that is deleted after the scan.
+The repository holds no vulnerable sample: a vulnerable image is a public one, fetched into a Docker daemon that is deleted after the scan, and never started.
 
 Results are in the summary of each [Scan](https://github.com/devpro/ocisec-bench/actions/workflows/scan.yml) run, which is always started by hand.
 

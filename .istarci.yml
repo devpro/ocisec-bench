@@ -1,6 +1,5 @@
 runner:
   image: ghcr.io/devpro/ubuntu-node:latest
-
-workflow:
-  # never scans on a workstation, because the image check of IstarCI pulls every image a job names into the Docker daemon of the machine
-  skipJobs: ["scan*"]
+  # gives the scans a rootless Docker daemon of their own, deleted with the job, so that the images they fetch never reach the daemon of the workstation
+  # IstarCI fails the run before any pull without this setting, because its own configuration declares the images of these jobs as untrusted
+  isolatedDocker: ["scan*"]
