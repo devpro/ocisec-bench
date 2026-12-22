@@ -1,0 +1,3526 @@
+{
+  "name": "node-exporter-1.3.1",
+  "image": "prom/node-exporter:v1.3.1@sha256:f2269e73124dd0f60a7d19a2ce1264d33d08a985aed0ee6b0b89d0be470592cd",
+  "reviewed": "2026-12-22",
+  "findings": [
+    {
+      "id": "CVE-2021-38561",
+      "aliases": [
+        "GHSA-ppp9-7jff-5vj2",
+        "GO-2021-0113"
+      ],
+      "label": "false positive",
+      "packages": [
+        {
+          "name": "golang.org/x/text",
+          "version": "v0.3.6"
+        }
+      ],
+      "source": "https://pkg.go.dev/vuln/GO-2021-0113",
+      "reason": "GO-2021-0113 limits it to functions of golang.org/x/text/language, and the program holds none of them."
+    },
+    {
+      "id": "CVE-2021-42373",
+      "aliases": [],
+      "label": "undetermined",
+      "packages": [
+        {
+          "name": "busybox",
+          "version": "1.33.1"
+        }
+      ],
+      "source": "https://nvd.nist.gov/vuln/detail/CVE-2021-42373",
+      "reason": "No advisory covers this build of BusyBox, whose enabled features are not known."
+    },
+    {
+      "id": "CVE-2021-42374",
+      "aliases": [],
+      "label": "undetermined",
+      "packages": [
+        {
+          "name": "busybox",
+          "version": "1.33.1"
+        }
+      ],
+      "source": "https://nvd.nist.gov/vuln/detail/CVE-2021-42374",
+      "reason": "No advisory covers this build of BusyBox, whose enabled features are not known."
+    },
+    {
+      "id": "CVE-2021-42375",
+      "aliases": [],
+      "label": "undetermined",
+      "packages": [
+        {
+          "name": "busybox",
+          "version": "1.33.1"
+        }
+      ],
+      "source": "https://nvd.nist.gov/vuln/detail/CVE-2021-42375",
+      "reason": "No advisory covers this build of BusyBox, whose enabled features are not known."
+    },
+    {
+      "id": "CVE-2021-42376",
+      "aliases": [],
+      "label": "undetermined",
+      "packages": [
+        {
+          "name": "busybox",
+          "version": "1.33.1"
+        }
+      ],
+      "source": "https://nvd.nist.gov/vuln/detail/CVE-2021-42376",
+      "reason": "No advisory covers this build of BusyBox, whose enabled features are not known."
+    },
+    {
+      "id": "CVE-2021-42377",
+      "aliases": [],
+      "label": "undetermined",
+      "packages": [
+        {
+          "name": "busybox",
+          "version": "1.33.1"
+        }
+      ],
+      "source": "https://nvd.nist.gov/vuln/detail/CVE-2021-42377",
+      "reason": "No advisory covers this build of BusyBox, whose enabled features are not known."
+    },
+    {
+      "id": "CVE-2021-42378",
+      "aliases": [],
+      "label": "undetermined",
+      "packages": [
+        {
+          "name": "busybox",
+          "version": "1.33.1"
+        }
+      ],
+      "source": "https://nvd.nist.gov/vuln/detail/CVE-2021-42378",
+      "reason": "No advisory covers this build of BusyBox, whose enabled features are not known."
+    },
+    {
+      "id": "CVE-2021-42379",
+      "aliases": [],
+      "label": "undetermined",
+      "packages": [
+        {
+          "name": "busybox",
+          "version": "1.33.1"
+        }
+      ],
+      "source": "https://nvd.nist.gov/vuln/detail/CVE-2021-42379",
+      "reason": "No advisory covers this build of BusyBox, whose enabled features are not known."
+    },
+    {
+      "id": "CVE-2021-42380",
+      "aliases": [],
+      "label": "undetermined",
+      "packages": [
+        {
+          "name": "busybox",
+          "version": "1.33.1"
+        }
+      ],
+      "source": "https://nvd.nist.gov/vuln/detail/CVE-2021-42380",
+      "reason": "No advisory covers this build of BusyBox, whose enabled features are not known."
+    },
+    {
+      "id": "CVE-2021-42381",
+      "aliases": [],
+      "label": "undetermined",
+      "packages": [
+        {
+          "name": "busybox",
+          "version": "1.33.1"
+        }
+      ],
+      "source": "https://nvd.nist.gov/vuln/detail/CVE-2021-42381",
+      "reason": "No advisory covers this build of BusyBox, whose enabled features are not known."
+    },
+    {
+      "id": "CVE-2021-42382",
+      "aliases": [],
+      "label": "undetermined",
+      "packages": [
+        {
+          "name": "busybox",
+          "version": "1.33.1"
+        }
+      ],
+      "source": "https://nvd.nist.gov/vuln/detail/CVE-2021-42382",
+      "reason": "No advisory covers this build of BusyBox, whose enabled features are not known."
+    },
+    {
+      "id": "CVE-2021-42383",
+      "aliases": [],
+      "label": "undetermined",
+      "packages": [
+        {
+          "name": "busybox",
+          "version": "1.33.1"
+        }
+      ],
+      "source": "https://nvd.nist.gov/vuln/detail/CVE-2021-42383",
+      "reason": "No advisory covers this build of BusyBox, whose enabled features are not known."
+    },
+    {
+      "id": "CVE-2021-42384",
+      "aliases": [],
+      "label": "undetermined",
+      "packages": [
+        {
+          "name": "busybox",
+          "version": "1.33.1"
+        }
+      ],
+      "source": "https://nvd.nist.gov/vuln/detail/CVE-2021-42384",
+      "reason": "No advisory covers this build of BusyBox, whose enabled features are not known."
+    },
+    {
+      "id": "CVE-2021-42385",
+      "aliases": [],
+      "label": "undetermined",
+      "packages": [
+        {
+          "name": "busybox",
+          "version": "1.33.1"
+        }
+      ],
+      "source": "https://nvd.nist.gov/vuln/detail/CVE-2021-42385",
+      "reason": "No advisory covers this build of BusyBox, whose enabled features are not known."
+    },
+    {
+      "id": "CVE-2021-42386",
+      "aliases": [],
+      "label": "undetermined",
+      "packages": [
+        {
+          "name": "busybox",
+          "version": "1.33.1"
+        }
+      ],
+      "source": "https://nvd.nist.gov/vuln/detail/CVE-2021-42386",
+      "reason": "No advisory covers this build of BusyBox, whose enabled features are not known."
+    },
+    {
+      "id": "CVE-2021-43565",
+      "aliases": [
+        "GHSA-gwc9-m7rh-j2ww",
+        "GO-2022-0968"
+      ],
+      "label": "false positive",
+      "packages": [
+        {
+          "name": "golang.org/x/crypto",
+          "version": "v0.0.0-20210616213533-5ff15b29337e"
+        }
+      ],
+      "source": "https://pkg.go.dev/vuln/GO-2022-0968",
+      "reason": "GO-2022-0968 limits it to functions of golang.org/x/crypto/ssh, and the program holds none of them."
+    },
+    {
+      "id": "CVE-2021-44716",
+      "aliases": [
+        "GHSA-vc3p-29h2-gpcp",
+        "GO-2022-0288"
+      ],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "golang.org/x/net",
+          "version": "v0.0.0-20210525063256-abc453219eb5"
+        },
+        {
+          "name": "stdlib",
+          "version": "go1.17.3"
+        },
+        {
+          "name": "stdlib",
+          "version": "v1.17.3"
+        }
+      ],
+      "source": "https://pkg.go.dev/vuln/GO-2022-0288",
+      "reason": "GO-2022-0288 lists version v0.0.0-20210525063256-abc453219eb5 of golang.org/x/net as affected, and 0.0.0-20211209124913-491a49abca63 as fixed. GO-2022-0288 lists version v1.17.3 of stdlib as affected, and 1.17.5 as fixed. The program holds net/http.http2serverConn.canonicalHeader."
+    },
+    {
+      "id": "CVE-2021-44717",
+      "aliases": [
+        "GO-2022-0289"
+      ],
+      "label": "false positive",
+      "packages": [
+        {
+          "name": "stdlib",
+          "version": "v1.17.3"
+        }
+      ],
+      "source": "https://pkg.go.dev/vuln/GO-2022-0289",
+      "reason": "GO-2022-0289 limits it to functions of syscall, and the program holds none of them."
+    },
+    {
+      "id": "CVE-2022-1705",
+      "aliases": [
+        "GO-2022-0525"
+      ],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "stdlib",
+          "version": "go1.17.3"
+        },
+        {
+          "name": "stdlib",
+          "version": "v1.17.3"
+        }
+      ],
+      "source": "https://pkg.go.dev/vuln/GO-2022-0525",
+      "reason": "GO-2022-0525 lists version v1.17.3 of stdlib as affected, and 1.17.12 as fixed. The program holds net/http.transferReader.parseTransferEncoding."
+    },
+    {
+      "id": "CVE-2022-1962",
+      "aliases": [
+        "GO-2022-0515"
+      ],
+      "label": "false positive",
+      "packages": [
+        {
+          "name": "stdlib",
+          "version": "v1.17.3"
+        }
+      ],
+      "source": "https://pkg.go.dev/vuln/GO-2022-0515",
+      "reason": "GO-2022-0515 limits it to functions of go/parser, and the program holds none of them."
+    },
+    {
+      "id": "CVE-2022-2879",
+      "aliases": [
+        "GO-2022-1037"
+      ],
+      "label": "false positive",
+      "packages": [
+        {
+          "name": "stdlib",
+          "version": "v1.17.3"
+        }
+      ],
+      "source": "https://pkg.go.dev/vuln/GO-2022-1037",
+      "reason": "GO-2022-1037 limits it to functions of archive/tar, and the program holds none of them."
+    },
+    {
+      "id": "CVE-2022-2880",
+      "aliases": [
+        "GO-2022-1038"
+      ],
+      "label": "false positive",
+      "packages": [
+        {
+          "name": "stdlib",
+          "version": "v1.17.3"
+        }
+      ],
+      "source": "https://pkg.go.dev/vuln/GO-2022-1038",
+      "reason": "GO-2022-1038 limits it to functions of net/http/httputil, and the program holds none of them."
+    },
+    {
+      "id": "CVE-2022-21698",
+      "aliases": [
+        "GHSA-cg3q-j54f-5p7p",
+        "GO-2022-0322"
+      ],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "github.com/prometheus/client_golang",
+          "version": "v1.11.0"
+        }
+      ],
+      "source": "https://pkg.go.dev/vuln/GO-2022-0322",
+      "reason": "GO-2022-0322 lists version v1.11.0 of github.com/prometheus/client_golang as affected, and 1.11.1 as fixed. The program holds github.com/prometheus/client_golang/prometheus/promhttp.HandlerFor."
+    },
+    {
+      "id": "CVE-2022-23772",
+      "aliases": [
+        "GO-2021-0317"
+      ],
+      "label": "false positive",
+      "packages": [
+        {
+          "name": "stdlib",
+          "version": "v1.17.3"
+        }
+      ],
+      "source": "https://pkg.go.dev/vuln/GO-2021-0317",
+      "reason": "GO-2021-0317 limits it to functions of math/big, and the program holds none of them."
+    },
+    {
+      "id": "CVE-2022-23806",
+      "aliases": [
+        "GO-2021-0319"
+      ],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "stdlib",
+          "version": "go1.17.3"
+        },
+        {
+          "name": "stdlib",
+          "version": "v1.17.3"
+        }
+      ],
+      "source": "https://pkg.go.dev/vuln/GO-2021-0319",
+      "reason": "GO-2021-0319 lists version v1.17.3 of stdlib as affected, and 1.17.7 as fixed. The program holds crypto/elliptic.CurveParams.IsOnCurve."
+    },
+    {
+      "id": "CVE-2022-24675",
+      "aliases": [
+        "GO-2022-0433"
+      ],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "stdlib",
+          "version": "go1.17.3"
+        },
+        {
+          "name": "stdlib",
+          "version": "v1.17.3"
+        }
+      ],
+      "source": "https://pkg.go.dev/vuln/GO-2022-0433",
+      "reason": "GO-2022-0433 lists version v1.17.3 of stdlib as affected, and 1.17.9 as fixed. The program holds encoding/pem.Decode."
+    },
+    {
+      "id": "CVE-2022-24921",
+      "aliases": [
+        "GO-2021-0347"
+      ],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "stdlib",
+          "version": "v1.17.3"
+        }
+      ],
+      "source": "https://pkg.go.dev/vuln/GO-2021-0347",
+      "reason": "GO-2021-0347 lists version v1.17.3 of stdlib as affected, and 1.17.8 as fixed. The program holds regexp.Compile."
+    },
+    {
+      "id": "CVE-2022-27191",
+      "aliases": [
+        "GHSA-8c26-wmh5-6g9v",
+        "GO-2021-0356"
+      ],
+      "label": "false positive",
+      "packages": [
+        {
+          "name": "golang.org/x/crypto",
+          "version": "v0.0.0-20210616213533-5ff15b29337e"
+        }
+      ],
+      "source": "https://pkg.go.dev/vuln/GO-2021-0356",
+      "reason": "GO-2021-0356 limits it to functions of golang.org/x/crypto/ssh, and the program holds none of them."
+    },
+    {
+      "id": "CVE-2022-27664",
+      "aliases": [
+        "GHSA-69cg-p879-7622",
+        "GO-2022-0969"
+      ],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "golang.org/x/net",
+          "version": "v0.0.0-20210525063256-abc453219eb5"
+        },
+        {
+          "name": "stdlib",
+          "version": "go1.17.3"
+        },
+        {
+          "name": "stdlib",
+          "version": "v1.17.3"
+        }
+      ],
+      "source": "https://pkg.go.dev/vuln/GO-2022-0969",
+      "reason": "GO-2022-0969 lists version v0.0.0-20210525063256-abc453219eb5 of golang.org/x/net as affected, and 0.0.0-20220906165146-f3363e06e74c as fixed. GO-2022-0969 lists version v1.17.3 of stdlib as affected, and 1.18.6 as fixed. The program holds net/http.Server.ListenAndServe."
+    },
+    {
+      "id": "CVE-2022-28131",
+      "aliases": [
+        "GO-2022-0521"
+      ],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "stdlib",
+          "version": "go1.17.3"
+        },
+        {
+          "name": "stdlib",
+          "version": "v1.17.3"
+        }
+      ],
+      "source": "https://pkg.go.dev/vuln/GO-2022-0521",
+      "reason": "GO-2022-0521 lists version v1.17.3 of stdlib as affected, and 1.17.12 as fixed. The program holds encoding/xml.Decoder.Skip."
+    },
+    {
+      "id": "CVE-2022-28327",
+      "aliases": [
+        "GO-2022-0435"
+      ],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "stdlib",
+          "version": "go1.17.3"
+        },
+        {
+          "name": "stdlib",
+          "version": "v1.17.3"
+        }
+      ],
+      "source": "https://pkg.go.dev/vuln/GO-2022-0435",
+      "reason": "GO-2022-0435 lists version v1.17.3 of stdlib as affected, and 1.17.9 as fixed. The program holds crypto/elliptic.CurveParams.ScalarBaseMult."
+    },
+    {
+      "id": "CVE-2022-28391",
+      "aliases": [],
+      "label": "undetermined",
+      "packages": [
+        {
+          "name": "busybox",
+          "version": "1.33.1"
+        }
+      ],
+      "source": "https://nvd.nist.gov/vuln/detail/CVE-2022-28391",
+      "reason": "No advisory covers this build of BusyBox, whose enabled features are not known."
+    },
+    {
+      "id": "CVE-2022-29526",
+      "aliases": [
+        "GHSA-p782-xgp4-8hr8",
+        "GO-2022-0493"
+      ],
+      "label": "false positive",
+      "packages": [
+        {
+          "name": "golang.org/x/sys",
+          "version": "v0.0.0-20211117180635-dee7805ff2e1"
+        },
+        {
+          "name": "stdlib",
+          "version": "v1.17.3"
+        }
+      ],
+      "source": "https://pkg.go.dev/vuln/GO-2022-0493",
+      "reason": "GO-2022-0493 limits it to functions of golang.org/x/sys/unix, syscall, and the program holds none of them."
+    },
+    {
+      "id": "CVE-2022-29804",
+      "aliases": [
+        "GO-2022-0533"
+      ],
+      "label": "false positive",
+      "packages": [
+        {
+          "name": "stdlib",
+          "version": "go1.17.3"
+        },
+        {
+          "name": "stdlib",
+          "version": "v1.17.3"
+        }
+      ],
+      "source": "https://pkg.go.dev/vuln/GO-2022-0533",
+      "reason": "GO-2022-0533 limits it to windows, and the image is built for Linux."
+    },
+    {
+      "id": "CVE-2022-30580",
+      "aliases": [
+        "GO-2022-0532"
+      ],
+      "label": "false positive",
+      "packages": [
+        {
+          "name": "stdlib",
+          "version": "v1.17.3"
+        }
+      ],
+      "source": "https://pkg.go.dev/vuln/GO-2022-0532",
+      "reason": "GO-2022-0532 limits it to windows, and the image is built for Linux."
+    },
+    {
+      "id": "CVE-2022-30629",
+      "aliases": [
+        "GO-2022-0531"
+      ],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "stdlib",
+          "version": "go1.17.3"
+        },
+        {
+          "name": "stdlib",
+          "version": "v1.17.3"
+        }
+      ],
+      "source": "https://pkg.go.dev/vuln/GO-2022-0531",
+      "reason": "GO-2022-0531 lists version v1.17.3 of stdlib as affected, and 1.17.11 as fixed. The program holds crypto/tls.serverHandshakeStateTLS13.sendSessionTickets."
+    },
+    {
+      "id": "CVE-2022-30630",
+      "aliases": [
+        "GO-2022-0527"
+      ],
+      "label": "false positive",
+      "packages": [
+        {
+          "name": "stdlib",
+          "version": "v1.17.3"
+        }
+      ],
+      "source": "https://pkg.go.dev/vuln/GO-2022-0527",
+      "reason": "GO-2022-0527 limits it to functions of io/fs, and the program holds none of them."
+    },
+    {
+      "id": "CVE-2022-30631",
+      "aliases": [
+        "GO-2022-0524"
+      ],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "stdlib",
+          "version": "go1.17.3"
+        },
+        {
+          "name": "stdlib",
+          "version": "v1.17.3"
+        }
+      ],
+      "source": "https://pkg.go.dev/vuln/GO-2022-0524",
+      "reason": "GO-2022-0524 lists version v1.17.3 of stdlib as affected, and 1.17.12 as fixed. The program holds compress/gzip.Reader.Read."
+    },
+    {
+      "id": "CVE-2022-30632",
+      "aliases": [
+        "GO-2022-0522"
+      ],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "stdlib",
+          "version": "go1.17.3"
+        },
+        {
+          "name": "stdlib",
+          "version": "v1.17.3"
+        }
+      ],
+      "source": "https://pkg.go.dev/vuln/GO-2022-0522",
+      "reason": "GO-2022-0522 lists version v1.17.3 of stdlib as affected, and 1.17.12 as fixed. The program holds path/filepath.Glob."
+    },
+    {
+      "id": "CVE-2022-30633",
+      "aliases": [
+        "GO-2022-0523"
+      ],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "stdlib",
+          "version": "go1.17.3"
+        },
+        {
+          "name": "stdlib",
+          "version": "v1.17.3"
+        }
+      ],
+      "source": "https://pkg.go.dev/vuln/GO-2022-0523",
+      "reason": "GO-2022-0523 lists version v1.17.3 of stdlib as affected, and 1.17.12 as fixed. The program holds encoding/xml.Decoder.DecodeElement."
+    },
+    {
+      "id": "CVE-2022-30634",
+      "aliases": [
+        "GO-2022-0477"
+      ],
+      "label": "false positive",
+      "packages": [
+        {
+          "name": "stdlib",
+          "version": "go1.17.3"
+        },
+        {
+          "name": "stdlib",
+          "version": "v1.17.3"
+        }
+      ],
+      "source": "https://pkg.go.dev/vuln/GO-2022-0477",
+      "reason": "GO-2022-0477 limits it to windows, and the image is built for Linux."
+    },
+    {
+      "id": "CVE-2022-30635",
+      "aliases": [
+        "GO-2022-0526"
+      ],
+      "label": "false positive",
+      "packages": [
+        {
+          "name": "stdlib",
+          "version": "v1.17.3"
+        }
+      ],
+      "source": "https://pkg.go.dev/vuln/GO-2022-0526",
+      "reason": "GO-2022-0526 limits it to functions of encoding/gob, and the program holds none of them."
+    },
+    {
+      "id": "CVE-2022-30636",
+      "aliases": [
+        "GO-2024-2961"
+      ],
+      "label": "false positive",
+      "packages": [
+        {
+          "name": "golang.org/x/crypto",
+          "version": "v0.0.0-20210616213533-5ff15b29337e"
+        }
+      ],
+      "source": "https://pkg.go.dev/vuln/GO-2024-2961",
+      "reason": "GO-2024-2961 limits it to windows, and the image is built for Linux."
+    },
+    {
+      "id": "CVE-2022-32148",
+      "aliases": [
+        "GO-2022-0520"
+      ],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "stdlib",
+          "version": "go1.17.3"
+        },
+        {
+          "name": "stdlib",
+          "version": "v1.17.3"
+        }
+      ],
+      "source": "https://pkg.go.dev/vuln/GO-2022-0520",
+      "reason": "GO-2022-0520 lists version v1.17.3 of stdlib as affected, and 1.17.12 as fixed. The program holds net/http.Header.Clone."
+    },
+    {
+      "id": "CVE-2022-32149",
+      "aliases": [
+        "GHSA-69ch-w2m2-3vjp",
+        "GO-2022-1059"
+      ],
+      "label": "false positive",
+      "packages": [
+        {
+          "name": "golang.org/x/text",
+          "version": "v0.3.6"
+        }
+      ],
+      "source": "https://pkg.go.dev/vuln/GO-2022-1059",
+      "reason": "GO-2022-1059 limits it to functions of golang.org/x/text/language, and the program holds none of them."
+    },
+    {
+      "id": "CVE-2022-32189",
+      "aliases": [
+        "GO-2022-0537"
+      ],
+      "label": "false positive",
+      "packages": [
+        {
+          "name": "stdlib",
+          "version": "v1.17.3"
+        }
+      ],
+      "source": "https://pkg.go.dev/vuln/GO-2022-0537",
+      "reason": "GO-2022-0537 limits it to functions of math/big, and the program holds none of them."
+    },
+    {
+      "id": "CVE-2022-41715",
+      "aliases": [
+        "GO-2022-1039"
+      ],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "stdlib",
+          "version": "go1.17.3"
+        },
+        {
+          "name": "stdlib",
+          "version": "v1.17.3"
+        }
+      ],
+      "source": "https://pkg.go.dev/vuln/GO-2022-1039",
+      "reason": "GO-2022-1039 lists version v1.17.3 of stdlib as affected, and 1.18.7 as fixed. The program holds regexp/syntax.Parse."
+    },
+    {
+      "id": "CVE-2022-41716",
+      "aliases": [
+        "GO-2022-1095"
+      ],
+      "label": "false positive",
+      "packages": [
+        {
+          "name": "stdlib",
+          "version": "v1.17.3"
+        }
+      ],
+      "source": "https://pkg.go.dev/vuln/GO-2022-1095",
+      "reason": "GO-2022-1095 limits it to windows, and the image is built for Linux."
+    },
+    {
+      "id": "CVE-2022-41717",
+      "aliases": [
+        "GHSA-xrjj-mj9h-534m",
+        "GO-2022-1144"
+      ],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "golang.org/x/net",
+          "version": "v0.0.0-20210525063256-abc453219eb5"
+        },
+        {
+          "name": "stdlib",
+          "version": "go1.17.3"
+        },
+        {
+          "name": "stdlib",
+          "version": "v1.17.3"
+        }
+      ],
+      "source": "https://pkg.go.dev/vuln/GO-2022-1144",
+      "reason": "GO-2022-1144 lists version v0.0.0-20210525063256-abc453219eb5 of golang.org/x/net as affected, and 0.4.0 as fixed. GO-2022-1144 lists version v1.17.3 of stdlib as affected, and 1.18.9 as fixed. The program holds net/http.Server.ListenAndServe."
+    },
+    {
+      "id": "CVE-2022-41720",
+      "aliases": [
+        "GO-2022-1143"
+      ],
+      "label": "false positive",
+      "packages": [
+        {
+          "name": "stdlib",
+          "version": "v1.17.3"
+        }
+      ],
+      "source": "https://pkg.go.dev/vuln/GO-2022-1143",
+      "reason": "GO-2022-1143 limits it to windows, and the image is built for Linux."
+    },
+    {
+      "id": "CVE-2022-41722",
+      "aliases": [
+        "GO-2023-1568"
+      ],
+      "label": "false positive",
+      "packages": [
+        {
+          "name": "stdlib",
+          "version": "go1.17.3"
+        },
+        {
+          "name": "stdlib",
+          "version": "v1.17.3"
+        }
+      ],
+      "source": "https://pkg.go.dev/vuln/GO-2023-1568",
+      "reason": "GO-2023-1568 limits it to windows, and the image is built for Linux."
+    },
+    {
+      "id": "CVE-2022-41723",
+      "aliases": [
+        "GHSA-vvpx-j8f3-3w6h",
+        "GO-2023-1571"
+      ],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "golang.org/x/net",
+          "version": "v0.0.0-20210525063256-abc453219eb5"
+        },
+        {
+          "name": "stdlib",
+          "version": "go1.17.3"
+        },
+        {
+          "name": "stdlib",
+          "version": "v1.17.3"
+        }
+      ],
+      "source": "https://pkg.go.dev/vuln/GO-2023-1571",
+      "reason": "GO-2023-1571 lists version v0.0.0-20210525063256-abc453219eb5 of golang.org/x/net as affected, and 0.7.0 as fixed. GO-2023-1571 lists version v1.17.3 of stdlib as affected, and 1.19.6 as fixed. The program holds net/http.Client.Do."
+    },
+    {
+      "id": "CVE-2022-41724",
+      "aliases": [
+        "GO-2023-1570"
+      ],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "stdlib",
+          "version": "go1.17.3"
+        },
+        {
+          "name": "stdlib",
+          "version": "v1.17.3"
+        }
+      ],
+      "source": "https://pkg.go.dev/vuln/GO-2023-1570",
+      "reason": "GO-2023-1570 lists version v1.17.3 of stdlib as affected, and 1.19.6 as fixed. The program holds crypto/tls.Conn.Handshake."
+    },
+    {
+      "id": "CVE-2022-41725",
+      "aliases": [
+        "GO-2023-1569"
+      ],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "stdlib",
+          "version": "go1.17.3"
+        },
+        {
+          "name": "stdlib",
+          "version": "v1.17.3"
+        }
+      ],
+      "source": "https://pkg.go.dev/vuln/GO-2023-1569",
+      "reason": "GO-2023-1569 lists version v1.17.3 of stdlib as affected, and 1.19.6 as fixed. The program holds mime/multipart.Reader.ReadForm."
+    },
+    {
+      "id": "CVE-2022-46146",
+      "aliases": [
+        "GHSA-7rg2-cxvp-9p7p",
+        "GO-2022-1130"
+      ],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "github.com/prometheus/exporter-toolkit",
+          "version": "v0.7.0"
+        }
+      ],
+      "source": "https://pkg.go.dev/vuln/GO-2022-1130",
+      "reason": "GO-2022-1130 lists version v0.7.0 of github.com/prometheus/exporter-toolkit as affected, and 0.7.2 as fixed. The program holds github.com/prometheus/exporter-toolkit/web.ListenAndServe."
+    },
+    {
+      "id": "CVE-2022-48174",
+      "aliases": [],
+      "label": "undetermined",
+      "packages": [
+        {
+          "name": "busybox",
+          "version": "1.33.1"
+        }
+      ],
+      "source": "https://nvd.nist.gov/vuln/detail/CVE-2022-48174",
+      "reason": "No advisory covers this build of BusyBox, whose enabled features are not known."
+    },
+    {
+      "id": "CVE-2023-3978",
+      "aliases": [
+        "GHSA-2wrh-6pvc-2jm9",
+        "GO-2023-1988"
+      ],
+      "label": "false positive",
+      "packages": [
+        {
+          "name": "golang.org/x/net",
+          "version": "v0.0.0-20210525063256-abc453219eb5"
+        }
+      ],
+      "source": "https://pkg.go.dev/vuln/GO-2023-1988",
+      "reason": "GO-2023-1988 limits it to functions of golang.org/x/net/html, and the program holds none of them."
+    },
+    {
+      "id": "CVE-2023-24532",
+      "aliases": [
+        "GO-2023-1621"
+      ],
+      "label": "false positive",
+      "packages": [
+        {
+          "name": "stdlib",
+          "version": "v1.17.3"
+        }
+      ],
+      "source": "https://pkg.go.dev/vuln/GO-2023-1621",
+      "reason": "GO-2023-1621 limits it to functions of crypto/internal/nistec, and the program holds none of them."
+    },
+    {
+      "id": "CVE-2023-24534",
+      "aliases": [
+        "GO-2023-1704"
+      ],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "stdlib",
+          "version": "go1.17.3"
+        },
+        {
+          "name": "stdlib",
+          "version": "v1.17.3"
+        }
+      ],
+      "source": "https://pkg.go.dev/vuln/GO-2023-1704",
+      "reason": "GO-2023-1704 lists version v1.17.3 of stdlib as affected, and 1.19.8 as fixed. The program holds net/textproto.Reader.ReadMIMEHeader."
+    },
+    {
+      "id": "CVE-2023-24536",
+      "aliases": [
+        "GO-2023-1705"
+      ],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "stdlib",
+          "version": "go1.17.3"
+        },
+        {
+          "name": "stdlib",
+          "version": "v1.17.3"
+        }
+      ],
+      "source": "https://pkg.go.dev/vuln/GO-2023-1705",
+      "reason": "GO-2023-1705 lists version v1.17.3 of stdlib as affected, and 1.19.8 as fixed. The program holds mime/multipart.Part.populateHeaders."
+    },
+    {
+      "id": "CVE-2023-24537",
+      "aliases": [
+        "GO-2023-1702"
+      ],
+      "label": "false positive",
+      "packages": [
+        {
+          "name": "stdlib",
+          "version": "v1.17.3"
+        }
+      ],
+      "source": "https://pkg.go.dev/vuln/GO-2023-1702",
+      "reason": "GO-2023-1702 limits it to functions of go/scanner, and the program holds none of them."
+    },
+    {
+      "id": "CVE-2023-24538",
+      "aliases": [
+        "GO-2023-1703"
+      ],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "stdlib",
+          "version": "go1.17.3"
+        },
+        {
+          "name": "stdlib",
+          "version": "v1.17.3"
+        }
+      ],
+      "source": "https://pkg.go.dev/vuln/GO-2023-1703",
+      "reason": "GO-2023-1703 lists version v1.17.3 of stdlib as affected, and 1.19.8 as fixed. The program holds html/template.Template.Execute."
+    },
+    {
+      "id": "CVE-2023-24539",
+      "aliases": [
+        "GO-2023-1751"
+      ],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "stdlib",
+          "version": "go1.17.3"
+        },
+        {
+          "name": "stdlib",
+          "version": "v1.17.3"
+        }
+      ],
+      "source": "https://pkg.go.dev/vuln/GO-2023-1751",
+      "reason": "GO-2023-1751 lists version v1.17.3 of stdlib as affected, and 1.19.9 as fixed. The program holds html/template.Template.Execute."
+    },
+    {
+      "id": "CVE-2023-24540",
+      "aliases": [
+        "GO-2023-1752"
+      ],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "stdlib",
+          "version": "go1.17.3"
+        },
+        {
+          "name": "stdlib",
+          "version": "v1.17.3"
+        }
+      ],
+      "source": "https://pkg.go.dev/vuln/GO-2023-1752",
+      "reason": "GO-2023-1752 lists version v1.17.3 of stdlib as affected, and 1.19.9 as fixed. The program holds html/template.Template.Execute."
+    },
+    {
+      "id": "CVE-2023-29400",
+      "aliases": [
+        "GO-2023-1753"
+      ],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "stdlib",
+          "version": "go1.17.3"
+        },
+        {
+          "name": "stdlib",
+          "version": "v1.17.3"
+        }
+      ],
+      "source": "https://pkg.go.dev/vuln/GO-2023-1753",
+      "reason": "GO-2023-1753 lists version v1.17.3 of stdlib as affected, and 1.19.9 as fixed. The program holds html/template.Template.Execute."
+    },
+    {
+      "id": "CVE-2023-29403",
+      "aliases": [
+        "GO-2023-1840"
+      ],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "stdlib",
+          "version": "go1.17.3"
+        },
+        {
+          "name": "stdlib",
+          "version": "v1.17.3"
+        }
+      ],
+      "source": "https://pkg.go.dev/vuln/GO-2023-1840",
+      "reason": "GO-2023-1840 lists version v1.17.3 of stdlib as affected, and 1.19.10 as fixed. The program holds runtime."
+    },
+    {
+      "id": "CVE-2023-29406",
+      "aliases": [
+        "GO-2023-1878"
+      ],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "stdlib",
+          "version": "go1.17.3"
+        },
+        {
+          "name": "stdlib",
+          "version": "v1.17.3"
+        }
+      ],
+      "source": "https://pkg.go.dev/vuln/GO-2023-1878",
+      "reason": "GO-2023-1878 lists version v1.17.3 of stdlib as affected, and 1.19.11 as fixed. The program holds net/http.Client.Do."
+    },
+    {
+      "id": "CVE-2023-29409",
+      "aliases": [
+        "GO-2023-1987"
+      ],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "stdlib",
+          "version": "go1.17.3"
+        },
+        {
+          "name": "stdlib",
+          "version": "v1.17.3"
+        }
+      ],
+      "source": "https://pkg.go.dev/vuln/GO-2023-1987",
+      "reason": "GO-2023-1987 lists version v1.17.3 of stdlib as affected, and 1.19.12 as fixed. The program holds crypto/tls.Conn.Handshake."
+    },
+    {
+      "id": "CVE-2023-39318",
+      "aliases": [
+        "GO-2023-2041"
+      ],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "stdlib",
+          "version": "go1.17.3"
+        },
+        {
+          "name": "stdlib",
+          "version": "v1.17.3"
+        }
+      ],
+      "source": "https://pkg.go.dev/vuln/GO-2023-2041",
+      "reason": "GO-2023-2041 lists version v1.17.3 of stdlib as affected, and 1.20.8 as fixed. The program holds html/template.Template.Execute."
+    },
+    {
+      "id": "CVE-2023-39319",
+      "aliases": [
+        "GO-2023-2043"
+      ],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "stdlib",
+          "version": "go1.17.3"
+        },
+        {
+          "name": "stdlib",
+          "version": "v1.17.3"
+        }
+      ],
+      "source": "https://pkg.go.dev/vuln/GO-2023-2043",
+      "reason": "GO-2023-2043 lists version v1.17.3 of stdlib as affected, and 1.20.8 as fixed. The program holds html/template.Template.Execute."
+    },
+    {
+      "id": "CVE-2023-39325",
+      "aliases": [
+        "GHSA-4374-p667-p6c8",
+        "GO-2023-2102"
+      ],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "golang.org/x/net",
+          "version": "v0.0.0-20210525063256-abc453219eb5"
+        },
+        {
+          "name": "stdlib",
+          "version": "go1.17.3"
+        },
+        {
+          "name": "stdlib",
+          "version": "v1.17.3"
+        }
+      ],
+      "source": "https://pkg.go.dev/vuln/GO-2023-2102",
+      "reason": "GO-2023-2102 lists version v0.0.0-20210525063256-abc453219eb5 of golang.org/x/net as affected, and 0.17.0 as fixed. GO-2023-2102 lists version v1.17.3 of stdlib as affected, and 1.20.10 as fixed. The program holds net/http.Server.ListenAndServe."
+    },
+    {
+      "id": "CVE-2023-39326",
+      "aliases": [
+        "GO-2023-2382"
+      ],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "stdlib",
+          "version": "go1.17.3"
+        },
+        {
+          "name": "stdlib",
+          "version": "v1.17.3"
+        }
+      ],
+      "source": "https://pkg.go.dev/vuln/GO-2023-2382",
+      "reason": "GO-2023-2382 lists version v1.17.3 of stdlib as affected, and 1.20.12 as fixed. The program holds net/http/internal.chunkedReader.Read."
+    },
+    {
+      "id": "CVE-2023-44487",
+      "aliases": [
+        "GHSA-qppj-fm5r-hxr3"
+      ],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "golang.org/x/net",
+          "version": "v0.0.0-20210525063256-abc453219eb5"
+        }
+      ],
+      "source": "https://github.com/advisories/GHSA-qppj-fm5r-hxr3",
+      "reason": "GitHub lists golang.org/x/net before 0.17.0 as affected, and the program holds a version of 2021."
+    },
+    {
+      "id": "CVE-2023-45283",
+      "aliases": [
+        "GO-2023-2185"
+      ],
+      "label": "false positive",
+      "packages": [
+        {
+          "name": "stdlib",
+          "version": "go1.17.3"
+        },
+        {
+          "name": "stdlib",
+          "version": "v1.17.3"
+        }
+      ],
+      "source": "https://pkg.go.dev/vuln/GO-2023-2185",
+      "reason": "GO-2023-2185 limits it to windows, and the image is built for Linux."
+    },
+    {
+      "id": "CVE-2023-45284",
+      "aliases": [
+        "GO-2023-2186"
+      ],
+      "label": "false positive",
+      "packages": [
+        {
+          "name": "stdlib",
+          "version": "v1.17.3"
+        }
+      ],
+      "source": "https://pkg.go.dev/vuln/GO-2023-2186",
+      "reason": "GO-2023-2186 limits it to functions of path/filepath, and the program holds none of them."
+    },
+    {
+      "id": "CVE-2023-45287",
+      "aliases": [
+        "GO-2023-2375"
+      ],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "stdlib",
+          "version": "go1.17.3"
+        },
+        {
+          "name": "stdlib",
+          "version": "v1.17.3"
+        }
+      ],
+      "source": "https://pkg.go.dev/vuln/GO-2023-2375",
+      "reason": "GO-2023-2375 lists version v1.17.3 of stdlib as affected, and 1.20.0 as fixed. The program holds crypto/tls.Conn.Handshake."
+    },
+    {
+      "id": "CVE-2023-45288",
+      "aliases": [
+        "GHSA-4v7x-pqxf-cx7m",
+        "GO-2024-2687"
+      ],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "golang.org/x/net",
+          "version": "v0.0.0-20210525063256-abc453219eb5"
+        },
+        {
+          "name": "stdlib",
+          "version": "go1.17.3"
+        },
+        {
+          "name": "stdlib",
+          "version": "v1.17.3"
+        }
+      ],
+      "source": "https://pkg.go.dev/vuln/GO-2024-2687",
+      "reason": "GO-2024-2687 lists version v0.0.0-20210525063256-abc453219eb5 of golang.org/x/net as affected, and 0.23.0 as fixed. GO-2024-2687 lists version v1.17.3 of stdlib as affected, and 1.21.9 as fixed. The program holds net/http.CanonicalHeaderKey."
+    },
+    {
+      "id": "CVE-2023-45289",
+      "aliases": [
+        "GO-2024-2600"
+      ],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "stdlib",
+          "version": "go1.17.3"
+        },
+        {
+          "name": "stdlib",
+          "version": "v1.17.3"
+        }
+      ],
+      "source": "https://pkg.go.dev/vuln/GO-2024-2600",
+      "reason": "GO-2024-2600 lists version v1.17.3 of stdlib as affected, and 1.21.8 as fixed. The program holds net/http.Client.Do."
+    },
+    {
+      "id": "CVE-2023-45290",
+      "aliases": [
+        "GO-2024-2599"
+      ],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "stdlib",
+          "version": "go1.17.3"
+        },
+        {
+          "name": "stdlib",
+          "version": "v1.17.3"
+        }
+      ],
+      "source": "https://pkg.go.dev/vuln/GO-2024-2599",
+      "reason": "GO-2024-2599 lists version v1.17.3 of stdlib as affected, and 1.21.8 as fixed. The program holds net/textproto.Reader.ReadCodeLine."
+    },
+    {
+      "id": "CVE-2023-48795",
+      "aliases": [
+        "GHSA-45x7-px36-x8w8",
+        "GO-2023-2402"
+      ],
+      "label": "false positive",
+      "packages": [
+        {
+          "name": "golang.org/x/crypto",
+          "version": "v0.0.0-20210616213533-5ff15b29337e"
+        }
+      ],
+      "source": "https://pkg.go.dev/vuln/GO-2023-2402",
+      "reason": "GO-2023-2402 limits it to functions of golang.org/x/crypto/ssh, and the program holds none of them."
+    },
+    {
+      "id": "CVE-2024-24783",
+      "aliases": [
+        "GO-2024-2598"
+      ],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "stdlib",
+          "version": "go1.17.3"
+        },
+        {
+          "name": "stdlib",
+          "version": "v1.17.3"
+        }
+      ],
+      "source": "https://pkg.go.dev/vuln/GO-2024-2598",
+      "reason": "GO-2024-2598 lists version v1.17.3 of stdlib as affected, and 1.21.8 as fixed. The program holds crypto/x509.Certificate.Verify."
+    },
+    {
+      "id": "CVE-2024-24784",
+      "aliases": [
+        "GO-2024-2609"
+      ],
+      "label": "false positive",
+      "packages": [
+        {
+          "name": "stdlib",
+          "version": "v1.17.3"
+        }
+      ],
+      "source": "https://pkg.go.dev/vuln/GO-2024-2609",
+      "reason": "GO-2024-2609 limits it to functions of net/mail, and the program holds none of them."
+    },
+    {
+      "id": "CVE-2024-24785",
+      "aliases": [
+        "GO-2024-2610"
+      ],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "stdlib",
+          "version": "go1.17.3"
+        },
+        {
+          "name": "stdlib",
+          "version": "v1.17.3"
+        }
+      ],
+      "source": "https://pkg.go.dev/vuln/GO-2024-2610",
+      "reason": "GO-2024-2610 lists version v1.17.3 of stdlib as affected, and 1.21.8 as fixed. The program holds html/template.Template.Execute."
+    },
+    {
+      "id": "CVE-2024-24786",
+      "aliases": [
+        "GHSA-8r3f-844c-mc37",
+        "GO-2024-2611"
+      ],
+      "label": "false positive",
+      "packages": [
+        {
+          "name": "google.golang.org/protobuf",
+          "version": "v1.26.0-rc.1"
+        }
+      ],
+      "source": "https://pkg.go.dev/vuln/GO-2024-2611",
+      "reason": "GO-2024-2611 limits it to functions of google.golang.org/protobuf/encoding/protojson, google.golang.org/protobuf/internal/encoding/json, and the program holds none of them."
+    },
+    {
+      "id": "CVE-2024-24789",
+      "aliases": [
+        "GO-2024-2888"
+      ],
+      "label": "false positive",
+      "packages": [
+        {
+          "name": "stdlib",
+          "version": "v1.17.3"
+        }
+      ],
+      "source": "https://pkg.go.dev/vuln/GO-2024-2888",
+      "reason": "GO-2024-2888 limits it to functions of archive/zip, and the program holds none of them."
+    },
+    {
+      "id": "CVE-2024-24790",
+      "aliases": [
+        "GO-2024-2887"
+      ],
+      "label": "false positive",
+      "packages": [
+        {
+          "name": "stdlib",
+          "version": "v1.17.3"
+        }
+      ],
+      "source": "https://pkg.go.dev/vuln/GO-2024-2887",
+      "reason": "GO-2024-2887 limits it to functions of net/netip, and the program holds none of them."
+    },
+    {
+      "id": "CVE-2024-24791",
+      "aliases": [
+        "GO-2024-2963"
+      ],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "stdlib",
+          "version": "go1.17.3"
+        },
+        {
+          "name": "stdlib",
+          "version": "v1.17.3"
+        }
+      ],
+      "source": "https://pkg.go.dev/vuln/GO-2024-2963",
+      "reason": "GO-2024-2963 lists version v1.17.3 of stdlib as affected, and 1.21.12 as fixed. The program holds net/http.Client.Do."
+    },
+    {
+      "id": "CVE-2024-34155",
+      "aliases": [
+        "GO-2024-3105"
+      ],
+      "label": "false positive",
+      "packages": [
+        {
+          "name": "stdlib",
+          "version": "v1.17.3"
+        }
+      ],
+      "source": "https://pkg.go.dev/vuln/GO-2024-3105",
+      "reason": "GO-2024-3105 limits it to functions of go/parser, and the program holds none of them."
+    },
+    {
+      "id": "CVE-2024-34156",
+      "aliases": [
+        "GO-2024-3106"
+      ],
+      "label": "false positive",
+      "packages": [
+        {
+          "name": "stdlib",
+          "version": "v1.17.3"
+        }
+      ],
+      "source": "https://pkg.go.dev/vuln/GO-2024-3106",
+      "reason": "GO-2024-3106 limits it to functions of encoding/gob, and the program holds none of them."
+    },
+    {
+      "id": "CVE-2024-34158",
+      "aliases": [
+        "GO-2024-3107"
+      ],
+      "label": "false positive",
+      "packages": [
+        {
+          "name": "stdlib",
+          "version": "v1.17.3"
+        }
+      ],
+      "source": "https://pkg.go.dev/vuln/GO-2024-3107",
+      "reason": "GO-2024-3107 limits it to functions of go/build/constraint, and the program holds none of them."
+    },
+    {
+      "id": "CVE-2024-45336",
+      "aliases": [
+        "GO-2025-3420"
+      ],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "stdlib",
+          "version": "go1.17.3"
+        },
+        {
+          "name": "stdlib",
+          "version": "v1.17.3"
+        }
+      ],
+      "source": "https://pkg.go.dev/vuln/GO-2025-3420",
+      "reason": "GO-2025-3420 lists version v1.17.3 of stdlib as affected, and 1.22.11 as fixed. The program holds net/http.Client.Do."
+    },
+    {
+      "id": "CVE-2024-45337",
+      "aliases": [
+        "GHSA-v778-237x-gjrc",
+        "GO-2024-3321"
+      ],
+      "label": "false positive",
+      "packages": [
+        {
+          "name": "golang.org/x/crypto",
+          "version": "v0.0.0-20210616213533-5ff15b29337e"
+        }
+      ],
+      "source": "https://pkg.go.dev/vuln/GO-2024-3321",
+      "reason": "GO-2024-3321 limits it to functions of golang.org/x/crypto/ssh, and the program holds none of them."
+    },
+    {
+      "id": "CVE-2024-45338",
+      "aliases": [
+        "GHSA-w32m-9786-jp63",
+        "GO-2024-3333"
+      ],
+      "label": "false positive",
+      "packages": [
+        {
+          "name": "golang.org/x/net",
+          "version": "v0.0.0-20210525063256-abc453219eb5"
+        }
+      ],
+      "source": "https://pkg.go.dev/vuln/GO-2024-3333",
+      "reason": "GO-2024-3333 limits it to functions of golang.org/x/net/html, and the program holds none of them."
+    },
+    {
+      "id": "CVE-2024-45341",
+      "aliases": [
+        "GO-2025-3373"
+      ],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "stdlib",
+          "version": "go1.17.3"
+        },
+        {
+          "name": "stdlib",
+          "version": "v1.17.3"
+        }
+      ],
+      "source": "https://pkg.go.dev/vuln/GO-2025-3373",
+      "reason": "GO-2025-3373 lists version v1.17.3 of stdlib as affected, and 1.22.11 as fixed. The program holds crypto/x509.CertPool.AppendCertsFromPEM."
+    },
+    {
+      "id": "CVE-2024-58251",
+      "aliases": [],
+      "label": "undetermined",
+      "packages": [
+        {
+          "name": "busybox",
+          "version": "1.33.1"
+        }
+      ],
+      "source": "https://nvd.nist.gov/vuln/detail/CVE-2024-58251",
+      "reason": "No advisory covers this build of BusyBox, whose enabled features are not known."
+    },
+    {
+      "id": "CVE-2025-0913",
+      "aliases": [
+        "GO-2025-3750"
+      ],
+      "label": "false positive",
+      "packages": [
+        {
+          "name": "stdlib",
+          "version": "go1.17.3"
+        },
+        {
+          "name": "stdlib",
+          "version": "v1.17.3"
+        }
+      ],
+      "source": "https://pkg.go.dev/vuln/GO-2025-3750",
+      "reason": "GO-2025-3750 limits it to windows, and the image is built for Linux."
+    },
+    {
+      "id": "CVE-2025-4673",
+      "aliases": [
+        "GO-2025-3751"
+      ],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "stdlib",
+          "version": "go1.17.3"
+        },
+        {
+          "name": "stdlib",
+          "version": "v1.17.3"
+        }
+      ],
+      "source": "https://pkg.go.dev/vuln/GO-2025-3751",
+      "reason": "GO-2025-3751 lists version v1.17.3 of stdlib as affected, and 1.23.10 as fixed. The program holds net/http.Client.Do."
+    },
+    {
+      "id": "CVE-2025-22866",
+      "aliases": [
+        "GO-2025-3447"
+      ],
+      "label": "false positive",
+      "packages": [
+        {
+          "name": "stdlib",
+          "version": "v1.17.3"
+        }
+      ],
+      "source": "https://pkg.go.dev/vuln/GO-2025-3447",
+      "reason": "GO-2025-3447 limits it to ppc64le, and the image is built for amd64."
+    },
+    {
+      "id": "CVE-2025-22868",
+      "aliases": [
+        "GO-2025-3488"
+      ],
+      "label": "false positive",
+      "packages": [
+        {
+          "name": "golang.org/x/oauth2",
+          "version": "v0.0.0-20210514164344-f6687ab2804c"
+        }
+      ],
+      "source": "https://pkg.go.dev/vuln/GO-2025-3488",
+      "reason": "GO-2025-3488 limits it to functions of golang.org/x/oauth2/jws, and the program holds none of them."
+    },
+    {
+      "id": "CVE-2025-22869",
+      "aliases": [
+        "GO-2025-3487"
+      ],
+      "label": "false positive",
+      "packages": [
+        {
+          "name": "golang.org/x/crypto",
+          "version": "v0.0.0-20210616213533-5ff15b29337e"
+        }
+      ],
+      "source": "https://pkg.go.dev/vuln/GO-2025-3487",
+      "reason": "GO-2025-3487 limits it to functions of golang.org/x/crypto/ssh, and the program holds none of them."
+    },
+    {
+      "id": "CVE-2025-22870",
+      "aliases": [
+        "GHSA-qxp5-gwg8-xv66",
+        "GO-2025-3503"
+      ],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "golang.org/x/net",
+          "version": "v0.0.0-20210525063256-abc453219eb5"
+        },
+        {
+          "name": "stdlib",
+          "version": "go1.17.3"
+        },
+        {
+          "name": "stdlib",
+          "version": "v1.17.3"
+        }
+      ],
+      "source": "https://pkg.go.dev/vuln/GO-2025-3503",
+      "reason": "GO-2025-3503 lists version v0.0.0-20210525063256-abc453219eb5 of golang.org/x/net as affected, and 0.36.0 as fixed. GO-2025-3503 lists version v1.17.3 of stdlib as affected, and 1.23.7 as fixed. The program holds net/http.ProxyFromEnvironment."
+    },
+    {
+      "id": "CVE-2025-22871",
+      "aliases": [
+        "GO-2025-3563"
+      ],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "stdlib",
+          "version": "go1.17.3"
+        },
+        {
+          "name": "stdlib",
+          "version": "v1.17.3"
+        }
+      ],
+      "source": "https://pkg.go.dev/vuln/GO-2025-3563",
+      "reason": "GO-2025-3563 lists version v1.17.3 of stdlib as affected, and 1.23.8 as fixed. The program holds net/http/internal.chunkedReader.Read."
+    },
+    {
+      "id": "CVE-2025-22872",
+      "aliases": [
+        "GO-2025-3595"
+      ],
+      "label": "false positive",
+      "packages": [
+        {
+          "name": "golang.org/x/net",
+          "version": "v0.0.0-20210525063256-abc453219eb5"
+        }
+      ],
+      "source": "https://pkg.go.dev/vuln/GO-2025-3595",
+      "reason": "GO-2025-3595 limits it to functions of golang.org/x/net/html, and the program holds none of them."
+    },
+    {
+      "id": "CVE-2025-22873",
+      "aliases": [
+        "GO-2026-4403"
+      ],
+      "label": "false positive",
+      "packages": [
+        {
+          "name": "stdlib",
+          "version": "v1.17.3"
+        }
+      ],
+      "source": "https://pkg.go.dev/vuln/GO-2026-4403",
+      "reason": "GO-2026-4403 limits it to functions of os, and the program holds none of them."
+    },
+    {
+      "id": "CVE-2025-46394",
+      "aliases": [],
+      "label": "undetermined",
+      "packages": [
+        {
+          "name": "busybox",
+          "version": "1.33.1"
+        }
+      ],
+      "source": "https://nvd.nist.gov/vuln/detail/CVE-2025-46394",
+      "reason": "No advisory covers this build of BusyBox, whose enabled features are not known."
+    },
+    {
+      "id": "CVE-2025-47906",
+      "aliases": [
+        "GO-2025-3956"
+      ],
+      "label": "false positive",
+      "packages": [
+        {
+          "name": "stdlib",
+          "version": "v1.17.3"
+        }
+      ],
+      "source": "https://pkg.go.dev/vuln/GO-2025-3956",
+      "reason": "GO-2025-3956 limits it to functions of os/exec, and the program holds none of them."
+    },
+    {
+      "id": "CVE-2025-47907",
+      "aliases": [
+        "GO-2025-3849"
+      ],
+      "label": "false positive",
+      "packages": [
+        {
+          "name": "stdlib",
+          "version": "v1.17.3"
+        }
+      ],
+      "source": "https://pkg.go.dev/vuln/GO-2025-3849",
+      "reason": "GO-2025-3849 limits it to functions of database/sql, and the program holds none of them."
+    },
+    {
+      "id": "CVE-2025-47911",
+      "aliases": [
+        "GO-2026-4440"
+      ],
+      "label": "false positive",
+      "packages": [
+        {
+          "name": "golang.org/x/net",
+          "version": "v0.0.0-20210525063256-abc453219eb5"
+        }
+      ],
+      "source": "https://pkg.go.dev/vuln/GO-2026-4440",
+      "reason": "GO-2026-4440 limits it to functions of golang.org/x/net/html, and the program holds none of them."
+    },
+    {
+      "id": "CVE-2025-47912",
+      "aliases": [
+        "GO-2025-4010"
+      ],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "stdlib",
+          "version": "go1.17.3"
+        },
+        {
+          "name": "stdlib",
+          "version": "v1.17.3"
+        }
+      ],
+      "source": "https://pkg.go.dev/vuln/GO-2025-4010",
+      "reason": "GO-2025-4010 lists version v1.17.3 of stdlib as affected, and 1.24.8 as fixed. The program holds net/url.Parse."
+    },
+    {
+      "id": "CVE-2025-47913",
+      "aliases": [
+        "GO-2025-4116"
+      ],
+      "label": "false positive",
+      "packages": [
+        {
+          "name": "golang.org/x/crypto",
+          "version": "v0.0.0-20210616213533-5ff15b29337e"
+        }
+      ],
+      "source": "https://pkg.go.dev/vuln/GO-2025-4116",
+      "reason": "GO-2025-4116 limits it to functions of golang.org/x/crypto/ssh/agent, and the program holds none of them."
+    },
+    {
+      "id": "CVE-2025-47914",
+      "aliases": [
+        "GHSA-f6x5-jh6r-wrfv",
+        "GO-2025-4135"
+      ],
+      "label": "false positive",
+      "packages": [
+        {
+          "name": "golang.org/x/crypto",
+          "version": "v0.0.0-20210616213533-5ff15b29337e"
+        }
+      ],
+      "source": "https://pkg.go.dev/vuln/GO-2025-4135",
+      "reason": "GO-2025-4135 limits it to functions of golang.org/x/crypto/ssh/agent, and the program holds none of them."
+    },
+    {
+      "id": "CVE-2025-58181",
+      "aliases": [
+        "GHSA-j5w8-q4qc-rx2x",
+        "GO-2025-4134"
+      ],
+      "label": "false positive",
+      "packages": [
+        {
+          "name": "golang.org/x/crypto",
+          "version": "v0.0.0-20210616213533-5ff15b29337e"
+        }
+      ],
+      "source": "https://pkg.go.dev/vuln/GO-2025-4134",
+      "reason": "GO-2025-4134 limits it to functions of golang.org/x/crypto/ssh, and the program holds none of them."
+    },
+    {
+      "id": "CVE-2025-58183",
+      "aliases": [
+        "GO-2025-4014"
+      ],
+      "label": "false positive",
+      "packages": [
+        {
+          "name": "stdlib",
+          "version": "v1.17.3"
+        }
+      ],
+      "source": "https://pkg.go.dev/vuln/GO-2025-4014",
+      "reason": "GO-2025-4014 limits it to functions of archive/tar, and the program holds none of them."
+    },
+    {
+      "id": "CVE-2025-58185",
+      "aliases": [
+        "GO-2025-4011"
+      ],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "stdlib",
+          "version": "go1.17.3"
+        },
+        {
+          "name": "stdlib",
+          "version": "v1.17.3"
+        }
+      ],
+      "source": "https://pkg.go.dev/vuln/GO-2025-4011",
+      "reason": "GO-2025-4011 lists version v1.17.3 of stdlib as affected, and 1.24.8 as fixed. The program holds encoding/asn1.Unmarshal."
+    },
+    {
+      "id": "CVE-2025-58186",
+      "aliases": [
+        "GO-2025-4012"
+      ],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "stdlib",
+          "version": "go1.17.3"
+        },
+        {
+          "name": "stdlib",
+          "version": "v1.17.3"
+        }
+      ],
+      "source": "https://pkg.go.dev/vuln/GO-2025-4012",
+      "reason": "GO-2025-4012 lists version v1.17.3 of stdlib as affected, and 1.24.8 as fixed. The program holds net/http.Client.Do."
+    },
+    {
+      "id": "CVE-2025-58187",
+      "aliases": [
+        "GO-2025-4007"
+      ],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "stdlib",
+          "version": "go1.17.3"
+        },
+        {
+          "name": "stdlib",
+          "version": "v1.17.3"
+        }
+      ],
+      "source": "https://pkg.go.dev/vuln/GO-2025-4007",
+      "reason": "GO-2025-4007 lists version v1.17.3 of stdlib as affected, and 1.24.9 as fixed. The program holds crypto/x509.CertPool.AppendCertsFromPEM."
+    },
+    {
+      "id": "CVE-2025-58188",
+      "aliases": [
+        "GO-2025-4013"
+      ],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "stdlib",
+          "version": "go1.17.3"
+        },
+        {
+          "name": "stdlib",
+          "version": "v1.17.3"
+        }
+      ],
+      "source": "https://pkg.go.dev/vuln/GO-2025-4013",
+      "reason": "GO-2025-4013 lists version v1.17.3 of stdlib as affected, and 1.24.8 as fixed. The program holds crypto/x509.Certificate.Verify."
+    },
+    {
+      "id": "CVE-2025-58189",
+      "aliases": [
+        "GO-2025-4008"
+      ],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "stdlib",
+          "version": "go1.17.3"
+        },
+        {
+          "name": "stdlib",
+          "version": "v1.17.3"
+        }
+      ],
+      "source": "https://pkg.go.dev/vuln/GO-2025-4008",
+      "reason": "GO-2025-4008 lists version v1.17.3 of stdlib as affected, and 1.24.8 as fixed. The program holds crypto/tls.Conn.Handshake."
+    },
+    {
+      "id": "CVE-2025-58190",
+      "aliases": [
+        "GO-2026-4441"
+      ],
+      "label": "false positive",
+      "packages": [
+        {
+          "name": "golang.org/x/net",
+          "version": "v0.0.0-20210525063256-abc453219eb5"
+        }
+      ],
+      "source": "https://pkg.go.dev/vuln/GO-2026-4441",
+      "reason": "GO-2026-4441 limits it to functions of golang.org/x/net/html, and the program holds none of them."
+    },
+    {
+      "id": "CVE-2025-60876",
+      "aliases": [],
+      "label": "undetermined",
+      "packages": [
+        {
+          "name": "busybox",
+          "version": "1.33.1"
+        }
+      ],
+      "source": "https://nvd.nist.gov/vuln/detail/CVE-2025-60876",
+      "reason": "No advisory covers this build of BusyBox, whose enabled features are not known."
+    },
+    {
+      "id": "CVE-2025-61723",
+      "aliases": [
+        "GO-2025-4009"
+      ],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "stdlib",
+          "version": "go1.17.3"
+        },
+        {
+          "name": "stdlib",
+          "version": "v1.17.3"
+        }
+      ],
+      "source": "https://pkg.go.dev/vuln/GO-2025-4009",
+      "reason": "GO-2025-4009 lists version v1.17.3 of stdlib as affected, and 1.24.8 as fixed. The program holds encoding/pem.Decode."
+    },
+    {
+      "id": "CVE-2025-61724",
+      "aliases": [
+        "GO-2025-4015"
+      ],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "stdlib",
+          "version": "go1.17.3"
+        },
+        {
+          "name": "stdlib",
+          "version": "v1.17.3"
+        }
+      ],
+      "source": "https://pkg.go.dev/vuln/GO-2025-4015",
+      "reason": "GO-2025-4015 lists version v1.17.3 of stdlib as affected, and 1.24.8 as fixed. The program holds net/textproto.Reader.ReadResponse."
+    },
+    {
+      "id": "CVE-2025-61725",
+      "aliases": [
+        "GO-2025-4006"
+      ],
+      "label": "false positive",
+      "packages": [
+        {
+          "name": "stdlib",
+          "version": "v1.17.3"
+        }
+      ],
+      "source": "https://pkg.go.dev/vuln/GO-2025-4006",
+      "reason": "GO-2025-4006 limits it to functions of net/mail, and the program holds none of them."
+    },
+    {
+      "id": "CVE-2025-61726",
+      "aliases": [
+        "GO-2026-4341"
+      ],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "stdlib",
+          "version": "go1.17.3"
+        },
+        {
+          "name": "stdlib",
+          "version": "v1.17.3"
+        }
+      ],
+      "source": "https://pkg.go.dev/vuln/GO-2026-4341",
+      "reason": "GO-2026-4341 lists version v1.17.3 of stdlib as affected, and 1.24.12 as fixed. The program holds net/url.ParseQuery."
+    },
+    {
+      "id": "CVE-2025-61727",
+      "aliases": [
+        "GO-2025-4175"
+      ],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "stdlib",
+          "version": "go1.17.3"
+        },
+        {
+          "name": "stdlib",
+          "version": "v1.17.3"
+        }
+      ],
+      "source": "https://pkg.go.dev/vuln/GO-2025-4175",
+      "reason": "GO-2025-4175 lists version v1.17.3 of stdlib as affected, and 1.24.11 as fixed. The program holds crypto/x509.Certificate.Verify."
+    },
+    {
+      "id": "CVE-2025-61728",
+      "aliases": [
+        "GO-2026-4342"
+      ],
+      "label": "false positive",
+      "packages": [
+        {
+          "name": "stdlib",
+          "version": "v1.17.3"
+        }
+      ],
+      "source": "https://pkg.go.dev/vuln/GO-2026-4342",
+      "reason": "GO-2026-4342 limits it to functions of archive/zip, and the program holds none of them."
+    },
+    {
+      "id": "CVE-2025-61729",
+      "aliases": [
+        "GO-2025-4155"
+      ],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "stdlib",
+          "version": "go1.17.3"
+        },
+        {
+          "name": "stdlib",
+          "version": "v1.17.3"
+        }
+      ],
+      "source": "https://pkg.go.dev/vuln/GO-2025-4155",
+      "reason": "GO-2025-4155 lists version v1.17.3 of stdlib as affected, and 1.24.11 as fixed. The program holds crypto/x509.Certificate.Verify."
+    },
+    {
+      "id": "CVE-2025-61730",
+      "aliases": [
+        "GO-2026-4340"
+      ],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "stdlib",
+          "version": "go1.17.3"
+        },
+        {
+          "name": "stdlib",
+          "version": "v1.17.3"
+        }
+      ],
+      "source": "https://pkg.go.dev/vuln/GO-2026-4340",
+      "reason": "GO-2026-4340 lists version v1.17.3 of stdlib as affected, and 1.24.12 as fixed. The program holds crypto/tls.Conn.Handshake."
+    },
+    {
+      "id": "CVE-2025-68121",
+      "aliases": [
+        "GO-2026-4337"
+      ],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "stdlib",
+          "version": "go1.17.3"
+        },
+        {
+          "name": "stdlib",
+          "version": "v1.17.3"
+        }
+      ],
+      "source": "https://pkg.go.dev/vuln/GO-2026-4337",
+      "reason": "GO-2026-4337 lists version v1.17.3 of stdlib as affected, and 1.24.13 as fixed. The program holds crypto/tls.Conn.Handshake."
+    },
+    {
+      "id": "CVE-2026-25679",
+      "aliases": [
+        "GO-2026-4601"
+      ],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "stdlib",
+          "version": "go1.17.3"
+        },
+        {
+          "name": "stdlib",
+          "version": "v1.17.3"
+        }
+      ],
+      "source": "https://pkg.go.dev/vuln/GO-2026-4601",
+      "reason": "GO-2026-4601 lists version v1.17.3 of stdlib as affected, and 1.25.8 as fixed. The program holds net/url.Parse."
+    },
+    {
+      "id": "CVE-2026-25680",
+      "aliases": [
+        "GO-2026-5028"
+      ],
+      "label": "false positive",
+      "packages": [
+        {
+          "name": "golang.org/x/net",
+          "version": "v0.0.0-20210525063256-abc453219eb5"
+        }
+      ],
+      "source": "https://pkg.go.dev/vuln/GO-2026-5028",
+      "reason": "GO-2026-5028 limits it to functions of golang.org/x/net/html, and the program holds none of them."
+    },
+    {
+      "id": "CVE-2026-25681",
+      "aliases": [
+        "GO-2026-5029"
+      ],
+      "label": "false positive",
+      "packages": [
+        {
+          "name": "golang.org/x/net",
+          "version": "v0.0.0-20210525063256-abc453219eb5"
+        }
+      ],
+      "source": "https://pkg.go.dev/vuln/GO-2026-5029",
+      "reason": "GO-2026-5029 limits it to functions of golang.org/x/net/html, and the program holds none of them."
+    },
+    {
+      "id": "CVE-2026-27136",
+      "aliases": [
+        "GO-2026-5030"
+      ],
+      "label": "false positive",
+      "packages": [
+        {
+          "name": "golang.org/x/net",
+          "version": "v0.0.0-20210525063256-abc453219eb5"
+        }
+      ],
+      "source": "https://pkg.go.dev/vuln/GO-2026-5030",
+      "reason": "GO-2026-5030 limits it to functions of golang.org/x/net/html, and the program holds none of them."
+    },
+    {
+      "id": "CVE-2026-27139",
+      "aliases": [
+        "GO-2026-4602"
+      ],
+      "label": "false positive",
+      "packages": [
+        {
+          "name": "stdlib",
+          "version": "v1.17.3"
+        }
+      ],
+      "source": "https://pkg.go.dev/vuln/GO-2026-4602",
+      "reason": "GO-2026-4602 limits it to functions of os, and the program holds none of them."
+    },
+    {
+      "id": "CVE-2026-27142",
+      "aliases": [
+        "GO-2026-4603"
+      ],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "stdlib",
+          "version": "go1.17.3"
+        },
+        {
+          "name": "stdlib",
+          "version": "v1.17.3"
+        }
+      ],
+      "source": "https://pkg.go.dev/vuln/GO-2026-4603",
+      "reason": "GO-2026-4603 lists version v1.17.3 of stdlib as affected, and 1.25.8 as fixed. The program holds html/template.Template.Execute."
+    },
+    {
+      "id": "CVE-2026-27145",
+      "aliases": [
+        "GO-2026-5037"
+      ],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "stdlib",
+          "version": "go1.17.3"
+        },
+        {
+          "name": "stdlib",
+          "version": "v1.17.3"
+        }
+      ],
+      "source": "https://pkg.go.dev/vuln/GO-2026-5037",
+      "reason": "GO-2026-5037 lists version v1.17.3 of stdlib as affected, and 1.25.11 as fixed. The program holds crypto/x509.Certificate.Verify."
+    },
+    {
+      "id": "CVE-2026-32280",
+      "aliases": [
+        "GO-2026-4947"
+      ],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "stdlib",
+          "version": "go1.17.3"
+        },
+        {
+          "name": "stdlib",
+          "version": "v1.17.3"
+        }
+      ],
+      "source": "https://pkg.go.dev/vuln/GO-2026-4947",
+      "reason": "GO-2026-4947 lists version v1.17.3 of stdlib as affected, and 1.25.9 as fixed. The program holds crypto/x509.Certificate.Verify."
+    },
+    {
+      "id": "CVE-2026-32281",
+      "aliases": [
+        "GO-2026-4946"
+      ],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "stdlib",
+          "version": "go1.17.3"
+        },
+        {
+          "name": "stdlib",
+          "version": "v1.17.3"
+        }
+      ],
+      "source": "https://pkg.go.dev/vuln/GO-2026-4946",
+      "reason": "GO-2026-4946 lists version v1.17.3 of stdlib as affected, and 1.25.9 as fixed. The program holds crypto/x509.Certificate.Verify."
+    },
+    {
+      "id": "CVE-2026-32282",
+      "aliases": [
+        "GO-2026-4864"
+      ],
+      "label": "false positive",
+      "packages": [
+        {
+          "name": "stdlib",
+          "version": "v1.17.3"
+        }
+      ],
+      "source": "https://pkg.go.dev/vuln/GO-2026-4864",
+      "reason": "GO-2026-4864 limits it to functions of internal/syscall/unix, and the program holds none of them."
+    },
+    {
+      "id": "CVE-2026-32283",
+      "aliases": [
+        "GO-2026-4870"
+      ],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "stdlib",
+          "version": "go1.17.3"
+        },
+        {
+          "name": "stdlib",
+          "version": "v1.17.3"
+        }
+      ],
+      "source": "https://pkg.go.dev/vuln/GO-2026-4870",
+      "reason": "GO-2026-4870 lists version v1.17.3 of stdlib as affected, and 1.25.9 as fixed. The program holds crypto/tls.Conn.Handshake."
+    },
+    {
+      "id": "CVE-2026-32288",
+      "aliases": [
+        "GO-2026-4869"
+      ],
+      "label": "false positive",
+      "packages": [
+        {
+          "name": "stdlib",
+          "version": "v1.17.3"
+        }
+      ],
+      "source": "https://pkg.go.dev/vuln/GO-2026-4869",
+      "reason": "GO-2026-4869 limits it to functions of archive/tar, and the program holds none of them."
+    },
+    {
+      "id": "CVE-2026-32289",
+      "aliases": [
+        "GO-2026-4865"
+      ],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "stdlib",
+          "version": "go1.17.3"
+        },
+        {
+          "name": "stdlib",
+          "version": "v1.17.3"
+        }
+      ],
+      "source": "https://pkg.go.dev/vuln/GO-2026-4865",
+      "reason": "GO-2026-4865 lists version v1.17.3 of stdlib as affected, and 1.25.9 as fixed. The program holds html/template.Error.Error."
+    },
+    {
+      "id": "CVE-2026-33811",
+      "aliases": [
+        "GO-2026-4981"
+      ],
+      "label": "false positive",
+      "packages": [
+        {
+          "name": "stdlib",
+          "version": "v1.17.3"
+        }
+      ],
+      "source": "https://pkg.go.dev/vuln/GO-2026-4981",
+      "reason": "GO-2026-4981 limits it to functions of net, and the program holds none of them."
+    },
+    {
+      "id": "CVE-2026-33814",
+      "aliases": [
+        "GO-2026-4918"
+      ],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "golang.org/x/net",
+          "version": "v0.0.0-20210525063256-abc453219eb5"
+        },
+        {
+          "name": "stdlib",
+          "version": "go1.17.3"
+        },
+        {
+          "name": "stdlib",
+          "version": "v1.17.3"
+        }
+      ],
+      "source": "https://pkg.go.dev/vuln/GO-2026-4918",
+      "reason": "GO-2026-4918 lists version v0.0.0-20210525063256-abc453219eb5 of golang.org/x/net as affected, and 0.53.0 as fixed. GO-2026-4918 lists version v1.17.3 of stdlib as affected, and 1.25.10 as fixed. The program holds net/http.Client.Do."
+    },
+    {
+      "id": "CVE-2026-33818",
+      "aliases": [
+        "GO-2026-5972"
+      ],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "stdlib",
+          "version": "go1.17.3"
+        },
+        {
+          "name": "stdlib",
+          "version": "v1.17.3"
+        }
+      ],
+      "source": "https://pkg.go.dev/vuln/GO-2026-5972",
+      "reason": "GO-2026-5972 lists version v1.17.3 of stdlib as affected, and 1.25.13 as fixed. The program holds encoding/asn1.Unmarshal."
+    },
+    {
+      "id": "CVE-2026-39820",
+      "aliases": [
+        "GO-2026-4986"
+      ],
+      "label": "false positive",
+      "packages": [
+        {
+          "name": "stdlib",
+          "version": "v1.17.3"
+        }
+      ],
+      "source": "https://pkg.go.dev/vuln/GO-2026-4986",
+      "reason": "GO-2026-4986 limits it to functions of net/mail, and the program holds none of them."
+    },
+    {
+      "id": "CVE-2026-39821",
+      "aliases": [
+        "GO-2026-5026"
+      ],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "golang.org/x/net",
+          "version": "v0.0.0-20210525063256-abc453219eb5"
+        },
+        {
+          "name": "stdlib",
+          "version": "go1.17.3"
+        },
+        {
+          "name": "stdlib",
+          "version": "v1.17.3"
+        }
+      ],
+      "source": "https://pkg.go.dev/vuln/GO-2026-5026",
+      "reason": "GO-2026-5026 lists version v0.0.0-20210525063256-abc453219eb5 of golang.org/x/net as affected, and 0.57.0 as fixed. GO-2026-5026 lists version v1.17.3 of stdlib as affected, and 1.25.13 as fixed. The program holds net/http.Client.Do."
+    },
+    {
+      "id": "CVE-2026-39822",
+      "aliases": [
+        "GO-2026-4970"
+      ],
+      "label": "false positive",
+      "packages": [
+        {
+          "name": "stdlib",
+          "version": "v1.17.3"
+        }
+      ],
+      "source": "https://pkg.go.dev/vuln/GO-2026-4970",
+      "reason": "GO-2026-4970 limits it to functions of os, and the program holds none of them."
+    },
+    {
+      "id": "CVE-2026-39823",
+      "aliases": [
+        "GO-2026-4982"
+      ],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "stdlib",
+          "version": "go1.17.3"
+        },
+        {
+          "name": "stdlib",
+          "version": "v1.17.3"
+        }
+      ],
+      "source": "https://pkg.go.dev/vuln/GO-2026-4982",
+      "reason": "GO-2026-4982 lists version v1.17.3 of stdlib as affected, and 1.25.10 as fixed. The program holds html/template.Template.Execute."
+    },
+    {
+      "id": "CVE-2026-39824",
+      "aliases": [
+        "GO-2026-5024"
+      ],
+      "label": "false positive",
+      "packages": [
+        {
+          "name": "golang.org/x/sys",
+          "version": "v0.0.0-20211117180635-dee7805ff2e1"
+        }
+      ],
+      "source": "https://pkg.go.dev/vuln/GO-2026-5024",
+      "reason": "GO-2026-5024 limits it to windows, and the image is built for Linux."
+    },
+    {
+      "id": "CVE-2026-39825",
+      "aliases": [
+        "GO-2026-4976"
+      ],
+      "label": "false positive",
+      "packages": [
+        {
+          "name": "stdlib",
+          "version": "v1.17.3"
+        }
+      ],
+      "source": "https://pkg.go.dev/vuln/GO-2026-4976",
+      "reason": "GO-2026-4976 limits it to functions of net/http/httputil, and the program holds none of them."
+    },
+    {
+      "id": "CVE-2026-39826",
+      "aliases": [
+        "GO-2026-4980"
+      ],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "stdlib",
+          "version": "go1.17.3"
+        },
+        {
+          "name": "stdlib",
+          "version": "v1.17.3"
+        }
+      ],
+      "source": "https://pkg.go.dev/vuln/GO-2026-4980",
+      "reason": "GO-2026-4980 lists version v1.17.3 of stdlib as affected, and 1.25.10 as fixed. The program holds html/template.Template.Execute."
+    },
+    {
+      "id": "CVE-2026-39827",
+      "aliases": [
+        "GO-2026-5016"
+      ],
+      "label": "false positive",
+      "packages": [
+        {
+          "name": "golang.org/x/crypto",
+          "version": "v0.0.0-20210616213533-5ff15b29337e"
+        }
+      ],
+      "source": "https://pkg.go.dev/vuln/GO-2026-5016",
+      "reason": "GO-2026-5016 limits it to functions of golang.org/x/crypto/ssh, and the program holds none of them."
+    },
+    {
+      "id": "CVE-2026-39828",
+      "aliases": [
+        "GO-2026-5014"
+      ],
+      "label": "false positive",
+      "packages": [
+        {
+          "name": "golang.org/x/crypto",
+          "version": "v0.0.0-20210616213533-5ff15b29337e"
+        }
+      ],
+      "source": "https://pkg.go.dev/vuln/GO-2026-5014",
+      "reason": "GO-2026-5014 limits it to functions of golang.org/x/crypto/ssh, and the program holds none of them."
+    },
+    {
+      "id": "CVE-2026-39829",
+      "aliases": [
+        "GO-2026-5018"
+      ],
+      "label": "false positive",
+      "packages": [
+        {
+          "name": "golang.org/x/crypto",
+          "version": "v0.0.0-20210616213533-5ff15b29337e"
+        }
+      ],
+      "source": "https://pkg.go.dev/vuln/GO-2026-5018",
+      "reason": "GO-2026-5018 limits it to functions of golang.org/x/crypto/ssh, and the program holds none of them."
+    },
+    {
+      "id": "CVE-2026-39830",
+      "aliases": [
+        "GO-2026-5017"
+      ],
+      "label": "false positive",
+      "packages": [
+        {
+          "name": "golang.org/x/crypto",
+          "version": "v0.0.0-20210616213533-5ff15b29337e"
+        }
+      ],
+      "source": "https://pkg.go.dev/vuln/GO-2026-5017",
+      "reason": "GO-2026-5017 limits it to functions of golang.org/x/crypto/ssh, and the program holds none of them."
+    },
+    {
+      "id": "CVE-2026-39831",
+      "aliases": [
+        "GO-2026-5019"
+      ],
+      "label": "false positive",
+      "packages": [
+        {
+          "name": "golang.org/x/crypto",
+          "version": "v0.0.0-20210616213533-5ff15b29337e"
+        }
+      ],
+      "source": "https://pkg.go.dev/vuln/GO-2026-5019",
+      "reason": "GO-2026-5019 limits it to functions of golang.org/x/crypto/ssh, and the program holds none of them."
+    },
+    {
+      "id": "CVE-2026-39832",
+      "aliases": [
+        "GHSA-f5wc-c3c7-36mc",
+        "GO-2026-5006"
+      ],
+      "label": "false positive",
+      "packages": [
+        {
+          "name": "golang.org/x/crypto",
+          "version": "v0.0.0-20210616213533-5ff15b29337e"
+        }
+      ],
+      "source": "https://pkg.go.dev/vuln/GO-2026-5006",
+      "reason": "GO-2026-5006 limits it to functions of golang.org/x/crypto/ssh/agent, and the program holds none of them."
+    },
+    {
+      "id": "CVE-2026-39833",
+      "aliases": [
+        "GHSA-jppx-rxg9-jmrx",
+        "GO-2026-5005"
+      ],
+      "label": "false positive",
+      "packages": [
+        {
+          "name": "golang.org/x/crypto",
+          "version": "v0.0.0-20210616213533-5ff15b29337e"
+        }
+      ],
+      "source": "https://pkg.go.dev/vuln/GO-2026-5005",
+      "reason": "GO-2026-5005 limits it to functions of golang.org/x/crypto/ssh/agent, and the program holds none of them."
+    },
+    {
+      "id": "CVE-2026-39834",
+      "aliases": [
+        "GO-2026-5020"
+      ],
+      "label": "false positive",
+      "packages": [
+        {
+          "name": "golang.org/x/crypto",
+          "version": "v0.0.0-20210616213533-5ff15b29337e"
+        }
+      ],
+      "source": "https://pkg.go.dev/vuln/GO-2026-5020",
+      "reason": "GO-2026-5020 limits it to functions of golang.org/x/crypto/ssh, and the program holds none of them."
+    },
+    {
+      "id": "CVE-2026-39835",
+      "aliases": [
+        "GO-2026-5015"
+      ],
+      "label": "false positive",
+      "packages": [
+        {
+          "name": "golang.org/x/crypto",
+          "version": "v0.0.0-20210616213533-5ff15b29337e"
+        }
+      ],
+      "source": "https://pkg.go.dev/vuln/GO-2026-5015",
+      "reason": "GO-2026-5015 limits it to functions of golang.org/x/crypto/ssh, and the program holds none of them."
+    },
+    {
+      "id": "CVE-2026-39836",
+      "aliases": [
+        "GO-2026-4971"
+      ],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "stdlib",
+          "version": "go1.17.3"
+        },
+        {
+          "name": "stdlib",
+          "version": "v1.17.3"
+        }
+      ],
+      "source": "https://pkg.go.dev/vuln/GO-2026-4971",
+      "reason": "GO-2026-4971 lists version v1.17.3 of stdlib as affected, and 1.25.10 as fixed. The program holds net.Dial."
+    },
+    {
+      "id": "CVE-2026-42499",
+      "aliases": [
+        "GO-2026-4977"
+      ],
+      "label": "false positive",
+      "packages": [
+        {
+          "name": "stdlib",
+          "version": "v1.17.3"
+        }
+      ],
+      "source": "https://pkg.go.dev/vuln/GO-2026-4977",
+      "reason": "GO-2026-4977 limits it to functions of net/mail, and the program holds none of them."
+    },
+    {
+      "id": "CVE-2026-42502",
+      "aliases": [
+        "GO-2026-5027"
+      ],
+      "label": "false positive",
+      "packages": [
+        {
+          "name": "golang.org/x/net",
+          "version": "v0.0.0-20210525063256-abc453219eb5"
+        }
+      ],
+      "source": "https://pkg.go.dev/vuln/GO-2026-5027",
+      "reason": "GO-2026-5027 limits it to functions of golang.org/x/net/html, and the program holds none of them."
+    },
+    {
+      "id": "CVE-2026-42504",
+      "aliases": [
+        "GO-2026-5038"
+      ],
+      "label": "false positive",
+      "packages": [
+        {
+          "name": "stdlib",
+          "version": "v1.17.3"
+        }
+      ],
+      "source": "https://pkg.go.dev/vuln/GO-2026-5038",
+      "reason": "GO-2026-5038 limits it to functions of mime, and the program holds none of them."
+    },
+    {
+      "id": "CVE-2026-42505",
+      "aliases": [
+        "GO-2026-5856"
+      ],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "stdlib",
+          "version": "go1.17.3"
+        },
+        {
+          "name": "stdlib",
+          "version": "v1.17.3"
+        }
+      ],
+      "source": "https://pkg.go.dev/vuln/GO-2026-5856",
+      "reason": "GO-2026-5856 lists version v1.17.3 of stdlib as affected, and 1.25.12 as fixed. The program holds crypto/tls.Conn.Handshake."
+    },
+    {
+      "id": "CVE-2026-42506",
+      "aliases": [
+        "GO-2026-5025"
+      ],
+      "label": "false positive",
+      "packages": [
+        {
+          "name": "golang.org/x/net",
+          "version": "v0.0.0-20210525063256-abc453219eb5"
+        }
+      ],
+      "source": "https://pkg.go.dev/vuln/GO-2026-5025",
+      "reason": "GO-2026-5025 limits it to functions of golang.org/x/net/html, and the program holds none of them."
+    },
+    {
+      "id": "CVE-2026-42507",
+      "aliases": [
+        "GO-2026-5039"
+      ],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "stdlib",
+          "version": "go1.17.3"
+        },
+        {
+          "name": "stdlib",
+          "version": "v1.17.3"
+        }
+      ],
+      "source": "https://pkg.go.dev/vuln/GO-2026-5039",
+      "reason": "GO-2026-5039 lists version v1.17.3 of stdlib as affected, and 1.25.11 as fixed. The program holds net/textproto.Error.Error."
+    },
+    {
+      "id": "CVE-2026-42508",
+      "aliases": [
+        "GHSA-5cgq-3rg8-m6cv",
+        "GO-2026-5021"
+      ],
+      "label": "false positive",
+      "packages": [
+        {
+          "name": "golang.org/x/crypto",
+          "version": "v0.0.0-20210616213533-5ff15b29337e"
+        }
+      ],
+      "source": "https://pkg.go.dev/vuln/GO-2026-5021",
+      "reason": "GO-2026-5021 limits it to functions of golang.org/x/crypto/ssh/knownhosts, and the program holds none of them."
+    },
+    {
+      "id": "CVE-2026-46597",
+      "aliases": [
+        "GO-2026-5013"
+      ],
+      "label": "false positive",
+      "packages": [
+        {
+          "name": "golang.org/x/crypto",
+          "version": "v0.0.0-20210616213533-5ff15b29337e"
+        }
+      ],
+      "source": "https://pkg.go.dev/vuln/GO-2026-5013",
+      "reason": "GO-2026-5013 limits it to functions of golang.org/x/crypto/ssh, and the program holds none of them."
+    },
+    {
+      "id": "CVE-2026-46598",
+      "aliases": [
+        "GO-2026-5033"
+      ],
+      "label": "false positive",
+      "packages": [
+        {
+          "name": "golang.org/x/crypto",
+          "version": "v0.0.0-20210616213533-5ff15b29337e"
+        }
+      ],
+      "source": "https://pkg.go.dev/vuln/GO-2026-5033",
+      "reason": "GO-2026-5033 limits it to functions of golang.org/x/crypto/ssh/agent, and the program holds none of them."
+    },
+    {
+      "id": "CVE-2026-46600",
+      "aliases": [
+        "GO-2026-5942"
+      ],
+      "label": "false positive",
+      "packages": [
+        {
+          "name": "golang.org/x/net",
+          "version": "v0.0.0-20210525063256-abc453219eb5"
+        }
+      ],
+      "source": "https://pkg.go.dev/vuln/GO-2026-5942",
+      "reason": "GO-2026-5942 limits it to functions of golang.org/x/net/dns/dnsmessage, and the program holds none of them."
+    },
+    {
+      "id": "CVE-2026-56851",
+      "aliases": [
+        "GO-2026-6629"
+      ],
+      "label": "false positive",
+      "packages": [
+        {
+          "name": "golang.org/x/text",
+          "version": "v0.3.6"
+        }
+      ],
+      "source": "https://pkg.go.dev/vuln/GO-2026-6629",
+      "reason": "GO-2026-6629 limits it to functions of golang.org/x/text/secure/precis, and the program holds none of them."
+    },
+    {
+      "id": "CVE-2026-56852",
+      "aliases": [
+        "GO-2026-5970"
+      ],
+      "label": "undetermined",
+      "packages": [
+        {
+          "name": "golang.org/x/text",
+          "version": "v0.3.6"
+        }
+      ],
+      "source": "https://pkg.go.dev/vuln/GO-2026-5970",
+      "reason": "The program only holds golang.org/x/text/unicode/norm.Form.Bytes in the copy of the module that the standard library includes, which GO-2026-5970 does not mention."
+    },
+    {
+      "id": "CVE-2026-56853",
+      "aliases": [
+        "GO-2026-6089"
+      ],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "stdlib",
+          "version": "go1.17.3"
+        },
+        {
+          "name": "stdlib",
+          "version": "v1.17.3"
+        }
+      ],
+      "source": "https://pkg.go.dev/vuln/GO-2026-6089",
+      "reason": "GO-2026-6089 lists version v1.17.3 of stdlib as affected, and 1.25.13 as fixed. The program holds net/http.Server.ListenAndServe."
+    },
+    {
+      "id": "CVE-2026-56854",
+      "aliases": [
+        "GO-2026-6303"
+      ],
+      "label": "false positive",
+      "packages": [
+        {
+          "name": "golang.org/x/crypto",
+          "version": "v0.0.0-20210616213533-5ff15b29337e"
+        }
+      ],
+      "source": "https://pkg.go.dev/vuln/GO-2026-6303",
+      "reason": "GO-2026-6303 limits it to functions of golang.org/x/crypto/ssh, and the program holds none of them."
+    },
+    {
+      "id": "CVE-2026-56855",
+      "aliases": [
+        "GO-2026-6355"
+      ],
+      "label": "false positive",
+      "packages": [
+        {
+          "name": "golang.org/x/crypto",
+          "version": "v0.0.0-20210616213533-5ff15b29337e"
+        }
+      ],
+      "source": "https://pkg.go.dev/vuln/GO-2026-6355",
+      "reason": "GO-2026-6355 limits it to functions of golang.org/x/crypto/ssh, and the program holds none of them."
+    },
+    {
+      "id": "CVE-2026-56857",
+      "aliases": [
+        "GO-2026-6604"
+      ],
+      "label": "false positive",
+      "packages": [
+        {
+          "name": "stdlib",
+          "version": "v1.17.3"
+        }
+      ],
+      "source": "https://pkg.go.dev/vuln/GO-2026-6604",
+      "reason": "GO-2026-6604 limits it to windows, and the image is built for Linux."
+    },
+    {
+      "id": "CVE-2026-56858",
+      "aliases": [
+        "GO-2026-6091"
+      ],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "stdlib",
+          "version": "go1.17.3"
+        },
+        {
+          "name": "stdlib",
+          "version": "v1.17.3"
+        }
+      ],
+      "source": "https://pkg.go.dev/vuln/GO-2026-6091",
+      "reason": "GO-2026-6091 lists version v1.17.3 of stdlib as affected, and 1.25.13 as fixed. The program holds html/template.Template.Execute."
+    },
+    {
+      "id": "CVE-2026-56859",
+      "aliases": [
+        "GO-2026-6088"
+      ],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "stdlib",
+          "version": "go1.17.3"
+        },
+        {
+          "name": "stdlib",
+          "version": "v1.17.3"
+        }
+      ],
+      "source": "https://pkg.go.dev/vuln/GO-2026-6088",
+      "reason": "GO-2026-6088 lists version v1.17.3 of stdlib as affected, and 1.25.13 as fixed. The program holds encoding/xml.Decoder.Decode."
+    },
+    {
+      "id": "CVE-2026-56860",
+      "aliases": [
+        "GO-2026-6218"
+      ],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "stdlib",
+          "version": "go1.17.3"
+        },
+        {
+          "name": "stdlib",
+          "version": "v1.17.3"
+        }
+      ],
+      "source": "https://pkg.go.dev/vuln/GO-2026-6218",
+      "reason": "GO-2026-6218 lists version v1.17.3 of stdlib as affected, and 1.25.13 as fixed. The program holds net/url.URL.Parse."
+    },
+    {
+      "id": "CVE-2026-56862",
+      "aliases": [
+        "GO-2026-6090"
+      ],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "stdlib",
+          "version": "go1.17.3"
+        },
+        {
+          "name": "stdlib",
+          "version": "v1.17.3"
+        }
+      ],
+      "source": "https://pkg.go.dev/vuln/GO-2026-6090",
+      "reason": "GO-2026-6090 lists version v1.17.3 of stdlib as affected, and 1.25.13 as fixed. The program holds crypto/tls.Conn.Handshake."
+    },
+    {
+      "id": "CVE-2026-56866",
+      "aliases": [
+        "GO-2026-6605"
+      ],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "stdlib",
+          "version": "go1.17.3"
+        },
+        {
+          "name": "stdlib",
+          "version": "v1.17.3"
+        }
+      ],
+      "source": "https://pkg.go.dev/vuln/GO-2026-6605",
+      "reason": "GO-2026-6605 lists version v1.17.3 of stdlib as affected, and 1.26.9 as fixed. The program holds net/http.Client.Do."
+    },
+    {
+      "id": "CVE-2026-78659",
+      "aliases": [
+        "GO-2026-6603"
+      ],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "golang.org/x/net",
+          "version": "v0.0.0-20210525063256-abc453219eb5"
+        },
+        {
+          "name": "stdlib",
+          "version": "go1.17.3"
+        },
+        {
+          "name": "stdlib",
+          "version": "v1.17.3"
+        }
+      ],
+      "source": "https://pkg.go.dev/vuln/GO-2026-6603",
+      "reason": "GO-2026-6603 lists version v0.0.0-20210525063256-abc453219eb5 of golang.org/x/net as affected, and 0.60.0 as fixed. GO-2026-6603 lists version v1.17.3 of stdlib as affected, and 1.26.9 as fixed. The program holds net/http.CanonicalHeaderKey."
+    },
+    {
+      "id": "CVE-2026-78660",
+      "aliases": [
+        "GO-2026-6610"
+      ],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "golang.org/x/net",
+          "version": "v0.0.0-20210525063256-abc453219eb5"
+        },
+        {
+          "name": "stdlib",
+          "version": "go1.17.3"
+        },
+        {
+          "name": "stdlib",
+          "version": "v1.17.3"
+        }
+      ],
+      "source": "https://pkg.go.dev/vuln/GO-2026-6610",
+      "reason": "GO-2026-6610 lists version v0.0.0-20210525063256-abc453219eb5 of golang.org/x/net as affected, and 0.60.0 as fixed. GO-2026-6610 lists version v1.17.3 of stdlib as affected, and 1.26.9 as fixed. The program holds net/http.Client.Do."
+    },
+    {
+      "id": "CVE-2026-78661",
+      "aliases": [
+        "GO-2026-6860"
+      ],
+      "label": "false positive",
+      "packages": [
+        {
+          "name": "golang.org/x/net",
+          "version": "v0.0.0-20210525063256-abc453219eb5"
+        }
+      ],
+      "source": "https://pkg.go.dev/vuln/GO-2026-6860",
+      "reason": "GO-2026-6860 limits it to functions of golang.org/x/net/html, and the program holds none of them."
+    },
+    {
+      "id": "CVE-2026-78662",
+      "aliases": [
+        "GO-2026-6354"
+      ],
+      "label": "false positive",
+      "packages": [
+        {
+          "name": "golang.org/x/crypto",
+          "version": "v0.0.0-20210616213533-5ff15b29337e"
+        }
+      ],
+      "source": "https://pkg.go.dev/vuln/GO-2026-6354",
+      "reason": "GO-2026-6354 limits it to functions of golang.org/x/crypto/ssh, and the program holds none of them."
+    },
+    {
+      "id": "CVE-2026-78663",
+      "aliases": [
+        "GO-2026-6612"
+      ],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "golang.org/x/net",
+          "version": "v0.0.0-20210525063256-abc453219eb5"
+        },
+        {
+          "name": "stdlib",
+          "version": "go1.17.3"
+        },
+        {
+          "name": "stdlib",
+          "version": "v1.17.3"
+        }
+      ],
+      "source": "https://pkg.go.dev/vuln/GO-2026-6612",
+      "reason": "GO-2026-6612 lists version v0.0.0-20210525063256-abc453219eb5 of golang.org/x/net as affected, and 0.60.0 as fixed. GO-2026-6612 lists version v1.17.3 of stdlib as affected, and 1.26.9 as fixed. The program holds net/http.CanonicalHeaderKey."
+    },
+    {
+      "id": "CVE-2026-78667",
+      "aliases": [
+        "GO-2026-6609"
+      ],
+      "label": "false positive",
+      "packages": [
+        {
+          "name": "stdlib",
+          "version": "v1.17.3"
+        }
+      ],
+      "source": "https://pkg.go.dev/vuln/GO-2026-6609",
+      "reason": "GO-2026-6609 limits it to functions of net/http, and the program holds none of them."
+    },
+    {
+      "id": "CVE-2026-78669",
+      "aliases": [
+        "GO-2026-6611"
+      ],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "golang.org/x/net",
+          "version": "v0.0.0-20210525063256-abc453219eb5"
+        },
+        {
+          "name": "stdlib",
+          "version": "go1.17.3"
+        },
+        {
+          "name": "stdlib",
+          "version": "v1.17.3"
+        }
+      ],
+      "source": "https://pkg.go.dev/vuln/GO-2026-6611",
+      "reason": "GO-2026-6611 lists version v0.0.0-20210525063256-abc453219eb5 of golang.org/x/net as affected, and 0.60.0 as fixed. GO-2026-6611 lists version v1.17.3 of stdlib as affected, and 1.26.9 as fixed. The program holds net/http.CanonicalHeaderKey."
+    },
+    {
+      "id": "CVE-2026-94439",
+      "aliases": [
+        "GO-2026-6613"
+      ],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "stdlib",
+          "version": "go1.17.3"
+        },
+        {
+          "name": "stdlib",
+          "version": "v1.17.3"
+        }
+      ],
+      "source": "https://pkg.go.dev/vuln/GO-2026-6613",
+      "reason": "GO-2026-6613 lists version v1.17.3 of stdlib as affected, and 1.26.9 as fixed. The program holds net/http.CanonicalHeaderKey."
+    },
+    {
+      "id": "CVE-2026-94440",
+      "aliases": [
+        "GO-2026-6608"
+      ],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "stdlib",
+          "version": "go1.17.3"
+        },
+        {
+          "name": "stdlib",
+          "version": "v1.17.3"
+        }
+      ],
+      "source": "https://pkg.go.dev/vuln/GO-2026-6608",
+      "reason": "GO-2026-6608 lists version v1.17.3 of stdlib as affected, and 1.26.9 as fixed. The program holds net/textproto.Reader.ReadContinuedLine."
+    },
+    {
+      "id": "CVE-2026-94448",
+      "aliases": [
+        "GO-2026-6599"
+      ],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "stdlib",
+          "version": "go1.17.3"
+        },
+        {
+          "name": "stdlib",
+          "version": "v1.17.3"
+        }
+      ],
+      "source": "https://pkg.go.dev/vuln/GO-2026-6599",
+      "reason": "GO-2026-6599 lists version v1.17.3 of stdlib as affected, and 1.26.9 as fixed. The program holds html/template.Template.Execute."
+    },
+    {
+      "id": "CVE-2026-97030",
+      "aliases": [
+        "GO-2026-6600"
+      ],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "stdlib",
+          "version": "go1.17.3"
+        },
+        {
+          "name": "stdlib",
+          "version": "v1.17.3"
+        }
+      ],
+      "source": "https://pkg.go.dev/vuln/GO-2026-6600",
+      "reason": "GO-2026-6600 lists version v1.17.3 of stdlib as affected, and 1.26.9 as fixed. The program holds html/template.Template.Execute."
+    },
+    {
+      "id": "CVE-2026-97031",
+      "aliases": [
+        "GO-2026-6607"
+      ],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "stdlib",
+          "version": "go1.17.3"
+        },
+        {
+          "name": "stdlib",
+          "version": "v1.17.3"
+        }
+      ],
+      "source": "https://pkg.go.dev/vuln/GO-2026-6607",
+      "reason": "GO-2026-6607 lists version v1.17.3 of stdlib as affected, and 1.26.9 as fixed. The program holds crypto/tls.Conn.Handshake."
+    },
+    {
+      "id": "CVE-2026-97032",
+      "aliases": [
+        "GO-2026-6617"
+      ],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "golang.org/x/net",
+          "version": "v0.0.0-20210525063256-abc453219eb5"
+        },
+        {
+          "name": "stdlib",
+          "version": "go1.17.3"
+        },
+        {
+          "name": "stdlib",
+          "version": "v1.17.3"
+        }
+      ],
+      "source": "https://pkg.go.dev/vuln/GO-2026-6617",
+      "reason": "GO-2026-6617 lists version v0.0.0-20210525063256-abc453219eb5 of golang.org/x/net as affected, and 0.60.0 as fixed. GO-2026-6617 lists version v1.17.3 of stdlib as affected, and 1.26.9 as fixed. The program holds net/http.CanonicalHeaderKey."
+    },
+    {
+      "id": "CVE-2026-97044",
+      "aliases": [
+        "GO-2026-7051"
+      ],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "golang.org/x/net",
+          "version": "v0.0.0-20210525063256-abc453219eb5"
+        },
+        {
+          "name": "stdlib",
+          "version": "go1.17.3"
+        },
+        {
+          "name": "stdlib",
+          "version": "v1.17.3"
+        }
+      ],
+      "source": "https://pkg.go.dev/vuln/GO-2026-7051",
+      "reason": "GO-2026-7051 lists version v0.0.0-20210525063256-abc453219eb5 of golang.org/x/net as affected, and 0.64.0 as fixed. GO-2026-7051 lists version v1.17.3 of stdlib as affected, and 1.26.12 as fixed. The program holds net/http.Request.write."
+    },
+    {
+      "id": "CVE-2026-97045",
+      "aliases": [
+        "GO-2026-6866"
+      ],
+      "label": "false positive",
+      "packages": [
+        {
+          "name": "golang.org/x/net",
+          "version": "v0.0.0-20210525063256-abc453219eb5"
+        }
+      ],
+      "source": "https://pkg.go.dev/vuln/GO-2026-6866",
+      "reason": "GO-2026-6866 limits it to functions of golang.org/x/net/html, and the program holds none of them."
+    },
+    {
+      "id": "CVE-2026-97047",
+      "aliases": [
+        "GO-2026-7052"
+      ],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "golang.org/x/net",
+          "version": "v0.0.0-20210525063256-abc453219eb5"
+        },
+        {
+          "name": "stdlib",
+          "version": "go1.17.3"
+        },
+        {
+          "name": "stdlib",
+          "version": "v1.17.3"
+        }
+      ],
+      "source": "https://pkg.go.dev/vuln/GO-2026-7052",
+      "reason": "GO-2026-7052 lists version v0.0.0-20210525063256-abc453219eb5 of golang.org/x/net as affected, and 0.64.0 as fixed. GO-2026-7052 lists version v1.17.3 of stdlib as affected, and 1.26.12 as fixed. The program holds net/http.http2responseWriterState.declareTrailer."
+    },
+    {
+      "id": "CVE-2026-97048",
+      "aliases": [
+        "GO-2026-7037"
+      ],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "stdlib",
+          "version": "go1.17.3"
+        },
+        {
+          "name": "stdlib",
+          "version": "v1.17.3"
+        }
+      ],
+      "source": "https://pkg.go.dev/vuln/GO-2026-7037",
+      "reason": "GO-2026-7037 lists version v1.17.3 of stdlib as affected, and 1.26.12 as fixed. The program holds mime/multipart.Part.FileName."
+    },
+    {
+      "id": "CVE-2026-97049",
+      "aliases": [
+        "GO-2026-7039"
+      ],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "stdlib",
+          "version": "go1.17.3"
+        },
+        {
+          "name": "stdlib",
+          "version": "v1.17.3"
+        }
+      ],
+      "source": "https://pkg.go.dev/vuln/GO-2026-7039",
+      "reason": "GO-2026-7039 lists version v1.17.3 of stdlib as affected, and 1.26.12 as fixed. The program holds mime/multipart.Part.FileName."
+    },
+    {
+      "id": "CVE-2026-97053",
+      "aliases": [
+        "GO-2026-7049"
+      ],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "stdlib",
+          "version": "go1.17.3"
+        },
+        {
+          "name": "stdlib",
+          "version": "v1.17.3"
+        }
+      ],
+      "source": "https://pkg.go.dev/vuln/GO-2026-7049",
+      "reason": "GO-2026-7049 lists version v1.17.3 of stdlib as affected, and 1.26.12 as fixed. The program holds net/http.Client.Do."
+    },
+    {
+      "id": "CVE-2026-97054",
+      "aliases": [
+        "GO-2026-6859"
+      ],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "stdlib",
+          "version": "go1.17.3"
+        },
+        {
+          "name": "stdlib",
+          "version": "v1.17.3"
+        }
+      ],
+      "source": "https://pkg.go.dev/vuln/GO-2026-6859",
+      "reason": "GO-2026-6859 lists version v1.17.3 of stdlib as affected, and 1.26.11 as fixed. The program holds net/http.CanonicalHeaderKey."
+    },
+    {
+      "id": "CVE-2026-111943",
+      "aliases": [
+        "GO-2026-6809"
+      ],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "stdlib",
+          "version": "go1.17.3"
+        },
+        {
+          "name": "stdlib",
+          "version": "v1.17.3"
+        }
+      ],
+      "source": "https://pkg.go.dev/vuln/GO-2026-6809",
+      "reason": "GO-2026-6809 lists version v1.17.3 of stdlib as affected, and 1.26.10 as fixed. The program holds crypto/x509.Certificate.Verify."
+    },
+    {
+      "id": "GO-2026-5932",
+      "aliases": [],
+      "label": "false positive",
+      "packages": [
+        {
+          "name": "golang.org/x/crypto",
+          "version": "v0.0.0-20210616213533-5ff15b29337e"
+        }
+      ],
+      "source": "https://pkg.go.dev/vuln/GO-2026-5932",
+      "reason": "GO-2026-5932 limits it to functions of golang.org/x/crypto/openpgp, golang.org/x/crypto/openpgp/armor, golang.org/x/crypto/openpgp/clearsign, golang.org/x/crypto/openpgp/elgamal, golang.org/x/crypto/openpgp/errors, golang.org/x/crypto/openpgp/packet, golang.org/x/crypto/openpgp/s2k, and the program holds none of them."
+    }
+  ]
+}
