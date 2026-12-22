@@ -21,7 +21,7 @@ The repository holds no vulnerable sample: a vulnerable image is a public one, f
 
 ## Status
 
-The project is at an early stage: detection is covered on Alpine, Red Hat UBI and npm packages only, and the comparison of OCI layers covers the format of the image, not yet the build tool.
+The project is at an early stage: detection is covered on Alpine, Red Hat UBI and npm packages only, and the comparison of OCI layers covers removed content and the format of the image, not yet the build tool.
 
 Scanner                  | Where                        | Status
 -------------------------|------------------------------|--------------------------------------------------

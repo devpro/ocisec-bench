@@ -6,7 +6,7 @@ Items marked as planned are not implemented yet.
 ## Questions
 
 1. **Detection**: which known vulnerabilities does a scanner report, which ones does it miss, and which findings are wrong?
-2. **OCI layers**: do the findings change when the same content is built by another tool, or saved in another format?
+2. **OCI layers**: do the findings change when a later layer removes content, or when the same content is built by another tool or saved in another format?
 3. **Self-hosted setups**: what does a scanner need to run, such as a Docker daemon, privileges, credentials or network access?
 
 ## Scope
@@ -44,6 +44,7 @@ Without an advisory that settles the question, the source code of the installed 
 The agreement of several scanners is not a proof, because they often read the same data.
 An undetermined finding is counted apart, never for or against a scanner.
 A package takes the label of its source package, because advisories are written at that level: `ssl_client` takes the label of `busybox`.
+Without a package database, the version that the program itself gives is accepted in addition to the one of the package: `1.38.0` for `1.38.0-r9`.
 
 The labels of an image are in [ground_truth](../ground_truth), in one JSON file per image, with a source and a reason for each finding.
 The scan summary matches each report with this file, by vulnerability or alias, package and version.
@@ -73,7 +74,7 @@ Distroless image                                                      | Reduced 
 npm content                                                           | Language packages                                | Available
 Python, Java and Go content                                           | Language packages                                | Planned
 Software installed without a package manager                          | Detection without package metadata               | Available
-Deleted package database, or package removed in a later layer         | Reading of the layers                            | Planned
+Deleted package database, or package removed in a later layer         | Reading of the layers                            | Available
 Same content from several builders (BuildKit, Buildah)                | Influence of the build tool                      | Planned
 Same image as a Docker archive, an OCI archive and an OCI directory   | Influence of the format                          | Available
 Same image read from a registry                                       | Influence of the format                          | Planned

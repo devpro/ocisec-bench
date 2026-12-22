@@ -1,0 +1,92 @@
+{
+  "name": "alpine-deleted-database",
+  "image": "samples/alpine-deleted-database/Dockerfile",
+  "reviewed": "2026-12-22",
+  "findings": [
+    {
+      "id": "CVE-2025-60876",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "busybox",
+          "version": "1.38.0-r9"
+        },
+        {
+          "name": "busybox",
+          "version": "1.38.0"
+        }
+      ],
+      "source": "https://secdb.alpinelinux.org/v3.25/main.json",
+      "reason": "Alpine 3.25 fixes it in busybox 1.38.0-r11, and the image holds the program of 1.38.0-r9."
+    },
+    {
+      "id": "CVE-2026-38753",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "busybox",
+          "version": "1.38.0-r9"
+        },
+        {
+          "name": "busybox",
+          "version": "1.38.0"
+        }
+      ],
+      "source": "https://secdb.alpinelinux.org/v3.25/main.json",
+      "reason": "Alpine 3.25 fixes it in busybox 1.38.0-r10, and the image holds the program of 1.38.0-r9."
+    },
+    {
+      "id": "CVE-2026-38754",
+      "aliases": [],
+      "label": "false positive",
+      "packages": [
+        {
+          "name": "busybox",
+          "version": "1.38.0-r9"
+        },
+        {
+          "name": "busybox",
+          "version": "1.38.0"
+        }
+      ],
+      "source": "https://secdb.alpinelinux.org/v3.25/main.json",
+      "reason": "Alpine 3.25 fixes it in busybox 1.38.0-r2, and the image holds the program of 1.38.0-r9."
+    },
+    {
+      "id": "CVE-2026-38755",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "busybox",
+          "version": "1.38.0-r9"
+        },
+        {
+          "name": "busybox",
+          "version": "1.38.0"
+        }
+      ],
+      "source": "https://secdb.alpinelinux.org/v3.25/main.json",
+      "reason": "Alpine 3.25 fixes it in busybox 1.38.0-r13, and the image holds the program of 1.38.0-r9."
+    },
+    {
+      "id": "CVE-2026-124747",
+      "aliases": [],
+      "label": "true positive",
+      "packages": [
+        {
+          "name": "busybox",
+          "version": "1.38.0-r9"
+        },
+        {
+          "name": "busybox",
+          "version": "1.38.0"
+        }
+      ],
+      "source": "https://secdb.alpinelinux.org/v3.25/main.json",
+      "reason": "Alpine 3.25 fixes it in busybox 1.38.0-r12, and the image holds the program of 1.38.0-r9."
+    }
+  ]
+}
