@@ -33,6 +33,10 @@ jobs:
           - name: ubi9-minimal
             image: registry.access.redhat.com/ubi9/ubi-minimal:9.9-1797914194@sha256:86638b0af48c43458a1f8ea850d0847137359b95d0db1615672affd49bf4e88b
             dockerfile: ""
+          # old public image with language packages, and a runtime installed without a package manager
+          - name: node-16.13.0
+            image: node:16.13.0-alpine3.14@sha256:60ef0bed1dc2ec835cfe3c4226d074fdfaba571fd619c280474cc04e93f0ec5b
+            dockerfile: ""
     steps:
       - name: Clone repository
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1  # v7.0.1
