@@ -62,8 +62,12 @@ jobs:
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1  # v7.0.1
         with:
           persist-credentials: false
-      - name: Install the scanners
-        uses: ./.github/actions/setup-scanners
+      - name: Install Trivy
+        uses: devpro/github-workflow-parts/actions/trivy/setup@cab5721c896a7929bb84381a391df161e70facc9
+        with:
+          trivy-version: "0.77.0"
+      - name: Install Grype and Skopeo
+        run: scripts/install_scanners.sh
       - name: Build the image
         if: matrix.dockerfile != ''
         env:
